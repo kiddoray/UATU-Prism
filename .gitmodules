@@ -1,0 +1,4 @@
+[submodule "kubric"]
+	path = kubric
+	url = https://github.com/kiddoray/kubric.git
+	branch = dev

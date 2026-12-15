@@ -1,0 +1,9 @@
+scenario: domino
+args:
+  perturb_start_min: 3
+  perturb_start_max: 8
+  perturb_target_speed_min: 20
+  perturb_target_speed_max: 30
+# Without a push the chain stays still, so the counterfactual is perturbed too.
+variants:
+  counterfactual: {counterfactual: true, perturbation: true}

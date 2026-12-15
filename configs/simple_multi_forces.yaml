@@ -1,0 +1,12 @@
+scenario: simple
+args:
+  num_objects: 2
+  num_static: 0
+  perturb_start_min: 12
+  perturb_start_max: 20
+  perturb_target_speed_min: 10
+  perturb_target_speed_max: 30
+# Every dynamic object is pushed at the same time.
+variants:
+  perturbation_0: {perturbation: true, perturb_variant: 0, perturb_object_index: -1}
+  perturbation_1: {perturbation: true, perturb_variant: 1, perturb_object_index: -1}

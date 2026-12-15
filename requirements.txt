@@ -1,0 +1,21 @@
+bpy==3.6.0
+pybullet==3.2.7
+numpy==1.23.5
+imageio-ffmpeg
+pyyaml
+# kubric (installed from the submodule, see README) additionally needs:
+tensorflow==2.15.1
+tensorflow-datasets
+etils[epath]
+apache-beam
+bidict
+cloudml-hypertune
+google-cloud-storage
+imageio
+munch
+pandas
+pypng
+pyquaternion
+scikit-learn
+traitlets
+trimesh

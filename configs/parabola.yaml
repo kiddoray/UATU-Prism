@@ -1,0 +1,8 @@
+scenario: parabola
+args:
+  num_objects: 1
+  num_static: 1
+  perturb_start_min: 4
+  perturb_start_max: 8
+  perturb_target_speed_min: 30
+  perturb_target_speed_max: 40

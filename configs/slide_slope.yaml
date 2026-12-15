@@ -1,0 +1,8 @@
+scenario: slide_slope
+args:
+  num_objects: 1
+  num_static: 1
+  perturb_start_min: 8
+  perturb_start_max: 16
+  perturb_target_speed_min: 20
+  perturb_target_speed_max: 30

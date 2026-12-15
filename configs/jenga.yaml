@@ -1,0 +1,11 @@
+scenario: jenga
+args:
+  min_layers: 3
+  max_layers: 6
+  perturb_start_min: 3
+  perturb_start_max: 8
+  perturb_target_speed_min: 20
+  perturb_target_speed_max: 30
+# A single tower has no object to remove.
+variants:
+  counterfactual: null

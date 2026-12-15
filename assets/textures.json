@@ -1,0 +1,3806 @@
+{
+ "wood": [
+  {
+   "id": "japanese_cedar_bark",
+   "diffuse": "japanese_cedar_bark_diff_4k.jpg",
+   "normal": "japanese_cedar_bark_nor_gl_4k.exr",
+   "roughness": "japanese_cedar_bark_rough_4k.exr"
+  },
+  {
+   "id": "wood_table_worn",
+   "diffuse": "wood_table_worn_diff_4k.jpg",
+   "normal": "wood_table_worn_nor_gl_4k.exr",
+   "roughness": "wood_table_worn_rough_4k.exr"
+  },
+  {
+   "id": "japanese_hackberry_bark",
+   "diffuse": "japanese_hackberry_bark_diff_4k.jpg",
+   "normal": "japanese_hackberry_bark_nor_gl_4k.exr",
+   "roughness": "japanese_hackberry_bark_rough_4k.exr"
+  },
+  {
+   "id": "wood_trunk_wall",
+   "diffuse": "wood_trunk_wall_diff_4k.jpg",
+   "normal": "wood_trunk_wall_nor_gl_4k.exr",
+   "roughness": "wood_trunk_wall_rough_4k.exr"
+  },
+  {
+   "id": "chinese_cedar_bark",
+   "diffuse": "chinese_cedar_bark_diff_4k.jpg",
+   "normal": "chinese_cedar_bark_nor_gl_4k.exr",
+   "roughness": "chinese_cedar_bark_rough_4k.exr"
+  },
+  {
+   "id": "wooden_garage_door",
+   "diffuse": "wooden_garage_door_diff_4k.jpg",
+   "normal": "wooden_garage_door_nor_gl_4k.exr",
+   "roughness": "wooden_garage_door_rough_4k.exr"
+  },
+  {
+   "id": "chinese_hackberry_bark",
+   "diffuse": "chinese_hackberry_bark_diff_4k.jpg",
+   "normal": "chinese_hackberry_bark_nor_gl_4k.exr",
+   "roughness": "chinese_hackberry_bark_rough_4k.exr"
+  },
+  {
+   "id": "japanese_sycamore",
+   "diffuse": "japanese_sycamore_diff_4k.jpg",
+   "normal": "japanese_sycamore_nor_gl_4k.exr",
+   "roughness": "japanese_sycamore_rough_4k.exr"
+  },
+  {
+   "id": "wooden_gate",
+   "diffuse": "wooden_gate_diff_4k.jpg",
+   "normal": "wooden_gate_nor_gl_4k.exr",
+   "roughness": "wooden_gate_rough_4k.exr"
+  },
+  {
+   "id": "japanese_zelkova_bark",
+   "diffuse": "japanese_zelkova_bark_diff_4k.jpg",
+   "normal": "japanese_zelkova_bark_nor_gl_4k.exr",
+   "roughness": "japanese_zelkova_bark_rough_4k.exr"
+  },
+  {
+   "id": "synthetic_wood",
+   "diffuse": "synthetic_wood_diff_4k.jpg",
+   "normal": "synthetic_wood_nor_gl_4k.exr",
+   "roughness": "synthetic_wood_rough_4k.exr"
+  },
+  {
+   "id": "wooden_planks",
+   "diffuse": "wooden_planks_diff_4k.jpg",
+   "normal": "wooden_planks_nor_gl_4k.exr",
+   "roughness": "wooden_planks_rough_4k.exr"
+  },
+  {
+   "id": "wooden_rough_planks",
+   "diffuse": "wooden_rough_planks_diff_4k.jpg",
+   "normal": "wooden_rough_planks_nor_gl_4k.exr",
+   "roughness": null
+  },
+  {
+   "id": "diagonal_parquet",
+   "diffuse": "diagonal_parquet_diff_4k.jpg",
+   "normal": "diagonal_parquet_nor_gl_4k.exr",
+   "roughness": "diagonal_parquet_rough_4k.exr"
+  },
+  {
+   "id": "kitchen_wood",
+   "diffuse": "kitchen_wood_diff_4k.jpg",
+   "normal": "kitchen_wood_nor_gl_4k.exr",
+   "roughness": "kitchen_wood_rough_4k.exr"
+  },
+  {
+   "id": "knotted_pine_bark",
+   "diffuse": "knotted_pine_bark_diff_4k.jpg",
+   "normal": "knotted_pine_bark_nor_gl_4k.exr",
+   "roughness": "knotted_pine_bark_rough_4k.exr"
+  },
+  {
+   "id": "dirt_floor",
+   "diffuse": "dirt_floor_diff_4k.jpg",
+   "normal": "dirt_floor_nor_gl_4k.exr",
+   "roughness": "dirt_floor_rough_4k.exr"
+  },
+  {
+   "id": "laminate_floor",
+   "diffuse": "laminate_floor_diff_4k.jpg",
+   "normal": "laminate_floor_nor_gl_4k.exr",
+   "roughness": "laminate_floor_rough_4k.exr"
+  },
+  {
+   "id": "moss_wood",
+   "diffuse": "moss_wood_diff_4k.jpg",
+   "normal": "moss_wood_nor_gl_4k.exr",
+   "roughness": "moss_wood_rough_4k.jpg"
+  },
+  {
+   "id": "laminate_floor_02",
+   "diffuse": "laminate_floor_02_diff_4k.jpg",
+   "normal": "laminate_floor_02_nor_gl_4k.exr",
+   "roughness": "laminate_floor_02_rough_4k.exr"
+  },
+  {
+   "id": "laminate_floor_03",
+   "diffuse": "laminate_floor_03_diff_4k.jpg",
+   "normal": "laminate_floor_03_nor_gl_4k.exr",
+   "roughness": "laminate_floor_03_rough_4k.exr"
+  },
+  {
+   "id": "distressed_painted_planks",
+   "diffuse": "distressed_painted_planks_diff_4k.jpg",
+   "normal": "distressed_painted_planks_nor_gl_4k.exr",
+   "roughness": "distressed_painted_planks_rough_4k.exr"
+  },
+  {
+   "id": "worn_planks",
+   "diffuse": "worn_planks_diff_4k.jpg",
+   "normal": "worn_planks_nor_gl_4k.exr",
+   "roughness": "worn_planks_rough_4k.exr"
+  },
+  {
+   "id": "pine_bark",
+   "diffuse": "pine_bark_diff_4k.jpg",
+   "normal": "pine_bark_nor_gl_4k.exr",
+   "roughness": "pine_bark_rough_4k.exr"
+  },
+  {
+   "id": "plank_flooring",
+   "diffuse": "plank_flooring_diff_4k.jpg",
+   "normal": "plank_flooring_nor_gl_4k.exr",
+   "roughness": "plank_flooring_rough_4k.exr"
+  },
+  {
+   "id": "plank_flooring_02",
+   "diffuse": "plank_flooring_02_diff_4k.jpg",
+   "normal": "plank_flooring_02_nor_gl_4k.exr",
+   "roughness": "plank_flooring_02_rough_4k.exr"
+  },
+  {
+   "id": "tree_bark_03",
+   "diffuse": "tree_bark_03_diff_4k.jpg",
+   "normal": "tree_bark_03_nor_gl_4k.exr",
+   "roughness": "tree_bark_03_rough_4k.exr"
+  },
+  {
+   "id": "plank_flooring_03",
+   "diffuse": "plank_flooring_03_diff_4k.jpg",
+   "normal": "plank_flooring_03_nor_gl_4k.exr",
+   "roughness": "plank_flooring_03_rough_4k.exr"
+  },
+  {
+   "id": "trident_maple_bark",
+   "diffuse": "trident_maple_bark_diff_4k.jpg",
+   "normal": "trident_maple_bark_nor_gl_4k.exr",
+   "roughness": "trident_maple_bark_rough_4k.exr"
+  },
+  {
+   "id": "plank_flooring_04",
+   "diffuse": "plank_flooring_04_diff_4k.jpg",
+   "normal": "plank_flooring_04_nor_gl_4k.exr",
+   "roughness": "plank_flooring_04_rough_4k.exr"
+  },
+  {
+   "id": "rosewood_veneer1",
+   "diffuse": "rosewood_veneer1_diff_4k.jpg",
+   "normal": "rosewood_veneer1_nor_gl_4k.exr",
+   "roughness": "rosewood_veneer1_rough_4k.exr"
+  },
+  {
+   "id": "oak_veneer_01",
+   "diffuse": "oak_veneer_01_diff_4k.jpg",
+   "normal": "oak_veneer_01_nor_gl_4k.exr",
+   "roughness": "oak_veneer_01_rough_4k.exr"
+  },
+  {
+   "id": "planks_brown_10",
+   "diffuse": "planks_brown_10_diff_4k.jpg",
+   "normal": "planks_brown_10_nor_gl_4k.exr",
+   "roughness": "planks_brown_10_rough_4k.jpg"
+  },
+  {
+   "id": "yellow_flower_mulch",
+   "diffuse": "yellow_flower_mulch_diff_4k.jpg",
+   "normal": "yellow_flower_mulch_nor_gl_4k.exr",
+   "roughness": null
+  },
+  {
+   "id": "old_planks_02",
+   "diffuse": "old_planks_02_diff_4k.jpg",
+   "normal": "old_planks_02_nor_gl_4k.exr",
+   "roughness": "old_planks_02_rough_4k.jpg"
+  },
+  {
+   "id": "rough_pine_door",
+   "diffuse": "rough_pine_door_diff_4k.jpg",
+   "normal": "rough_pine_door_nor_gl_4k.exr",
+   "roughness": "rough_pine_door_rough_4k.exr"
+  },
+  {
+   "id": "yellow_plaster_02",
+   "diffuse": "yellow_plaster_02_diff_4k.jpg",
+   "normal": "yellow_plaster_02_nor_gl_4k.exr",
+   "roughness": "yellow_plaster_02_rough_4k.exr"
+  },
+  {
+   "id": "linoleum_brown",
+   "diffuse": "linoleum_brown_diff_4k.jpg",
+   "normal": "linoleum_brown_nor_gl_4k.exr",
+   "roughness": "linoleum_brown_rough_4k.exr"
+  },
+  {
+   "id": "aerial_wood_snips",
+   "diffuse": "aerial_wood_snips_diff_4k.jpg",
+   "normal": "aerial_wood_snips_nor_gl_4k.exr",
+   "roughness": "aerial_wood_snips_rough_4k.jpg"
+  },
+  {
+   "id": "old_wood_floor",
+   "diffuse": "old_wood_floor_diff_4k.jpg",
+   "normal": "old_wood_floor_nor_gl_4k.exr",
+   "roughness": "old_wood_floor_rough_4k.exr"
+  },
+  {
+   "id": "weathered_brown_planks",
+   "diffuse": "weathered_brown_planks_diff_4k.jpg",
+   "normal": "weathered_brown_planks_nor_gl_4k.exr",
+   "roughness": "weathered_brown_planks_rough_4k.jpg"
+  },
+  {
+   "id": "weathered_planks",
+   "diffuse": "weathered_planks_diff_4k.jpg",
+   "normal": "weathered_planks_nor_gl_4k.exr",
+   "roughness": "weathered_planks_rough_4k.exr"
+  },
+  {
+   "id": "green_rough_planks",
+   "diffuse": "green_rough_planks_diff_4k.jpg",
+   "normal": "green_rough_planks_nor_gl_4k.exr",
+   "roughness": null
+  },
+  {
+   "id": "fine_grained_wood",
+   "diffuse": null,
+   "normal": "fine_grained_wood_nor_gl_4k.exr",
+   "roughness": "fine_grained_wood_rough_4k.jpg"
+  },
+  {
+   "id": "plywood",
+   "diffuse": "plywood_diff_4k.jpg",
+   "normal": "plywood_nor_gl_4k.exr",
+   "roughness": "plywood_rough_4k.exr"
+  },
+  {
+   "id": "palm_bark",
+   "diffuse": "palm_bark_diff_4k.jpg",
+   "normal": "palm_bark_nor_gl_4k.exr",
+   "roughness": "palm_bark_rough_4k.exr"
+  },
+  {
+   "id": "palm_tree_bark",
+   "diffuse": "palm_tree_bark_diff_4k.jpg",
+   "normal": "palm_tree_bark_nor_gl_4k.exr",
+   "roughness": "palm_tree_bark_rough_4k.exr"
+  },
+  {
+   "id": "rough_wood",
+   "diffuse": "rough_wood_diff_4k.jpg",
+   "normal": "rough_wood_nor_gl_4k.exr",
+   "roughness": "rough_wood_rough_4k.jpg"
+  },
+  {
+   "id": "brown_planks_03",
+   "diffuse": "brown_planks_03_diff_4k.jpg",
+   "normal": "brown_planks_03_nor_gl_4k.exr",
+   "roughness": "brown_planks_03_rough_4k.jpg"
+  },
+  {
+   "id": "medieval_wood",
+   "diffuse": "medieval_wood_diff_4k.jpg",
+   "normal": "medieval_wood_nor_gl_4k.exr",
+   "roughness": "medieval_wood_rough_4k.jpg"
+  },
+  {
+   "id": "wood_cabinet_worn_long",
+   "diffuse": "wood_cabinet_worn_long_diff_4k.jpg",
+   "normal": "wood_cabinet_worn_long_nor_gl_4k.exr",
+   "roughness": "wood_cabinet_worn_long_rough_4k.exr"
+  },
+  {
+   "id": "bark_bluegum",
+   "diffuse": "bark_bluegum_diff_4k.jpg",
+   "normal": "bark_bluegum_nor_gl_4k.exr",
+   "roughness": "bark_bluegum_rough_4k.exr"
+  },
+  {
+   "id": "brown_planks_04",
+   "diffuse": "brown_planks_04_diff_4k.jpg",
+   "normal": "brown_planks_04_nor_gl_4k.exr",
+   "roughness": "brown_planks_04_rough_4k.jpg"
+  },
+  {
+   "id": "wood_chip_path",
+   "diffuse": "wood_chip_path_diff_4k.jpg",
+   "normal": "wood_chip_path_nor_gl_4k.exr",
+   "roughness": "wood_chip_path_rough_4k.exr"
+  },
+  {
+   "id": "bark_brown_01",
+   "diffuse": "bark_brown_01_diff_4k.jpg",
+   "normal": "bark_brown_01_nor_gl_4k.exr",
+   "roughness": "bark_brown_01_rough_4k.jpg"
+  },
+  {
+   "id": "brown_planks_05",
+   "diffuse": "brown_planks_05_diff_4k.jpg",
+   "normal": "brown_planks_05_nor_gl_4k.exr",
+   "roughness": "brown_planks_05_rough_4k.jpg"
+  },
+  {
+   "id": "wood_chips",
+   "diffuse": "wood_chips_diff_4k.jpg",
+   "normal": "wood_chips_nor_gl_4k.exr",
+   "roughness": "wood_chips_rough_4k.exr"
+  },
+  {
+   "id": "bark_brown_02",
+   "diffuse": "bark_brown_02_diff_4k.jpg",
+   "normal": "bark_brown_02_nor_gl_4k.exr",
+   "roughness": "bark_brown_02_rough_4k.jpg"
+  },
+  {
+   "id": "brown_planks_07",
+   "diffuse": "brown_planks_07_diff_4k.jpg",
+   "normal": "brown_planks_07_nor_gl_4k.exr",
+   "roughness": "brown_planks_07_rough_4k.jpg"
+  },
+  {
+   "id": "wood_floor",
+   "diffuse": "wood_floor_diff_4k.jpg",
+   "normal": "wood_floor_nor_gl_4k.exr",
+   "roughness": "wood_floor_rough_4k.exr"
+  },
+  {
+   "id": "bark_platanus",
+   "diffuse": "bark_platanus_diff_4k.jpg",
+   "normal": "bark_platanus_nor_gl_4k.exr",
+   "roughness": "bark_platanus_rough_4k.exr"
+  },
+  {
+   "id": "brown_planks_08",
+   "diffuse": "brown_planks_08_diff_4k.jpg",
+   "normal": "brown_planks_08_nor_gl_4k.exr",
+   "roughness": "brown_planks_08_rough_4k.exr"
+  },
+  {
+   "id": "metasequoia_bark",
+   "diffuse": "metasequoia_bark_diff_4k.jpg",
+   "normal": "metasequoia_bark_nor_gl_4k.exr",
+   "roughness": "metasequoia_bark_rough_4k.exr"
+  },
+  {
+   "id": "wood_floor_deck",
+   "diffuse": "wood_floor_deck_diff_4k.jpg",
+   "normal": "wood_floor_deck_nor_gl_4k.exr",
+   "roughness": "wood_floor_deck_rough_4k.exr"
+  },
+  {
+   "id": "bark_willow",
+   "diffuse": "bark_willow_diff_4k.jpg",
+   "normal": "bark_willow_nor_gl_4k.exr",
+   "roughness": "bark_willow_rough_4k.exr"
+  },
+  {
+   "id": "brown_planks_09",
+   "diffuse": "brown_planks_09_diff_4k.jpg",
+   "normal": "brown_planks_09_nor_gl_4k.exr",
+   "roughness": "brown_planks_09_rough_4k.exr"
+  },
+  {
+   "id": "wood_floor_worn",
+   "diffuse": "wood_floor_worn_diff_4k.jpg",
+   "normal": "wood_floor_worn_nor_gl_4k.exr",
+   "roughness": "wood_floor_worn_rough_4k.exr"
+  },
+  {
+   "id": "bark_willow_02",
+   "diffuse": "bark_willow_02_diff_4k.jpg",
+   "normal": "bark_willow_02_nor_gl_4k.exr",
+   "roughness": "bark_willow_02_rough_4k.exr"
+  },
+  {
+   "id": "wood_inlaid_concrete_wall",
+   "diffuse": "wood_inlaid_concrete_wall_diff_4k.jpg",
+   "normal": "wood_inlaid_concrete_wall_nor_gl_4k.exr",
+   "roughness": "wood_inlaid_concrete_wall_rough_4k.exr"
+  },
+  {
+   "id": "beam_wall_01",
+   "diffuse": "beam_wall_01_diff_4k.jpg",
+   "normal": "beam_wall_01_nor_gl_4k.exr",
+   "roughness": "beam_wall_01_rough_4k.jpg"
+  },
+  {
+   "id": "herringbone_parquet",
+   "diffuse": "herringbone_parquet_diff_4k.jpg",
+   "normal": "herringbone_parquet_nor_gl_4k.exr",
+   "roughness": "herringbone_parquet_rough_4k.exr"
+  },
+  {
+   "id": "raw_plank_wall",
+   "diffuse": "raw_plank_wall_diff_4k.jpg",
+   "normal": "raw_plank_wall_nor_gl_4k.exr",
+   "roughness": "raw_plank_wall_rough_4k.exr"
+  },
+  {
+   "id": "wood_inlaid_stone_wall",
+   "diffuse": "wood_inlaid_stone_wall_diff_4k.jpg",
+   "normal": "wood_inlaid_stone_wall_nor_gl_4k.exr",
+   "roughness": "wood_inlaid_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "wood_peeling_paint_weathered",
+   "diffuse": "wood_peeling_paint_weathered_diff_4k.jpg",
+   "normal": "wood_peeling_paint_weathered_nor_gl_4k.exr",
+   "roughness": "wood_peeling_paint_weathered_rough_4k.exr"
+  },
+  {
+   "id": "wood_plank_wall",
+   "diffuse": "wood_plank_wall_diff_4k.jpg",
+   "normal": "wood_plank_wall_nor_gl_4k.exr",
+   "roughness": "wood_plank_wall_rough_4k.exr"
+  },
+  {
+   "id": "rectangular_parquet",
+   "diffuse": "rectangular_parquet_diff_4k.jpg",
+   "normal": "rectangular_parquet_nor_gl_4k.exr",
+   "roughness": "rectangular_parquet_rough_4k.exr"
+  },
+  {
+   "id": "wood_planks",
+   "diffuse": "wood_planks_diff_4k.jpg",
+   "normal": "wood_planks_nor_gl_4k.exr",
+   "roughness": "wood_planks_rough_4k.exr"
+  },
+  {
+   "id": "dark_planks",
+   "diffuse": "dark_planks_diff_4k.jpg",
+   "normal": "dark_planks_nor_gl_4k.exr",
+   "roughness": "dark_planks_rough_4k.jpg"
+  },
+  {
+   "id": "wood_planks_dirt",
+   "diffuse": "wood_planks_dirt_diff_4k.jpg",
+   "normal": "wood_planks_dirt_nor_gl_4k.exr",
+   "roughness": "wood_planks_dirt_rough_4k.exr"
+  },
+  {
+   "id": "black_painted_planks",
+   "diffuse": "black_painted_planks_diff_4k.jpg",
+   "normal": "black_painted_planks_nor_gl_4k.exr",
+   "roughness": "black_painted_planks_rough_4k.exr"
+  },
+  {
+   "id": "dark_wood",
+   "diffuse": "dark_wood_diff_4k.jpg",
+   "normal": "dark_wood_nor_gl_4k.exr",
+   "roughness": "dark_wood_rough_4k.exr"
+  },
+  {
+   "id": "wood_planks_grey",
+   "diffuse": "wood_planks_grey_diff_4k.jpg",
+   "normal": "wood_planks_grey_nor_gl_4k.exr",
+   "roughness": "wood_planks_grey_rough_4k.jpg"
+  },
+  {
+   "id": "dark_wooden_planks",
+   "diffuse": "dark_wooden_planks_diff_4k.jpg",
+   "normal": "dark_wooden_planks_nor_gl_4k.exr",
+   "roughness": "dark_wooden_planks_rough_4k.exr"
+  },
+  {
+   "id": "wood_shutter",
+   "diffuse": "wood_shutter_diff_4k.jpg",
+   "normal": "wood_shutter_nor_gl_4k.exr",
+   "roughness": "wood_shutter_rough_4k.exr"
+  },
+  {
+   "id": "sakura_bark",
+   "diffuse": "sakura_bark_diff_4k.jpg",
+   "normal": "sakura_bark_nor_gl_4k.exr",
+   "roughness": "sakura_bark_rough_4k.exr"
+  },
+  {
+   "id": "wood_stone_pathway",
+   "diffuse": "wood_stone_pathway_diff_4k.jpg",
+   "normal": "wood_stone_pathway_nor_gl_4k.exr",
+   "roughness": "wood_stone_pathway_rough_4k.exr"
+  },
+  {
+   "id": "blue_painted_planks",
+   "diffuse": "blue_painted_planks_diff_4k.jpg",
+   "normal": "blue_painted_planks_nor_gl_4k.exr",
+   "roughness": "blue_painted_planks_rough_4k.jpg"
+  },
+  {
+   "id": "wood_table",
+   "diffuse": "wood_table_diff_4k.jpg",
+   "normal": "wood_table_nor_gl_4k.exr",
+   "roughness": "wood_table_rough_4k.exr"
+  },
+  {
+   "id": "japanese_camphor_bark",
+   "diffuse": "japanese_camphor_bark_diff_4k.jpg",
+   "normal": "japanese_camphor_bark_nor_gl_4k.exr",
+   "roughness": "japanese_camphor_bark_rough_4k.exr"
+  },
+  {
+   "id": "wood_table_001",
+   "diffuse": "wood_table_001_diff_4k.jpg",
+   "normal": "wood_table_001_nor_gl_4k.exr",
+   "roughness": "wood_table_001_rough_4k.jpg"
+  }
+ ],
+ "concrete": [
+  {
+   "id": "red_brick_plaster_patch_02",
+   "diffuse": "red_brick_plaster_patch_02_diff_4k.jpg",
+   "normal": "red_brick_plaster_patch_02_nor_gl_4k.exr",
+   "roughness": "red_brick_plaster_patch_02_rough_4k.jpg"
+  },
+  {
+   "id": "concrete_floor_worn_001",
+   "diffuse": "concrete_floor_worn_001_diff_4k.jpg",
+   "normal": "concrete_floor_worn_001_nor_gl_4k.exr",
+   "roughness": "concrete_floor_worn_001_rough_4k.jpg"
+  },
+  {
+   "id": "checkered_pavement_tiles",
+   "diffuse": "checkered_pavement_tiles_diff_4k.jpg",
+   "normal": "checkered_pavement_tiles_nor_gl_4k.exr",
+   "roughness": "checkered_pavement_tiles_rough_4k.exr"
+  },
+  {
+   "id": "concrete_floor_worn_02",
+   "diffuse": "concrete_floor_worn_02_diff_4k.jpg",
+   "normal": "concrete_floor_worn_02_nor_gl_4k.exr",
+   "roughness": "concrete_floor_worn_02_rough_4k.exr"
+  },
+  {
+   "id": "concrete_layers",
+   "diffuse": "concrete_layers_diff_4k.jpg",
+   "normal": "concrete_layers_nor_gl_4k.exr",
+   "roughness": "concrete_layers_rough_4k.exr"
+  },
+  {
+   "id": "garage_floor",
+   "diffuse": "garage_floor_diff_4k.jpg",
+   "normal": "garage_floor_nor_gl_4k.exr",
+   "roughness": "garage_floor_rough_4k.exr"
+  },
+  {
+   "id": "pavement_02",
+   "diffuse": "pavement_02_diff_4k.jpg",
+   "normal": "pavement_02_nor_gl_4k.exr",
+   "roughness": "pavement_02_rough_4k.exr"
+  },
+  {
+   "id": "red_bricks_02",
+   "diffuse": "red_bricks_02_diff_4k.jpg",
+   "normal": "red_bricks_02_nor_gl_4k.exr",
+   "roughness": "red_bricks_02_rough_4k.jpg"
+  },
+  {
+   "id": "concrete_layers_02",
+   "diffuse": "concrete_layers_02_diff_4k.jpg",
+   "normal": "concrete_layers_02_nor_gl_4k.exr",
+   "roughness": "concrete_layers_02_rough_4k.exr"
+  },
+  {
+   "id": "concrete_moss",
+   "diffuse": "concrete_moss_diff_4k.jpg",
+   "normal": "concrete_moss_nor_gl_4k.exr",
+   "roughness": "concrete_moss_rough_4k.exr"
+  },
+  {
+   "id": "pavement_03",
+   "diffuse": "pavement_03_diff_4k.jpg",
+   "normal": "pavement_03_nor_gl_4k.exr",
+   "roughness": "pavement_03_rough_4k.exr"
+  },
+  {
+   "id": "concrete_panels",
+   "diffuse": "concrete_panels_diff_4k.jpg",
+   "normal": "concrete_panels_nor_gl_4k.exr",
+   "roughness": "concrete_panels_rough_4k.exr"
+  },
+  {
+   "id": "sandstone_cracks",
+   "diffuse": "sandstone_cracks_diff_4k.jpg",
+   "normal": "sandstone_cracks_nor_gl_4k.exr",
+   "roughness": "sandstone_cracks_rough_4k.jpg"
+  },
+  {
+   "id": "concrete_pavement",
+   "diffuse": "concrete_pavement_diff_4k.jpg",
+   "normal": "concrete_pavement_nor_gl_4k.exr",
+   "roughness": "concrete_pavement_rough_4k.exr"
+  },
+  {
+   "id": "t_brick_floor_002",
+   "diffuse": null,
+   "normal": "t_brick_floor_002_nor_gl_4k.exr",
+   "roughness": "t_brick_floor_002_rough_4k.jpg"
+  },
+  {
+   "id": "clay_floor_001",
+   "diffuse": "clay_floor_001_diff_4k.jpg",
+   "normal": "clay_floor_001_nor_gl_4k.exr",
+   "roughness": "clay_floor_001_rough_4k.jpg"
+  },
+  {
+   "id": "red_plaster_weathered",
+   "diffuse": "red_plaster_weathered_diff_4k.jpg",
+   "normal": "red_plaster_weathered_nor_gl_4k.exr",
+   "roughness": "red_plaster_weathered_rough_4k.exr"
+  },
+  {
+   "id": "brick_pavement",
+   "diffuse": "brick_pavement_diff_4k.jpg",
+   "normal": "brick_pavement_nor_gl_4k.exr",
+   "roughness": "brick_pavement_rough_4k.exr"
+  },
+  {
+   "id": "clay_plaster",
+   "diffuse": "clay_plaster_diff_4k.jpg",
+   "normal": "clay_plaster_nor_gl_4k.exr",
+   "roughness": "clay_plaster_rough_4k.exr"
+  },
+  {
+   "id": "concrete_pavement_02",
+   "diffuse": "concrete_pavement_02_diff_4k.jpg",
+   "normal": "concrete_pavement_02_nor_gl_4k.exr",
+   "roughness": "concrete_pavement_02_rough_4k.exr"
+  },
+  {
+   "id": "pebble_cemented_floor",
+   "diffuse": "pebble_cemented_floor_diff_4k.jpg",
+   "normal": "pebble_cemented_floor_nor_gl_4k.exr",
+   "roughness": "pebble_cemented_floor_rough_4k.exr"
+  },
+  {
+   "id": "t_concrete_wall_002",
+   "diffuse": null,
+   "normal": "t_concrete_wall_002_nor_gl_4k.exr",
+   "roughness": "t_concrete_wall_002_rough_4k.jpg"
+  },
+  {
+   "id": "concrete_pavement_03",
+   "diffuse": "concrete_pavement_03_diff_4k.jpg",
+   "normal": "concrete_pavement_03_nor_gl_4k.exr",
+   "roughness": "concrete_pavement_03_rough_4k.exr"
+  },
+  {
+   "id": "granular_concrete",
+   "diffuse": "granular_concrete_diff_4k.jpg",
+   "normal": "granular_concrete_nor_gl_4k.exr",
+   "roughness": "granular_concrete_rough_4k.exr"
+  },
+  {
+   "id": "pebble_embedded_concrete",
+   "diffuse": "pebble_embedded_concrete_diff_4k.jpg",
+   "normal": "pebble_embedded_concrete_nor_gl_4k.exr",
+   "roughness": "pebble_embedded_concrete_rough_4k.exr"
+  },
+  {
+   "id": "red_sandstone_pavement",
+   "diffuse": "red_sandstone_pavement_diff_4k.jpg",
+   "normal": "red_sandstone_pavement_nor_gl_4k.exr",
+   "roughness": "red_sandstone_pavement_rough_4k.exr"
+  },
+  {
+   "id": "scuffed_cement",
+   "diffuse": "scuffed_cement_diff_4k.jpg",
+   "normal": "scuffed_cement_nor_gl_4k.exr",
+   "roughness": "scuffed_cement_rough_4k.exr"
+  },
+  {
+   "id": "worn_brick_wall",
+   "diffuse": "worn_brick_wall_diff_4k.jpg",
+   "normal": "worn_brick_wall_nor_gl_4k.exr",
+   "roughness": "worn_brick_wall_rough_4k.exr"
+  },
+  {
+   "id": "concrete_pavers",
+   "diffuse": "concrete_pavers_diff_4k.jpg",
+   "normal": "concrete_pavers_nor_gl_4k.exr",
+   "roughness": "concrete_pavers_rough_4k.exr"
+  },
+  {
+   "id": "grass_concrete_pavement",
+   "diffuse": "grass_concrete_pavement_diff_4k.jpg",
+   "normal": "grass_concrete_pavement_nor_gl_4k.exr",
+   "roughness": "grass_concrete_pavement_rough_4k.exr"
+  },
+  {
+   "id": "pebble_embedded_concrete_02",
+   "diffuse": "pebble_embedded_concrete_02_diff_4k.jpg",
+   "normal": "pebble_embedded_concrete_02_nor_gl_4k.exr",
+   "roughness": "pebble_embedded_concrete_02_rough_4k.exr"
+  },
+  {
+   "id": "red_sandstone_wall",
+   "diffuse": "red_sandstone_wall_diff_4k.jpg",
+   "normal": "red_sandstone_wall_nor_gl_4k.exr",
+   "roughness": "red_sandstone_wall_rough_4k.exr"
+  },
+  {
+   "id": "concrete_pavers_02",
+   "diffuse": "concrete_pavers_02_diff_4k.jpg",
+   "normal": "concrete_pavers_02_nor_gl_4k.exr",
+   "roughness": "concrete_pavers_02_rough_4k.exr"
+  },
+  {
+   "id": "pebble_embedded_pavement",
+   "diffuse": "pebble_embedded_pavement_diff_4k.jpg",
+   "normal": "pebble_embedded_pavement_nor_gl_4k.exr",
+   "roughness": "pebble_embedded_pavement_rough_4k.exr"
+  },
+  {
+   "id": "concrete_pavers_03",
+   "diffuse": "concrete_pavers_03_diff_4k.jpg",
+   "normal": "concrete_pavers_03_nor_gl_4k.exr",
+   "roughness": "concrete_pavers_03_rough_4k.exr"
+  },
+  {
+   "id": "dirty_concrete",
+   "diffuse": "dirty_concrete_diff_4k.jpg",
+   "normal": "dirty_concrete_nor_gl_4k.exr",
+   "roughness": "dirty_concrete_rough_4k.jpg"
+  },
+  {
+   "id": "seaworn_sandstone_brick",
+   "diffuse": "seaworn_sandstone_brick_diff_4k.jpg",
+   "normal": "seaworn_sandstone_brick_nor_gl_4k.exr",
+   "roughness": "seaworn_sandstone_brick_rough_4k.exr"
+  },
+  {
+   "id": "worn_mossy_plasterwall",
+   "diffuse": "worn_mossy_plasterwall_diff_4k.jpg",
+   "normal": "worn_mossy_plasterwall_nor_gl_4k.exr",
+   "roughness": "worn_mossy_plasterwall_rough_4k.exr"
+  },
+  {
+   "id": "concrete_rock_path",
+   "diffuse": "concrete_rock_path_diff_4k.jpg",
+   "normal": "concrete_rock_path_nor_gl_4k.exr",
+   "roughness": "concrete_rock_path_rough_4k.exr"
+  },
+  {
+   "id": "worn_patterned_pavers",
+   "diffuse": "worn_patterned_pavers_diff_4k.jpg",
+   "normal": "worn_patterned_pavers_nor_gl_4k.exr",
+   "roughness": "worn_patterned_pavers_rough_4k.exr"
+  },
+  {
+   "id": "brick_wall_005",
+   "diffuse": "brick_wall_005_diff_4k.jpg",
+   "normal": "brick_wall_005_nor_gl_4k.exr",
+   "roughness": "brick_wall_005_rough_4k.exr"
+  },
+  {
+   "id": "concrete_slab_wall",
+   "diffuse": "concrete_slab_wall_diff_4k.jpg",
+   "normal": "concrete_slab_wall_nor_gl_4k.exr",
+   "roughness": "concrete_slab_wall_rough_4k.exr"
+  },
+  {
+   "id": "peeling_painted_wall",
+   "diffuse": "peeling_painted_wall_diff_4k.jpg",
+   "normal": "peeling_painted_wall_nor_gl_4k.exr",
+   "roughness": "peeling_painted_wall_rough_4k.exr"
+  },
+  {
+   "id": "ribbed_concrete_wall",
+   "diffuse": "ribbed_concrete_wall_diff_4k.jpg",
+   "normal": "ribbed_concrete_wall_nor_gl_4k.exr",
+   "roughness": "ribbed_concrete_wall_rough_4k.exr"
+  },
+  {
+   "id": "climbing_wall_02",
+   "diffuse": "climbing_wall_02_diff_4k.jpg",
+   "normal": "climbing_wall_02_nor_gl_4k.exr",
+   "roughness": "climbing_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "concrete_tile_facade",
+   "diffuse": "concrete_tile_facade_diff_4k.jpg",
+   "normal": "concrete_tile_facade_nor_gl_4k.exr",
+   "roughness": "concrete_tile_facade_rough_4k.exr"
+  },
+  {
+   "id": "gravel_concrete",
+   "diffuse": "gravel_concrete_diff_4k.jpg",
+   "normal": "gravel_concrete_nor_gl_4k.exr",
+   "roughness": "gravel_concrete_rough_4k.exr"
+  },
+  {
+   "id": "mossy_sandstone",
+   "diffuse": "mossy_sandstone_diff_4k.jpg",
+   "normal": "mossy_sandstone_nor_gl_4k.exr",
+   "roughness": "mossy_sandstone_rough_4k.exr"
+  },
+  {
+   "id": "worn_plaster_wall",
+   "diffuse": "worn_plaster_wall_diff_4k.jpg",
+   "normal": "worn_plaster_wall_nor_gl_4k.exr",
+   "roughness": "worn_plaster_wall_rough_4k.exr"
+  },
+  {
+   "id": "brick_wall_006",
+   "diffuse": "brick_wall_006_diff_4k.jpg",
+   "normal": "brick_wall_006_nor_gl_4k.exr",
+   "roughness": "brick_wall_006_rough_4k.exr"
+  },
+  {
+   "id": "climbing_wall_base",
+   "diffuse": "climbing_wall_base_diff_4k.jpg",
+   "normal": "climbing_wall_base_nor_gl_4k.exr",
+   "roughness": "climbing_wall_base_rough_4k.exr"
+  },
+  {
+   "id": "concrete_tiles",
+   "diffuse": "concrete_tiles_diff_4k.jpg",
+   "normal": "concrete_tiles_nor_gl_4k.exr",
+   "roughness": "concrete_tiles_rough_4k.exr"
+  },
+  {
+   "id": "double_brick_floor",
+   "diffuse": "double_brick_floor_diff_4k.jpg",
+   "normal": "double_brick_floor_nor_gl_4k.exr",
+   "roughness": "double_brick_floor_rough_4k.exr"
+  },
+  {
+   "id": "gravel_concrete_02",
+   "diffuse": "gravel_concrete_02_diff_4k.jpg",
+   "normal": "gravel_concrete_02_nor_gl_4k.exr",
+   "roughness": "gravel_concrete_02_rough_4k.exr"
+  },
+  {
+   "id": "mossy_stone_wall",
+   "diffuse": "mossy_stone_wall_diff_4k.jpg",
+   "normal": "mossy_stone_wall_nor_gl_4k.exr",
+   "roughness": "mossy_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "concrete_tiles_02",
+   "diffuse": "concrete_tiles_02_diff_4k.jpg",
+   "normal": "concrete_tiles_02_nor_gl_4k.exr",
+   "roughness": "concrete_tiles_02_rough_4k.exr"
+  },
+  {
+   "id": "gravel_concrete_03",
+   "diffuse": "gravel_concrete_03_diff_4k.jpg",
+   "normal": "gravel_concrete_03_nor_gl_4k.exr",
+   "roughness": "gravel_concrete_03_rough_4k.exr"
+  },
+  {
+   "id": "slate_driveway",
+   "diffuse": "slate_driveway_diff_4k.jpg",
+   "normal": "slate_driveway_nor_gl_4k.exr",
+   "roughness": "slate_driveway_rough_4k.exr"
+  },
+  {
+   "id": "brick_wall_02",
+   "diffuse": "brick_wall_02_diff_4k.jpg",
+   "normal": "brick_wall_02_nor_gl_4k.exr",
+   "roughness": "brick_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "concrete_wall_001",
+   "diffuse": "concrete_wall_001_diff_4k.jpg",
+   "normal": "concrete_wall_001_nor_gl_4k.exr",
+   "roughness": "concrete_wall_001_rough_4k.jpg"
+  },
+  {
+   "id": "gravel_concrete_04",
+   "diffuse": "gravel_concrete_04_diff_4k.jpg",
+   "normal": "gravel_concrete_04_nor_gl_4k.exr",
+   "roughness": "gravel_concrete_04_rough_4k.exr"
+  },
+  {
+   "id": "concrete_wall_003",
+   "diffuse": "concrete_wall_003_diff_4k.jpg",
+   "normal": "concrete_wall_003_nor_gl_4k.exr",
+   "roughness": "concrete_wall_003_rough_4k.jpg"
+  },
+  {
+   "id": "gravel_embedded_concrete",
+   "diffuse": "gravel_embedded_concrete_diff_4k.jpg",
+   "normal": "gravel_embedded_concrete_nor_gl_4k.exr",
+   "roughness": "gravel_embedded_concrete_rough_4k.exr"
+  },
+  {
+   "id": "large_square_pattern_01",
+   "diffuse": "large_square_pattern_01_diff_4k.jpg",
+   "normal": "large_square_pattern_01_nor_gl_4k.exr",
+   "roughness": "large_square_pattern_01_rough_4k.jpg"
+  },
+  {
+   "id": "brick_wall_04",
+   "diffuse": "brick_wall_04_diff_4k.jpg",
+   "normal": "brick_wall_04_nor_gl_4k.exr",
+   "roughness": "brick_wall_04_rough_4k.exr"
+  },
+  {
+   "id": "concrete_wall_004",
+   "diffuse": "concrete_wall_004_diff_4k.jpg",
+   "normal": "concrete_wall_004_nor_gl_4k.exr",
+   "roughness": "concrete_wall_004_rough_4k.exr"
+  },
+  {
+   "id": "volcanic_herringbone_01",
+   "diffuse": "volcanic_herringbone_01_diff_4k.jpg",
+   "normal": "volcanic_herringbone_01_nor_gl_4k.exr",
+   "roughness": "volcanic_herringbone_01_rough_4k.exr"
+  },
+  {
+   "id": "concrete_wall_005",
+   "diffuse": "concrete_wall_005_diff_4k.jpg",
+   "normal": "concrete_wall_005_nor_gl_4k.exr",
+   "roughness": "concrete_wall_005_rough_4k.exr"
+  },
+  {
+   "id": "rough_concrete",
+   "diffuse": "rough_concrete_diff_4k.jpg",
+   "normal": "rough_concrete_nor_gl_4k.exr",
+   "roughness": "rough_concrete_rough_4k.exr"
+  },
+  {
+   "id": "smooth_concrete_floor",
+   "diffuse": "smooth_concrete_floor_diff_4k.jpg",
+   "normal": "smooth_concrete_floor_nor_gl_4k.exr",
+   "roughness": "smooth_concrete_floor_rough_4k.exr"
+  },
+  {
+   "id": "concrete_wall_006",
+   "diffuse": "concrete_wall_006_diff_4k.jpg",
+   "normal": "concrete_wall_006_nor_gl_4k.exr",
+   "roughness": "concrete_wall_006_rough_4k.exr"
+  },
+  {
+   "id": "embedded_rock_floor",
+   "diffuse": "embedded_rock_floor_diff_4k.jpg",
+   "normal": "embedded_rock_floor_nor_gl_4k.exr",
+   "roughness": "embedded_rock_floor_rough_4k.exr"
+  },
+  {
+   "id": "plaster_brick_01",
+   "diffuse": "plaster_brick_01_diff_4k.jpg",
+   "normal": "plaster_brick_01_nor_gl_4k.exr",
+   "roughness": "plaster_brick_01_rough_4k.jpg"
+  },
+  {
+   "id": "yellow_plaster",
+   "diffuse": "yellow_plaster_diff_4k.jpg",
+   "normal": "yellow_plaster_nor_gl_4k.exr",
+   "roughness": "yellow_plaster_rough_4k.jpg"
+  },
+  {
+   "id": "concrete_wall_007",
+   "diffuse": "concrete_wall_007_diff_4k.jpg",
+   "normal": "concrete_wall_007_nor_gl_4k.exr",
+   "roughness": "concrete_wall_007_rough_4k.exr"
+  },
+  {
+   "id": "concrete_wall_008",
+   "diffuse": "concrete_wall_008_diff_4k.jpg",
+   "normal": "concrete_wall_008_nor_gl_4k.exr",
+   "roughness": "concrete_wall_008_rough_4k.exr"
+  },
+  {
+   "id": "plaster_brick_pattern",
+   "diffuse": "plaster_brick_pattern_diff_4k.jpg",
+   "normal": "plaster_brick_pattern_nor_gl_4k.exr",
+   "roughness": "plaster_brick_pattern_rough_4k.exr"
+  },
+  {
+   "id": "wall_bricks_plaster",
+   "diffuse": "wall_bricks_plaster_diff_4k.jpg",
+   "normal": "wall_bricks_plaster_nor_gl_4k.exr",
+   "roughness": "wall_bricks_plaster_rough_4k.jpg"
+  },
+  {
+   "id": "yellow_plaster_02",
+   "diffuse": "yellow_plaster_02_diff_4k.jpg",
+   "normal": "yellow_plaster_02_nor_gl_4k.exr",
+   "roughness": "yellow_plaster_02_rough_4k.exr"
+  },
+  {
+   "id": "plaster_grey_04",
+   "diffuse": "plaster_grey_04_diff_4k.jpg",
+   "normal": "plaster_grey_04_nor_gl_4k.exr",
+   "roughness": "plaster_grey_04_rough_4k.jpg"
+  },
+  {
+   "id": "rough_plaster_03",
+   "diffuse": "rough_plaster_03_diff_4k.jpg",
+   "normal": "rough_plaster_03_nor_gl_4k.exr",
+   "roughness": "rough_plaster_03_rough_4k.jpg"
+  },
+  {
+   "id": "yellow_stone_wall",
+   "diffuse": "yellow_stone_wall_diff_4k.jpg",
+   "normal": "yellow_stone_wall_nor_gl_4k.exr",
+   "roughness": "yellow_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "coral_fort_wall_01",
+   "diffuse": "coral_fort_wall_01_diff_4k.jpg",
+   "normal": "coral_fort_wall_01_nor_gl_4k.exr",
+   "roughness": "coral_fort_wall_01_rough_4k.exr"
+  },
+  {
+   "id": "overgrown_concrete_pavers",
+   "diffuse": "overgrown_concrete_pavers_diff_4k.jpg",
+   "normal": "overgrown_concrete_pavers_nor_gl_4k.exr",
+   "roughness": "overgrown_concrete_pavers_rough_4k.exr"
+  },
+  {
+   "id": "plastered_stone_wall",
+   "diffuse": "plastered_stone_wall_diff_4k.jpg",
+   "normal": "plastered_stone_wall_nor_gl_4k.exr",
+   "roughness": "plastered_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "anti_slip_concrete",
+   "diffuse": "anti_slip_concrete_diff_4k.jpg",
+   "normal": "anti_slip_concrete_nor_gl_4k.exr",
+   "roughness": "anti_slip_concrete_rough_4k.exr"
+  },
+  {
+   "id": "cobblestone_03",
+   "diffuse": "cobblestone_03_diff_4k.jpg",
+   "normal": "cobblestone_03_nor_gl_4k.exr",
+   "roughness": "cobblestone_03_rough_4k.exr"
+  },
+  {
+   "id": "coral_fort_wall_02",
+   "diffuse": "coral_fort_wall_02_diff_4k.jpg",
+   "normal": "coral_fort_wall_02_nor_gl_4k.exr",
+   "roughness": "coral_fort_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "plastered_wall",
+   "diffuse": "plastered_wall_diff_4k.jpg",
+   "normal": "plastered_wall_nor_gl_4k.exr",
+   "roughness": "plastered_wall_rough_4k.exr"
+  },
+  {
+   "id": "rock_embedded_concrete_wall",
+   "diffuse": "rock_embedded_concrete_wall_diff_4k.jpg",
+   "normal": "rock_embedded_concrete_wall_nor_gl_4k.exr",
+   "roughness": "rock_embedded_concrete_wall_rough_4k.exr"
+  },
+  {
+   "id": "rough_plaster_brick",
+   "diffuse": "rough_plaster_brick_diff_4k.jpg",
+   "normal": "rough_plaster_brick_nor_gl_4k.exr",
+   "roughness": "rough_plaster_brick_rough_4k.jpg"
+  },
+  {
+   "id": "painted_brick",
+   "diffuse": "painted_brick_diff_4k.jpg",
+   "normal": "painted_brick_nor_gl_4k.exr",
+   "roughness": "painted_brick_rough_4k.exr"
+  },
+  {
+   "id": "plastered_wall_02",
+   "diffuse": "plastered_wall_02_diff_4k.jpg",
+   "normal": "plastered_wall_02_nor_gl_4k.exr",
+   "roughness": "plastered_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "rock_embedded_floor",
+   "diffuse": "rock_embedded_floor_diff_4k.jpg",
+   "normal": "rock_embedded_floor_nor_gl_4k.exr",
+   "roughness": "rock_embedded_floor_rough_4k.exr"
+  },
+  {
+   "id": "white_plaster_02",
+   "diffuse": "white_plaster_02_diff_4k.jpg",
+   "normal": "white_plaster_02_nor_gl_4k.exr",
+   "roughness": "white_plaster_02_rough_4k.jpg"
+  },
+  {
+   "id": "painted_concrete",
+   "diffuse": "painted_concrete_diff_4k.jpg",
+   "normal": "painted_concrete_nor_gl_4k.exr",
+   "roughness": "painted_concrete_rough_4k.exr"
+  },
+  {
+   "id": "plastered_wall_03",
+   "diffuse": "plastered_wall_03_diff_4k.jpg",
+   "normal": "plastered_wall_03_nor_gl_4k.exr",
+   "roughness": "plastered_wall_03_rough_4k.exr"
+  },
+  {
+   "id": "rough_plaster_brick_02",
+   "diffuse": "rough_plaster_brick_02_diff_4k.jpg",
+   "normal": "rough_plaster_brick_02_nor_gl_4k.exr",
+   "roughness": "rough_plaster_brick_02_rough_4k.jpg"
+  },
+  {
+   "id": "white_plaster_rough_01",
+   "diffuse": "white_plaster_rough_01_diff_4k.jpg",
+   "normal": "white_plaster_rough_01_nor_gl_4k.exr",
+   "roughness": null
+  },
+  {
+   "id": "painted_concrete_02",
+   "diffuse": "painted_concrete_02_diff_4k.jpg",
+   "normal": "painted_concrete_02_nor_gl_4k.exr",
+   "roughness": "painted_concrete_02_rough_4k.exr"
+  },
+  {
+   "id": "plastered_wall_04",
+   "diffuse": "plastered_wall_04_diff_4k.jpg",
+   "normal": "plastered_wall_04_nor_gl_4k.exr",
+   "roughness": "plastered_wall_04_rough_4k.exr"
+  },
+  {
+   "id": "rubble",
+   "diffuse": "rubble_diff_4k.jpg",
+   "normal": "rubble_nor_gl_4k.exr",
+   "roughness": "rubble_rough_4k.exr"
+  },
+  {
+   "id": "white_plaster_rough_02",
+   "diffuse": "white_plaster_rough_02_diff_4k.jpg",
+   "normal": "white_plaster_rough_02_nor_gl_4k.exr",
+   "roughness": null
+  },
+  {
+   "id": "plastered_wall_05",
+   "diffuse": "plastered_wall_05_diff_4k.jpg",
+   "normal": "plastered_wall_05_nor_gl_4k.exr",
+   "roughness": "plastered_wall_05_rough_4k.exr"
+  },
+  {
+   "id": "rough_plaster_brick_04",
+   "diffuse": "rough_plaster_brick_04_diff_4k.jpg",
+   "normal": "rough_plaster_brick_04_nor_gl_4k.exr",
+   "roughness": "rough_plaster_brick_04_rough_4k.jpg"
+  },
+  {
+   "id": "white_rough_plaster",
+   "diffuse": "white_rough_plaster_diff_4k.jpg",
+   "normal": "white_rough_plaster_nor_gl_4k.exr",
+   "roughness": null
+  },
+  {
+   "id": "painted_plaster_wall",
+   "diffuse": "painted_plaster_wall_diff_4k.jpg",
+   "normal": "painted_plaster_wall_nor_gl_4k.exr",
+   "roughness": "painted_plaster_wall_rough_4k.exr"
+  },
+  {
+   "id": "rough_plaster_broken",
+   "diffuse": "rough_plaster_broken_diff_4k.jpg",
+   "normal": "rough_plaster_broken_nor_gl_4k.exr",
+   "roughness": "rough_plaster_broken_rough_4k.jpg"
+  },
+  {
+   "id": "square_cobblestone",
+   "diffuse": "square_cobblestone_diff_4k.jpg",
+   "normal": "square_cobblestone_nor_gl_4k.exr",
+   "roughness": "square_cobblestone_rough_4k.exr"
+  },
+  {
+   "id": "grey_plaster",
+   "diffuse": "grey_plaster_diff_4k.jpg",
+   "normal": "grey_plaster_nor_gl_4k.exr",
+   "roughness": "grey_plaster_rough_4k.jpg"
+  },
+  {
+   "id": "square_concrete_pavers",
+   "diffuse": "square_concrete_pavers_diff_4k.jpg",
+   "normal": "square_concrete_pavers_nor_gl_4k.exr",
+   "roughness": "square_concrete_pavers_rough_4k.exr"
+  },
+  {
+   "id": "cobblestone_floor_02",
+   "diffuse": "cobblestone_floor_02_diff_4k.jpg",
+   "normal": "cobblestone_floor_02_nor_gl_4k.exr",
+   "roughness": "cobblestone_floor_02_rough_4k.jpg"
+  },
+  {
+   "id": "grey_plaster_02",
+   "diffuse": "grey_plaster_02_diff_4k.jpg",
+   "normal": "grey_plaster_02_nor_gl_4k.exr",
+   "roughness": "grey_plaster_02_rough_4k.jpg"
+  },
+  {
+   "id": "rough_plasterbrick_05",
+   "diffuse": "rough_plasterbrick_05_diff_4k.jpg",
+   "normal": "rough_plasterbrick_05_nor_gl_4k.exr",
+   "roughness": "rough_plasterbrick_05_rough_4k.exr"
+  },
+  {
+   "id": "white_sandstone_bricks",
+   "diffuse": "white_sandstone_bricks_diff_4k.jpg",
+   "normal": "white_sandstone_bricks_nor_gl_4k.exr",
+   "roughness": "white_sandstone_bricks_rough_4k.jpg"
+  },
+  {
+   "id": "grey_plaster_03",
+   "diffuse": "grey_plaster_03_diff_4k.jpg",
+   "normal": "grey_plaster_03_nor_gl_4k.exr",
+   "roughness": "grey_plaster_03_rough_4k.jpg"
+  },
+  {
+   "id": "asphalt_floor",
+   "diffuse": "asphalt_floor_diff_4k.jpg",
+   "normal": "asphalt_floor_nor_gl_4k.exr",
+   "roughness": "asphalt_floor_rough_4k.exr"
+  },
+  {
+   "id": "cobblestone_floor_03",
+   "diffuse": "cobblestone_floor_03_diff_4k.jpg",
+   "normal": "cobblestone_floor_03_nor_gl_4k.exr",
+   "roughness": "cobblestone_floor_03_rough_4k.jpg"
+  },
+  {
+   "id": "medieval_red_brick",
+   "diffuse": "medieval_red_brick_diff_4k.jpg",
+   "normal": "medieval_red_brick_nor_gl_4k.exr",
+   "roughness": "medieval_red_brick_rough_4k.exr"
+  },
+  {
+   "id": "cracked_concrete",
+   "diffuse": "cracked_concrete_diff_4k.jpg",
+   "normal": "cracked_concrete_nor_gl_4k.exr",
+   "roughness": "cracked_concrete_rough_4k.exr"
+  },
+  {
+   "id": "medieval_wall_01",
+   "diffuse": "medieval_wall_01_diff_4k.jpg",
+   "normal": "medieval_wall_01_nor_gl_4k.exr",
+   "roughness": "medieval_wall_01_rough_4k.jpg"
+  },
+  {
+   "id": "precast_concrete_wall",
+   "diffuse": "precast_concrete_wall_diff_4k.jpg",
+   "normal": "precast_concrete_wall_nor_gl_4k.exr",
+   "roughness": "precast_concrete_wall_rough_4k.exr"
+  },
+  {
+   "id": "medieval_wall_02",
+   "diffuse": "medieval_wall_02_diff_4k.jpg",
+   "normal": "medieval_wall_02_nor_gl_4k.exr",
+   "roughness": "medieval_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "precast_stone_paving",
+   "diffuse": "precast_stone_paving_diff_4k.jpg",
+   "normal": "precast_stone_paving_nor_gl_4k.exr",
+   "roughness": "precast_stone_paving_rough_4k.exr"
+  },
+  {
+   "id": "cracked_concrete_wall",
+   "diffuse": "cracked_concrete_wall_diff_4k.jpg",
+   "normal": "cracked_concrete_wall_nor_gl_4k.exr",
+   "roughness": "cracked_concrete_wall_rough_4k.exr"
+  },
+  {
+   "id": "floor_pavement",
+   "diffuse": "floor_pavement_diff_4k.jpg",
+   "normal": "floor_pavement_nor_gl_4k.exr",
+   "roughness": "floor_pavement_rough_4k.exr"
+  },
+  {
+   "id": "grey_stone_path",
+   "diffuse": "grey_stone_path_diff_4k.jpg",
+   "normal": "grey_stone_path_nor_gl_4k.exr",
+   "roughness": "grey_stone_path_rough_4k.exr"
+  },
+  {
+   "id": "preconcrete_wall_001",
+   "diffuse": "preconcrete_wall_001_diff_4k.jpg",
+   "normal": "preconcrete_wall_001_nor_gl_4k.exr",
+   "roughness": "preconcrete_wall_001_rough_4k.jpg"
+  },
+  {
+   "id": "grey_tiles",
+   "diffuse": "grey_tiles_diff_4k.jpg",
+   "normal": "grey_tiles_nor_gl_4k.exr",
+   "roughness": "grey_tiles_rough_4k.exr"
+  },
+  {
+   "id": "patterned_brick_floor",
+   "diffuse": "patterned_brick_floor_diff_4k.jpg",
+   "normal": "patterned_brick_floor_nor_gl_4k.exr",
+   "roughness": "patterned_brick_floor_rough_4k.exr"
+  },
+  {
+   "id": "preconcrete_wall_001_long",
+   "diffuse": "preconcrete_wall_001_long_diff_4k.jpg",
+   "normal": "preconcrete_wall_001_long_nor_gl_4k.exr",
+   "roughness": "preconcrete_wall_001_long_rough_4k.exr"
+  },
+  {
+   "id": "grooved_concrete_driveway",
+   "diffuse": "grooved_concrete_driveway_diff_4k.jpg",
+   "normal": "grooved_concrete_driveway_nor_gl_4k.exr",
+   "roughness": "grooved_concrete_driveway_rough_4k.exr"
+  },
+  {
+   "id": "ground_grey",
+   "diffuse": "ground_grey_diff_4k.jpg",
+   "normal": "ground_grey_nor_gl_4k.exr",
+   "roughness": "ground_grey_rough_4k.jpg"
+  },
+  {
+   "id": "stenciled_brick_floor",
+   "diffuse": "stenciled_brick_floor_diff_4k.jpg",
+   "normal": "stenciled_brick_floor_nor_gl_4k.exr",
+   "roughness": "stenciled_brick_floor_rough_4k.exr"
+  },
+  {
+   "id": "hangar_concrete_floor",
+   "diffuse": "hangar_concrete_floor_diff_4k.jpg",
+   "normal": "hangar_concrete_floor_nor_gl_4k.exr",
+   "roughness": "hangar_concrete_floor_rough_4k.exr"
+  },
+  {
+   "id": "brushed_concrete",
+   "diffuse": "brushed_concrete_diff_4k.jpg",
+   "normal": "brushed_concrete_nor_gl_4k.exr",
+   "roughness": "brushed_concrete_rough_4k.exr"
+  },
+  {
+   "id": "damaged_concrete_floor",
+   "diffuse": "damaged_concrete_floor_diff_4k.jpg",
+   "normal": "damaged_concrete_floor_nor_gl_4k.exr",
+   "roughness": "damaged_concrete_floor_rough_4k.exr"
+  },
+  {
+   "id": "floor_tiles_09",
+   "diffuse": "floor_tiles_09_diff_4k.jpg",
+   "normal": "floor_tiles_09_nor_gl_4k.exr",
+   "roughness": "floor_tiles_09_rough_4k.jpg"
+  },
+  {
+   "id": "patterned_brick_wall_02",
+   "diffuse": "patterned_brick_wall_02_diff_4k.jpg",
+   "normal": "patterned_brick_wall_02_nor_gl_4k.exr",
+   "roughness": "patterned_brick_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_07",
+   "diffuse": "rock_wall_07_diff_4k.jpg",
+   "normal": "rock_wall_07_nor_gl_4k.exr",
+   "roughness": "rock_wall_07_rough_4k.exr"
+  },
+  {
+   "id": "stone_embedded_concrete",
+   "diffuse": "stone_embedded_concrete_diff_4k.jpg",
+   "normal": "stone_embedded_concrete_nor_gl_4k.exr",
+   "roughness": "stone_embedded_concrete_rough_4k.exr"
+  },
+  {
+   "id": "brushed_concrete_03",
+   "diffuse": "brushed_concrete_03_diff_4k.jpg",
+   "normal": "brushed_concrete_03_nor_gl_4k.exr",
+   "roughness": "brushed_concrete_03_rough_4k.exr"
+  },
+  {
+   "id": "concrete",
+   "diffuse": "concrete_diff_4k.jpg",
+   "normal": "concrete_nor_gl_4k.exr",
+   "roughness": "concrete_rough_4k.jpg"
+  },
+  {
+   "id": "damaged_concrete_floor_02",
+   "diffuse": "damaged_concrete_floor_02_diff_4k.jpg",
+   "normal": "damaged_concrete_floor_02_nor_gl_4k.exr",
+   "roughness": "damaged_concrete_floor_02_rough_4k.exr"
+  },
+  {
+   "id": "herringbone_concrete_tile",
+   "diffuse": "herringbone_concrete_tile_diff_4k.jpg",
+   "normal": "herringbone_concrete_tile_nor_gl_4k.exr",
+   "roughness": "herringbone_concrete_tile_rough_4k.exr"
+  },
+  {
+   "id": "wood_inlaid_concrete_wall",
+   "diffuse": "wood_inlaid_concrete_wall_diff_4k.jpg",
+   "normal": "wood_inlaid_concrete_wall_nor_gl_4k.exr",
+   "roughness": "wood_inlaid_concrete_wall_rough_4k.exr"
+  },
+  {
+   "id": "brushed_concrete_2",
+   "diffuse": "brushed_concrete_2_diff_4k.jpg",
+   "normal": "brushed_concrete_2_nor_gl_4k.exr",
+   "roughness": "brushed_concrete_2_rough_4k.exr"
+  },
+  {
+   "id": "concrete_block_wall",
+   "diffuse": "concrete_block_wall_diff_4k.jpg",
+   "normal": "concrete_block_wall_nor_gl_4k.exr",
+   "roughness": "concrete_block_wall_rough_4k.exr"
+  },
+  {
+   "id": "damaged_concrete_floor_03",
+   "diffuse": "damaged_concrete_floor_03_diff_4k.jpg",
+   "normal": "damaged_concrete_floor_03_nor_gl_4k.exr",
+   "roughness": "damaged_concrete_floor_03_rough_4k.exr"
+  },
+  {
+   "id": "patterned_clay_plaster",
+   "diffuse": "patterned_clay_plaster_diff_4k.jpg",
+   "normal": "patterned_clay_plaster_nor_gl_4k.exr",
+   "roughness": "patterned_clay_plaster_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_09",
+   "diffuse": "rock_wall_09_diff_4k.jpg",
+   "normal": "rock_wall_09_nor_gl_4k.exr",
+   "roughness": "rock_wall_09_rough_4k.exr"
+  },
+  {
+   "id": "beige_wall_001",
+   "diffuse": "beige_wall_001_diff_4k.jpg",
+   "normal": "beige_wall_001_nor_gl_4k.exr",
+   "roughness": "beige_wall_001_rough_4k.jpg"
+  },
+  {
+   "id": "concrete_block_wall_02",
+   "diffuse": "concrete_block_wall_02_diff_4k.jpg",
+   "normal": "concrete_block_wall_02_nor_gl_4k.exr",
+   "roughness": "concrete_block_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "rebar_reinforced_concrete",
+   "diffuse": "rebar_reinforced_concrete_diff_4k.jpg",
+   "normal": "rebar_reinforced_concrete_nor_gl_4k.exr",
+   "roughness": "rebar_reinforced_concrete_rough_4k.exr"
+  },
+  {
+   "id": "wood_inlaid_stone_wall",
+   "diffuse": "wood_inlaid_stone_wall_diff_4k.jpg",
+   "normal": "wood_inlaid_stone_wall_nor_gl_4k.exr",
+   "roughness": "wood_inlaid_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "beige_wall_002",
+   "diffuse": "beige_wall_002_diff_4k.jpg",
+   "normal": "beige_wall_002_nor_gl_4k.exr",
+   "roughness": "beige_wall_002_rough_4k.jpg"
+  },
+  {
+   "id": "damaged_plaster",
+   "diffuse": "damaged_plaster_diff_4k.jpg",
+   "normal": "damaged_plaster_nor_gl_4k.exr",
+   "roughness": "damaged_plaster_rough_4k.exr"
+  },
+  {
+   "id": "rectangular_facade_tiles",
+   "diffuse": "rectangular_facade_tiles_diff_4k.jpg",
+   "normal": "rectangular_facade_tiles_nor_gl_4k.exr",
+   "roughness": "rectangular_facade_tiles_rough_4k.exr"
+  },
+  {
+   "id": "concrete_brick_wall_001",
+   "diffuse": null,
+   "normal": "concrete_brick_wall_001_nor_gl_4k.exr",
+   "roughness": "concrete_brick_wall_001_rough_4k.jpg"
+  },
+  {
+   "id": "rectangular_facade_tiles_02",
+   "diffuse": "rectangular_facade_tiles_02_diff_4k.jpg",
+   "normal": "rectangular_facade_tiles_02_nor_gl_4k.exr",
+   "roughness": "rectangular_facade_tiles_02_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_12",
+   "diffuse": "rock_wall_12_diff_4k.jpg",
+   "normal": "rock_wall_12_nor_gl_4k.exr",
+   "roughness": "rock_wall_12_rough_4k.exr"
+  },
+  {
+   "id": "stone_pavers",
+   "diffuse": "stone_pavers_diff_4k.jpg",
+   "normal": "stone_pavers_nor_gl_4k.exr",
+   "roughness": "stone_pavers_rough_4k.exr"
+  },
+  {
+   "id": "concrete_debris",
+   "diffuse": "concrete_debris_diff_4k.jpg",
+   "normal": "concrete_debris_nor_gl_4k.exr",
+   "roughness": "concrete_debris_rough_4k.exr"
+  },
+  {
+   "id": "patterned_concrete_pavers",
+   "diffuse": "patterned_concrete_pavers_diff_4k.jpg",
+   "normal": "patterned_concrete_pavers_nor_gl_4k.exr",
+   "roughness": "patterned_concrete_pavers_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_13",
+   "diffuse": "rock_wall_13_diff_4k.jpg",
+   "normal": "rock_wall_13_nor_gl_4k.exr",
+   "roughness": "rock_wall_13_rough_4k.exr"
+  },
+  {
+   "id": "concrete_floor",
+   "diffuse": "concrete_floor_diff_4k.jpg",
+   "normal": "concrete_floor_nor_gl_4k.exr",
+   "roughness": "concrete_floor_rough_4k.exr"
+  },
+  {
+   "id": "patterned_concrete_pavers_02",
+   "diffuse": "patterned_concrete_pavers_02_diff_4k.jpg",
+   "normal": "patterned_concrete_pavers_02_nor_gl_4k.exr",
+   "roughness": "patterned_concrete_pavers_02_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_14",
+   "diffuse": "rock_wall_14_diff_4k.jpg",
+   "normal": "rock_wall_14_nor_gl_4k.exr",
+   "roughness": "rock_wall_14_rough_4k.exr"
+  },
+  {
+   "id": "concrete_floor_01",
+   "diffuse": "concrete_floor_01_diff_4k.jpg",
+   "normal": "concrete_floor_01_nor_gl_4k.exr",
+   "roughness": "concrete_floor_01_rough_4k.jpg"
+  },
+  {
+   "id": "patterned_concrete_pavers_03",
+   "diffuse": "patterned_concrete_pavers_03_diff_4k.jpg",
+   "normal": "patterned_concrete_pavers_03_nor_gl_4k.exr",
+   "roughness": "patterned_concrete_pavers_03_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_15",
+   "diffuse": "rock_wall_15_diff_4k.jpg",
+   "normal": "rock_wall_15_nor_gl_4k.exr",
+   "roughness": "rock_wall_15_rough_4k.exr"
+  },
+  {
+   "id": "concrete_floor_02",
+   "diffuse": "concrete_floor_02_diff_4k.jpg",
+   "normal": "concrete_floor_02_nor_gl_4k.exr",
+   "roughness": "concrete_floor_02_rough_4k.jpg"
+  },
+  {
+   "id": "hexagonal_concrete_paving",
+   "diffuse": "hexagonal_concrete_paving_diff_4k.jpg",
+   "normal": "hexagonal_concrete_paving_nor_gl_4k.exr",
+   "roughness": "hexagonal_concrete_paving_rough_4k.exr"
+  },
+  {
+   "id": "patterned_concrete_wall",
+   "diffuse": "patterned_concrete_wall_diff_4k.jpg",
+   "normal": "patterned_concrete_wall_nor_gl_4k.exr",
+   "roughness": "patterned_concrete_wall_rough_4k.exr"
+  },
+  {
+   "id": "concrete_floor_03",
+   "diffuse": "concrete_floor_03_diff_4k.jpg",
+   "normal": "concrete_floor_03_nor_gl_4k.exr",
+   "roughness": "concrete_floor_03_rough_4k.exr"
+  },
+  {
+   "id": "concrete_floor_damaged_01",
+   "diffuse": "concrete_floor_damaged_01_diff_4k.jpg",
+   "normal": "concrete_floor_damaged_01_nor_gl_4k.exr",
+   "roughness": "concrete_floor_damaged_01_rough_4k.exr"
+  },
+  {
+   "id": "interlocking_concrete_pavers",
+   "diffuse": "interlocking_concrete_pavers_diff_4k.jpg",
+   "normal": "interlocking_concrete_pavers_nor_gl_4k.exr",
+   "roughness": "interlocking_concrete_pavers_rough_4k.exr"
+  },
+  {
+   "id": "sand_01",
+   "diffuse": "sand_01_diff_4k.jpg",
+   "normal": "sand_01_nor_gl_4k.exr",
+   "roughness": "sand_01_rough_4k.jpg"
+  },
+  {
+   "id": "blue_plaster_weathered",
+   "diffuse": "blue_plaster_weathered_diff_4k.jpg",
+   "normal": "blue_plaster_weathered_nor_gl_4k.exr",
+   "roughness": "blue_plaster_weathered_rough_4k.exr"
+  },
+  {
+   "id": "concrete_floor_painted",
+   "diffuse": "concrete_floor_painted_diff_4k.jpg",
+   "normal": "concrete_floor_painted_nor_gl_4k.exr",
+   "roughness": "concrete_floor_painted_rough_4k.jpg"
+  },
+  {
+   "id": "patterned_plaster_wall",
+   "diffuse": "patterned_plaster_wall_diff_4k.jpg",
+   "normal": "patterned_plaster_wall_nor_gl_4k.exr",
+   "roughness": "patterned_plaster_wall_rough_4k.exr"
+  },
+  {
+   "id": "stone_wall_03",
+   "diffuse": "stone_wall_03_diff_4k.jpg",
+   "normal": "stone_wall_03_nor_gl_4k.exr",
+   "roughness": "stone_wall_03_rough_4k.exr"
+  }
+ ],
+ "ground": [
+  {
+   "id": "moon_flat_macro_02",
+   "diffuse": "moon_flat_macro_02_diff_4k.jpg",
+   "normal": "moon_flat_macro_02_nor_gl_4k.exr",
+   "roughness": "moon_flat_macro_02_rough_4k.exr"
+  },
+  {
+   "id": "patterned_slate_tiles",
+   "diffuse": "patterned_slate_tiles_diff_4k.jpg",
+   "normal": "patterned_slate_tiles_nor_gl_4k.exr",
+   "roughness": "patterned_slate_tiles_rough_4k.exr"
+  },
+  {
+   "id": "rocks_ground_04",
+   "diffuse": "rocks_ground_04_diff_4k.jpg",
+   "normal": "rocks_ground_04_nor_gl_4k.exr",
+   "roughness": "rocks_ground_04_rough_4k.jpg"
+  },
+  {
+   "id": "sand_03",
+   "diffuse": "sand_03_diff_4k.jpg",
+   "normal": "sand_03_nor_gl_4k.exr",
+   "roughness": "sand_03_rough_4k.exr"
+  },
+  {
+   "id": "stone_wall_04",
+   "diffuse": "stone_wall_04_diff_4k.jpg",
+   "normal": "stone_wall_04_nor_gl_4k.exr",
+   "roughness": "stone_wall_04_rough_4k.exr"
+  },
+  {
+   "id": "box_profile_metal_sheet",
+   "diffuse": "box_profile_metal_sheet_diff_4k.jpg",
+   "normal": "box_profile_metal_sheet_nor_gl_4k.exr",
+   "roughness": "box_profile_metal_sheet_rough_4k.exr"
+  },
+  {
+   "id": "ceramic_roof_01",
+   "diffuse": "ceramic_roof_01_diff_4k.jpg",
+   "normal": "ceramic_roof_01_nor_gl_4k.exr",
+   "roughness": "ceramic_roof_01_rough_4k.jpg"
+  },
+  {
+   "id": "denim_fabric",
+   "diffuse": "denim_fabric_diff_4k.jpg",
+   "normal": "denim_fabric_nor_gl_4k.exr",
+   "roughness": "denim_fabric_rough_4k.jpg"
+  },
+  {
+   "id": "forrest_sand_01",
+   "diffuse": "forrest_sand_01_diff_4k.jpg",
+   "normal": "forrest_sand_01_nor_gl_4k.exr",
+   "roughness": "forrest_sand_01_rough_4k.jpg"
+  },
+  {
+   "id": "denim_fabric_03",
+   "diffuse": "denim_fabric_03_diff_4k.jpg",
+   "normal": "denim_fabric_03_nor_gl_4k.exr",
+   "roughness": "denim_fabric_03_rough_4k.exr"
+  },
+  {
+   "id": "ganges_river_pebbles",
+   "diffuse": "ganges_river_pebbles_diff_4k.jpg",
+   "normal": "ganges_river_pebbles_nor_gl_4k.exr",
+   "roughness": "ganges_river_pebbles_rough_4k.exr"
+  },
+  {
+   "id": "moon_footprints_01",
+   "diffuse": "moon_footprints_01_diff_4k.jpg",
+   "normal": "moon_footprints_01_nor_gl_4k.exr",
+   "roughness": "moon_footprints_01_rough_4k.exr"
+  },
+  {
+   "id": "pavement_01",
+   "diffuse": "pavement_01_diff_4k.jpg",
+   "normal": "pavement_01_nor_gl_4k.exr",
+   "roughness": "pavement_01_rough_4k.jpg"
+  },
+  {
+   "id": "rocks_ground_05",
+   "diffuse": "rocks_ground_05_diff_4k.jpg",
+   "normal": "rocks_ground_05_nor_gl_4k.exr",
+   "roughness": "rocks_ground_05_rough_4k.jpg"
+  },
+  {
+   "id": "stone_wall_05",
+   "diffuse": "stone_wall_05_diff_4k.jpg",
+   "normal": "stone_wall_05_nor_gl_4k.exr",
+   "roughness": "stone_wall_05_rough_4k.exr"
+  },
+  {
+   "id": "denim_fabric_04",
+   "diffuse": "denim_fabric_04_diff_4k.jpg",
+   "normal": "denim_fabric_04_nor_gl_4k.exr",
+   "roughness": "denim_fabric_04_rough_4k.exr"
+  },
+  {
+   "id": "japanese_stone_wall",
+   "diffuse": "japanese_stone_wall_diff_4k.jpg",
+   "normal": "japanese_stone_wall_nor_gl_4k.exr",
+   "roughness": "japanese_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "moon_footprints_02",
+   "diffuse": "moon_footprints_02_diff_4k.jpg",
+   "normal": "moon_footprints_02_nor_gl_4k.exr",
+   "roughness": "moon_footprints_02_rough_4k.exr"
+  },
+  {
+   "id": "rocks_ground_06",
+   "diffuse": "rocks_ground_06_diff_4k.jpg",
+   "normal": "rocks_ground_06_nor_gl_4k.exr",
+   "roughness": "rocks_ground_06_rough_4k.jpg"
+  },
+  {
+   "id": "stony_dirt_path",
+   "diffuse": "stony_dirt_path_diff_4k.jpg",
+   "normal": "stony_dirt_path_nor_gl_4k.exr",
+   "roughness": "stony_dirt_path_rough_4k.exr"
+  },
+  {
+   "id": "denim_fabric_05",
+   "diffuse": "denim_fabric_05_diff_4k.jpg",
+   "normal": "denim_fabric_05_nor_gl_4k.exr",
+   "roughness": "denim_fabric_05_rough_4k.exr"
+  },
+  {
+   "id": "gingham_check",
+   "diffuse": "gingham_check_diff_4k.jpg",
+   "normal": "gingham_check_nor_gl_4k.exr",
+   "roughness": "gingham_check_rough_4k.exr"
+  },
+  {
+   "id": "moon_macro_01",
+   "diffuse": "moon_macro_01_diff_4k.jpg",
+   "normal": "moon_macro_01_nor_gl_4k.exr",
+   "roughness": "moon_macro_01_rough_4k.exr"
+  },
+  {
+   "id": "rocks_ground_08",
+   "diffuse": "rocks_ground_08_diff_4k.jpg",
+   "normal": "rocks_ground_08_nor_gl_4k.exr",
+   "roughness": "rocks_ground_08_rough_4k.jpg"
+  },
+  {
+   "id": "sandstone_blocks_08",
+   "diffuse": "sandstone_blocks_08_diff_4k.jpg",
+   "normal": "sandstone_blocks_08_nor_gl_4k.exr",
+   "roughness": "sandstone_blocks_08_rough_4k.jpg"
+  },
+  {
+   "id": "stretch_poplin",
+   "diffuse": "stretch_poplin_diff_4k.jpg",
+   "normal": "stretch_poplin_nor_gl_4k.exr",
+   "roughness": "stretch_poplin_rough_4k.exr"
+  },
+  {
+   "id": "denim_fabric_06",
+   "diffuse": "denim_fabric_06_diff_4k.jpg",
+   "normal": "denim_fabric_06_nor_gl_4k.exr",
+   "roughness": "denim_fabric_06_rough_4k.exr"
+  },
+  {
+   "id": "granite_tile",
+   "diffuse": "granite_tile_diff_4k.jpg",
+   "normal": "granite_tile_nor_gl_4k.exr",
+   "roughness": "granite_tile_rough_4k.exr"
+  },
+  {
+   "id": "moon_meteor_01",
+   "diffuse": "moon_meteor_01_diff_4k.jpg",
+   "normal": "moon_meteor_01_nor_gl_4k.exr",
+   "roughness": "moon_meteor_01_rough_4k.exr"
+  },
+  {
+   "id": "red_dirt_mud_01",
+   "diffuse": "red_dirt_mud_01_diff_4k.jpg",
+   "normal": "red_dirt_mud_01_nor_gl_4k.exr",
+   "roughness": "red_dirt_mud_01_rough_4k.jpg"
+  },
+  {
+   "id": "rocks_ground_09",
+   "diffuse": "rocks_ground_09_diff_4k.jpg",
+   "normal": "rocks_ground_09_nor_gl_4k.exr",
+   "roughness": "rocks_ground_09_rough_4k.jpg"
+  },
+  {
+   "id": "denmin_fabric_02",
+   "diffuse": "denmin_fabric_02_diff_4k.jpg",
+   "normal": "denmin_fabric_02_nor_gl_4k.exr",
+   "roughness": "denmin_fabric_02_rough_4k.exr"
+  },
+  {
+   "id": "granite_tile_02",
+   "diffuse": "granite_tile_02_diff_4k.jpg",
+   "normal": "granite_tile_02_nor_gl_4k.exr",
+   "roughness": "granite_tile_02_rough_4k.exr"
+  },
+  {
+   "id": "jersey_melange",
+   "diffuse": "jersey_melange_diff_4k.jpg",
+   "normal": "jersey_melange_nor_gl_4k.exr",
+   "roughness": "jersey_melange_rough_4k.exr"
+  },
+  {
+   "id": "moon_meteor_02",
+   "diffuse": "moon_meteor_02_diff_4k.jpg",
+   "normal": "moon_meteor_02_nor_gl_4k.exr",
+   "roughness": "moon_meteor_02_rough_4k.exr"
+  },
+  {
+   "id": "red_laterite_soil_stones",
+   "diffuse": "red_laterite_soil_stones_diff_4k.jpg",
+   "normal": "red_laterite_soil_stones_nor_gl_4k.exr",
+   "roughness": "red_laterite_soil_stones_rough_4k.exr"
+  },
+  {
+   "id": "rocky_gravel",
+   "diffuse": "rocky_gravel_diff_4k.jpg",
+   "normal": "rocky_gravel_nor_gl_4k.exr",
+   "roughness": "rocky_gravel_rough_4k.exr"
+  },
+  {
+   "id": "clay_block_wall",
+   "diffuse": "clay_block_wall_diff_4k.jpg",
+   "normal": "clay_block_wall_nor_gl_4k.exr",
+   "roughness": "clay_block_wall_rough_4k.exr"
+  },
+  {
+   "id": "granite_tile_03",
+   "diffuse": "granite_tile_03_diff_4k.jpg",
+   "normal": "granite_tile_03_nor_gl_4k.exr",
+   "roughness": "granite_tile_03_rough_4k.exr"
+  },
+  {
+   "id": "jogging_melange",
+   "diffuse": "jogging_melange_diff_4k.jpg",
+   "normal": "jogging_melange_nor_gl_4k.exr",
+   "roughness": "jogging_melange_rough_4k.exr"
+  },
+  {
+   "id": "moon_track_01",
+   "diffuse": "moon_track_01_diff_4k.jpg",
+   "normal": "moon_track_01_nor_gl_4k.exr",
+   "roughness": "moon_track_01_rough_4k.exr"
+  },
+  {
+   "id": "red_mud_stones",
+   "diffuse": "red_mud_stones_diff_4k.jpg",
+   "normal": "red_mud_stones_nor_gl_4k.exr",
+   "roughness": "red_mud_stones_rough_4k.jpg"
+  },
+  {
+   "id": "rocky_terrain",
+   "diffuse": "rocky_terrain_diff_4k.jpg",
+   "normal": "rocky_terrain_nor_gl_4k.exr",
+   "roughness": "rocky_terrain_rough_4k.exr"
+  },
+  {
+   "id": "sandy_gravel",
+   "diffuse": "sandy_gravel_diff_4k.jpg",
+   "normal": "sandy_gravel_nor_gl_4k.exr",
+   "roughness": "sandy_gravel_rough_4k.exr"
+  },
+  {
+   "id": "wool_boucle",
+   "diffuse": "wool_boucle_diff_4k.jpg",
+   "normal": "wool_boucle_nor_gl_4k.exr",
+   "roughness": "wool_boucle_rough_4k.exr"
+  },
+  {
+   "id": "dirt",
+   "diffuse": "dirt_diff_4k.jpg",
+   "normal": "dirt_nor_gl_4k.exr",
+   "roughness": "dirt_rough_4k.exr"
+  },
+  {
+   "id": "granite_tile_04",
+   "diffuse": "granite_tile_04_diff_4k.jpg",
+   "normal": "granite_tile_04_nor_gl_4k.exr",
+   "roughness": "granite_tile_04_rough_4k.exr"
+  },
+  {
+   "id": "moon_track_02",
+   "diffuse": "moon_track_02_diff_4k.jpg",
+   "normal": "moon_track_02_nor_gl_4k.exr",
+   "roughness": "moon_track_02_rough_4k.exr"
+  },
+  {
+   "id": "rocky_terrain_02",
+   "diffuse": "rocky_terrain_02_diff_4k.jpg",
+   "normal": "rocky_terrain_02_nor_gl_4k.exr",
+   "roughness": "rocky_terrain_02_rough_4k.exr"
+  },
+  {
+   "id": "sandy_gravel_02",
+   "diffuse": "sandy_gravel_02_diff_4k.jpg",
+   "normal": "sandy_gravel_02_nor_gl_4k.exr",
+   "roughness": "sandy_gravel_02_rough_4k.exr"
+  },
+  {
+   "id": "worn_asphalt",
+   "diffuse": "worn_asphalt_diff_4k.jpg",
+   "normal": "worn_asphalt_nor_gl_4k.exr",
+   "roughness": "worn_asphalt_rough_4k.exr"
+  },
+  {
+   "id": "dirt_aerial_02",
+   "diffuse": "dirt_aerial_02_diff_4k.jpg",
+   "normal": "dirt_aerial_02_nor_gl_4k.exr",
+   "roughness": "dirt_aerial_02_rough_4k.jpg"
+  },
+  {
+   "id": "granite_wall",
+   "diffuse": "granite_wall_diff_4k.jpg",
+   "normal": "granite_wall_nor_gl_4k.exr",
+   "roughness": "granite_wall_rough_4k.exr"
+  },
+  {
+   "id": "knitted_fleece",
+   "diffuse": "knitted_fleece_diff_4k.jpg",
+   "normal": "knitted_fleece_nor_gl_4k.exr",
+   "roughness": "knitted_fleece_rough_4k.exr"
+  },
+  {
+   "id": "moon_track_03",
+   "diffuse": "moon_track_03_diff_4k.jpg",
+   "normal": "moon_track_03_nor_gl_4k.exr",
+   "roughness": "moon_track_03_rough_4k.exr"
+  },
+  {
+   "id": "red_sand",
+   "diffuse": "red_sand_diff_4k.jpg",
+   "normal": "red_sand_nor_gl_4k.exr",
+   "roughness": "red_sand_rough_4k.exr"
+  },
+  {
+   "id": "rocky_terrain_03",
+   "diffuse": "rocky_terrain_03_diff_4k.jpg",
+   "normal": "rocky_terrain_03_nor_gl_4k.exr",
+   "roughness": "rocky_terrain_03_rough_4k.exr"
+  },
+  {
+   "id": "scuba_suede",
+   "diffuse": "scuba_suede_diff_4k.jpg",
+   "normal": "scuba_suede_nor_gl_4k.exr",
+   "roughness": "scuba_suede_rough_4k.exr"
+  },
+  {
+   "id": "clay_roof_tiles",
+   "diffuse": "clay_roof_tiles_diff_4k.jpg",
+   "normal": "clay_roof_tiles_nor_gl_4k.exr",
+   "roughness": "clay_roof_tiles_rough_4k.exr"
+  },
+  {
+   "id": "dirt_aerial_03",
+   "diffuse": "dirt_aerial_03_diff_4k.jpg",
+   "normal": "dirt_aerial_03_nor_gl_4k.exr",
+   "roughness": "dirt_aerial_03_rough_4k.jpg"
+  },
+  {
+   "id": "moon_track_04",
+   "diffuse": "moon_track_04_diff_4k.jpg",
+   "normal": "moon_track_04_nor_gl_4k.exr",
+   "roughness": "moon_track_04_rough_4k.exr"
+  },
+  {
+   "id": "rocky_trail",
+   "diffuse": "rocky_trail_diff_4k.jpg",
+   "normal": "rocky_trail_nor_gl_4k.exr",
+   "roughness": "rocky_trail_rough_4k.exr"
+  },
+  {
+   "id": "tatami_mat",
+   "diffuse": "tatami_mat_diff_4k.jpg",
+   "normal": "tatami_mat_nor_gl_4k.exr",
+   "roughness": "tatami_mat_rough_4k.exr"
+  },
+  {
+   "id": "clay_roof_tiles_02",
+   "diffuse": "clay_roof_tiles_02_diff_4k.jpg",
+   "normal": "clay_roof_tiles_02_nor_gl_4k.exr",
+   "roughness": "clay_roof_tiles_02_rough_4k.exr"
+  },
+  {
+   "id": "rocky_trail_02",
+   "diffuse": "rocky_trail_02_diff_4k.jpg",
+   "normal": "rocky_trail_02_nor_gl_4k.exr",
+   "roughness": "rocky_trail_02_rough_4k.exr"
+  },
+  {
+   "id": "seaside_rock",
+   "diffuse": "seaside_rock_diff_4k.jpg",
+   "normal": "seaside_rock_nor_gl_4k.exr",
+   "roughness": "seaside_rock_rough_4k.exr"
+  },
+  {
+   "id": "terlenka",
+   "diffuse": "terlenka_diff_4k.jpg",
+   "normal": "terlenka_nor_gl_4k.exr",
+   "roughness": "terlenka_rough_4k.exr"
+  },
+  {
+   "id": "clay_roof_tiles_03",
+   "diffuse": "clay_roof_tiles_03_diff_4k.jpg",
+   "normal": "clay_roof_tiles_03_nor_gl_4k.exr",
+   "roughness": "clay_roof_tiles_03_rough_4k.exr"
+  },
+  {
+   "id": "dirty_carpet",
+   "diffuse": "dirty_carpet_diff_4k.jpg",
+   "normal": "dirty_carpet_nor_gl_4k.exr",
+   "roughness": "dirty_carpet_rough_4k.exr"
+  },
+  {
+   "id": "grass_path_2",
+   "diffuse": "grass_path_2_diff_4k.jpg",
+   "normal": "grass_path_2_nor_gl_4k.exr",
+   "roughness": "grass_path_2_rough_4k.jpg"
+  },
+  {
+   "id": "red_slate_roof_tiles_01",
+   "diffuse": "red_slate_roof_tiles_01_diff_4k.jpg",
+   "normal": "red_slate_roof_tiles_01_nor_gl_4k.exr",
+   "roughness": "red_slate_roof_tiles_01_rough_4k.jpg"
+  },
+  {
+   "id": "roof_07",
+   "diffuse": "roof_07_diff_4k.jpg",
+   "normal": "roof_07_nor_gl_4k.exr",
+   "roughness": "roof_07_rough_4k.jpg"
+  },
+  {
+   "id": "terrain_red_01",
+   "diffuse": "terrain_red_01_diff_4k.jpg",
+   "normal": "terrain_red_01_nor_gl_4k.exr",
+   "roughness": "terrain_red_01_rough_4k.jpg"
+  },
+  {
+   "id": "worn_corrugated_iron",
+   "diffuse": "worn_corrugated_iron_diff_4k.jpg",
+   "normal": "worn_corrugated_iron_nor_gl_4k.exr",
+   "roughness": "worn_corrugated_iron_rough_4k.exr"
+  },
+  {
+   "id": "clean_pebbles",
+   "diffuse": "clean_pebbles_diff_4k.jpg",
+   "normal": "clean_pebbles_nor_gl_4k.exr",
+   "roughness": "clean_pebbles_rough_4k.exr"
+  },
+  {
+   "id": "grass_path_3",
+   "diffuse": "grass_path_3_diff_4k.jpg",
+   "normal": "grass_path_3_nor_gl_4k.exr",
+   "roughness": "grass_path_3_rough_4k.jpg"
+  },
+  {
+   "id": "pebble_ground_01",
+   "diffuse": "pebble_ground_01_diff_4k.jpg",
+   "normal": "pebble_ground_01_nor_gl_4k.exr",
+   "roughness": "pebble_ground_01_rough_4k.jpg"
+  },
+  {
+   "id": "reed_roof_03",
+   "diffuse": "reed_roof_03_diff_4k.jpg",
+   "normal": "reed_roof_03_nor_gl_4k.exr",
+   "roughness": "reed_roof_03_rough_4k.jpg"
+  },
+  {
+   "id": "roof_09",
+   "diffuse": "roof_09_diff_4k.jpg",
+   "normal": "roof_09_nor_gl_4k.exr",
+   "roughness": "roof_09_rough_4k.jpg"
+  },
+  {
+   "id": "terrazzo_tiles",
+   "diffuse": "terrazzo_tiles_diff_4k.jpg",
+   "normal": "terrazzo_tiles_nor_gl_4k.exr",
+   "roughness": "terrazzo_tiles_rough_4k.exr"
+  },
+  {
+   "id": "cliff_side",
+   "diffuse": "cliff_side_diff_4k.jpg",
+   "normal": "cliff_side_nor_gl_4k.exr",
+   "roughness": "cliff_side_rough_4k.exr"
+  },
+  {
+   "id": "dirty_tiles",
+   "diffuse": "dirty_tiles_diff_4k.jpg",
+   "normal": "dirty_tiles_nor_gl_4k.exr",
+   "roughness": "dirty_tiles_rough_4k.exr"
+  },
+  {
+   "id": "large_floor_tiles_02",
+   "diffuse": "large_floor_tiles_02_diff_4k.jpg",
+   "normal": "large_floor_tiles_02_nor_gl_4k.exr",
+   "roughness": "large_floor_tiles_02_rough_4k.jpg"
+  },
+  {
+   "id": "pebbles",
+   "diffuse": "pebbles_diff_4k.jpg",
+   "normal": "pebbles_nor_gl_4k.exr",
+   "roughness": "pebbles_rough_4k.exr"
+  },
+  {
+   "id": "reed_roof_04",
+   "diffuse": "reed_roof_04_diff_4k.jpg",
+   "normal": "reed_roof_04_nor_gl_4k.exr",
+   "roughness": "reed_roof_04_rough_4k.jpg"
+  },
+  {
+   "id": "roof_3",
+   "diffuse": "roof_3_diff_4k.jpg",
+   "normal": "roof_3_nor_gl_4k.exr",
+   "roughness": "roof_3_rough_4k.jpg"
+  },
+  {
+   "id": "terry_cloth",
+   "diffuse": "terry_cloth_diff_4k.jpg",
+   "normal": "terry_cloth_nor_gl_4k.exr",
+   "roughness": "terry_cloth_rough_4k.exr"
+  },
+  {
+   "id": "aerial_asphalt_01",
+   "diffuse": "aerial_asphalt_01_diff_4k.jpg",
+   "normal": "aerial_asphalt_01_nor_gl_4k.exr",
+   "roughness": "aerial_asphalt_01_rough_4k.jpg"
+  },
+  {
+   "id": "climbing_wall",
+   "diffuse": "climbing_wall_diff_4k.jpg",
+   "normal": "climbing_wall_nor_gl_4k.exr",
+   "roughness": "climbing_wall_rough_4k.exr"
+  },
+  {
+   "id": "gravel",
+   "diffuse": "gravel_diff_4k.jpg",
+   "normal": "gravel_nor_gl_4k.exr",
+   "roughness": "gravel_rough_4k.exr"
+  },
+  {
+   "id": "large_grey_tiles",
+   "diffuse": "large_grey_tiles_diff_4k.jpg",
+   "normal": "large_grey_tiles_nor_gl_4k.exr",
+   "roughness": "large_grey_tiles_rough_4k.jpg"
+  },
+  {
+   "id": "mossy_rock",
+   "diffuse": "mossy_rock_diff_4k.jpg",
+   "normal": "mossy_rock_nor_gl_4k.exr",
+   "roughness": "mossy_rock_rough_4k.exr"
+  },
+  {
+   "id": "roof_slates_02",
+   "diffuse": "roof_slates_02_diff_4k.jpg",
+   "normal": "roof_slates_02_nor_gl_4k.exr",
+   "roughness": "roof_slates_02_rough_4k.jpg"
+  },
+  {
+   "id": "shell_floor_01",
+   "diffuse": "shell_floor_01_diff_4k.jpg",
+   "normal": "shell_floor_01_nor_gl_4k.exr",
+   "roughness": "shell_floor_01_rough_4k.jpg"
+  },
+  {
+   "id": "thatch_roof_angled",
+   "diffuse": "thatch_roof_angled_diff_4k.jpg",
+   "normal": "thatch_roof_angled_nor_gl_4k.exr",
+   "roughness": "thatch_roof_angled_rough_4k.exr"
+  },
+  {
+   "id": "aerial_beach_01",
+   "diffuse": "aerial_beach_01_diff_4k.jpg",
+   "normal": "aerial_beach_01_nor_gl_4k.exr",
+   "roughness": "aerial_beach_01_rough_4k.jpg"
+  },
+  {
+   "id": "large_pebbles",
+   "diffuse": "large_pebbles_diff_4k.jpg",
+   "normal": "large_pebbles_nor_gl_4k.exr",
+   "roughness": "large_pebbles_rough_4k.exr"
+  },
+  {
+   "id": "ribbed_corduroy",
+   "diffuse": "ribbed_corduroy_diff_4k.jpg",
+   "normal": "ribbed_corduroy_nor_gl_4k.exr",
+   "roughness": "ribbed_corduroy_rough_4k.exr"
+  },
+  {
+   "id": "roof_slates_03",
+   "diffuse": "roof_slates_03_diff_4k.jpg",
+   "normal": "roof_slates_03_nor_gl_4k.exr",
+   "roughness": "roof_slates_03_rough_4k.exr"
+  },
+  {
+   "id": "tiger_rock",
+   "diffuse": "tiger_rock_diff_4k.jpg",
+   "normal": "tiger_rock_nor_gl_4k.exr",
+   "roughness": "tiger_rock_rough_4k.exr"
+  },
+  {
+   "id": "aerial_beach_02",
+   "diffuse": "aerial_beach_02_diff_4k.jpg",
+   "normal": "aerial_beach_02_nor_gl_4k.exr",
+   "roughness": "aerial_beach_02_rough_4k.jpg"
+  },
+  {
+   "id": "riet_01",
+   "diffuse": "riet_01_diff_4k.jpg",
+   "normal": "riet_01_nor_gl_4k.exr",
+   "roughness": "riet_01_rough_4k.jpg"
+  },
+  {
+   "id": "roof_tiles",
+   "diffuse": "roof_tiles_diff_4k.jpg",
+   "normal": "roof_tiles_nor_gl_4k.exr",
+   "roughness": "roof_tiles_rough_4k.exr"
+  },
+  {
+   "id": "slab_tiles",
+   "diffuse": "slab_tiles_diff_4k.jpg",
+   "normal": "slab_tiles_nor_gl_4k.exr",
+   "roughness": "slab_tiles_rough_4k.exr"
+  },
+  {
+   "id": "tiled_floor_001",
+   "diffuse": null,
+   "normal": "tiled_floor_001_nor_gl_4k.exr",
+   "roughness": "tiled_floor_001_rough_4k.jpg"
+  },
+  {
+   "id": "worn_rock_natural_01",
+   "diffuse": "worn_rock_natural_01_diff_4k.jpg",
+   "normal": "worn_rock_natural_01_nor_gl_4k.exr",
+   "roughness": "worn_rock_natural_01_rough_4k.exr"
+  },
+  {
+   "id": "aerial_beach_03",
+   "diffuse": "aerial_beach_03_diff_4k.jpg",
+   "normal": "aerial_beach_03_nor_gl_4k.exr",
+   "roughness": "aerial_beach_03_rough_4k.jpg"
+  },
+  {
+   "id": "coast_land_rocks_01",
+   "diffuse": "coast_land_rocks_01_diff_4k.jpg",
+   "normal": "coast_land_rocks_01_nor_gl_4k.exr",
+   "roughness": "coast_land_rocks_01_rough_4k.exr"
+  },
+  {
+   "id": "dry_decay_leaves",
+   "diffuse": "dry_decay_leaves_diff_4k.jpg",
+   "normal": "dry_decay_leaves_nor_gl_4k.exr",
+   "roughness": "dry_decay_leaves_rough_4k.exr"
+  },
+  {
+   "id": "large_sandstone_blocks",
+   "diffuse": "large_sandstone_blocks_diff_4k.jpg",
+   "normal": "large_sandstone_blocks_nor_gl_4k.exr",
+   "roughness": "large_sandstone_blocks_rough_4k.exr"
+  },
+  {
+   "id": "mud_cracked_dry_03",
+   "diffuse": "mud_cracked_dry_03_diff_4k.jpg",
+   "normal": "mud_cracked_dry_03_nor_gl_4k.exr",
+   "roughness": "mud_cracked_dry_03_rough_4k.exr"
+  },
+  {
+   "id": "river_small_rocks",
+   "diffuse": "river_small_rocks_diff_4k.jpg",
+   "normal": "river_small_rocks_nor_gl_4k.exr",
+   "roughness": "river_small_rocks_rough_4k.exr"
+  },
+  {
+   "id": "roof_tiles_14",
+   "diffuse": "roof_tiles_14_diff_4k.jpg",
+   "normal": "roof_tiles_14_nor_gl_4k.exr",
+   "roughness": "roof_tiles_14_rough_4k.jpg"
+  },
+  {
+   "id": "worn_shutter",
+   "diffuse": "worn_shutter_diff_4k.jpg",
+   "normal": "worn_shutter_nor_gl_4k.exr",
+   "roughness": "worn_shutter_rough_4k.exr"
+  },
+  {
+   "id": "aerial_grass_rock",
+   "diffuse": "aerial_grass_rock_diff_4k.jpg",
+   "normal": "aerial_grass_rock_nor_gl_4k.exr",
+   "roughness": "aerial_grass_rock_rough_4k.jpg"
+  },
+  {
+   "id": "coast_sand_01",
+   "diffuse": "coast_sand_01_diff_4k.jpg",
+   "normal": "coast_sand_01_nor_gl_4k.exr",
+   "roughness": "coast_sand_01_rough_4k.exr"
+  },
+  {
+   "id": "dry_ground_01",
+   "diffuse": "dry_ground_01_diff_4k.jpg",
+   "normal": "dry_ground_01_nor_gl_4k.exr",
+   "roughness": "dry_ground_01_rough_4k.jpg"
+  },
+  {
+   "id": "mud_cracked_dry_riverbed_002",
+   "diffuse": "mud_cracked_dry_riverbed_002_diff_4k.jpg",
+   "normal": "mud_cracked_dry_riverbed_002_nor_gl_4k.exr",
+   "roughness": "mud_cracked_dry_riverbed_002_rough_4k.exr"
+  },
+  {
+   "id": "rock_01",
+   "diffuse": "rock_01_diff_4k.jpg",
+   "normal": "rock_01_nor_gl_4k.exr",
+   "roughness": "rock_01_rough_4k.jpg"
+  },
+  {
+   "id": "roots",
+   "diffuse": "roots_diff_4k.jpg",
+   "normal": "roots_nor_gl_4k.exr",
+   "roughness": "roots_rough_4k.exr"
+  },
+  {
+   "id": "slate_floor",
+   "diffuse": "slate_floor_diff_4k.jpg",
+   "normal": "slate_floor_nor_gl_4k.exr",
+   "roughness": "slate_floor_rough_4k.exr"
+  },
+  {
+   "id": "worn_tile_floor",
+   "diffuse": "worn_tile_floor_diff_4k.jpg",
+   "normal": "worn_tile_floor_nor_gl_4k.exr",
+   "roughness": "worn_tile_floor_rough_4k.exr"
+  },
+  {
+   "id": "aerial_ground_rock",
+   "diffuse": "aerial_ground_rock_diff_4k.jpg",
+   "normal": "aerial_ground_rock_nor_gl_4k.exr",
+   "roughness": "aerial_ground_rock_rough_4k.jpg"
+  },
+  {
+   "id": "coast_sand_02",
+   "diffuse": "coast_sand_02_diff_4k.jpg",
+   "normal": "coast_sand_02_nor_gl_4k.exr",
+   "roughness": "coast_sand_02_rough_4k.exr"
+  },
+  {
+   "id": "dry_ground_rocks",
+   "diffuse": "dry_ground_rocks_diff_4k.jpg",
+   "normal": "dry_ground_rocks_nor_gl_4k.exr",
+   "roughness": "dry_ground_rocks_rough_4k.jpg"
+  },
+  {
+   "id": "mud_forest",
+   "diffuse": "mud_forest_diff_4k.jpg",
+   "normal": "mud_forest_nor_gl_4k.exr",
+   "roughness": "mud_forest_rough_4k.exr"
+  },
+  {
+   "id": "rock_04",
+   "diffuse": "rock_04_diff_4k.jpg",
+   "normal": "rock_04_nor_gl_4k.exr",
+   "roughness": "rock_04_rough_4k.jpg"
+  },
+  {
+   "id": "velour_velvet",
+   "diffuse": "velour_velvet_diff_4k.jpg",
+   "normal": "velour_velvet_nor_gl_4k.exr",
+   "roughness": "velour_velvet_rough_4k.exr"
+  },
+  {
+   "id": "aerial_mud_1",
+   "diffuse": "aerial_mud_1_diff_4k.jpg",
+   "normal": "aerial_mud_1_nor_gl_4k.exr",
+   "roughness": "aerial_mud_1_rough_4k.jpg"
+  },
+  {
+   "id": "coast_sand_03",
+   "diffuse": "coast_sand_03_diff_4k.jpg",
+   "normal": "coast_sand_03_nor_gl_4k.exr",
+   "roughness": "coast_sand_03_rough_4k.exr"
+  },
+  {
+   "id": "dry_mud_field_001",
+   "diffuse": "dry_mud_field_001_diff_4k.jpg",
+   "normal": "dry_mud_field_001_nor_gl_4k.exr",
+   "roughness": "dry_mud_field_001_rough_4k.jpg"
+  },
+  {
+   "id": "gravel_floor",
+   "diffuse": "gravel_floor_diff_4k.jpg",
+   "normal": "gravel_floor_nor_gl_4k.exr",
+   "roughness": "gravel_floor_rough_4k.exr"
+  },
+  {
+   "id": "leafy_grass",
+   "diffuse": "leafy_grass_diff_4k.jpg",
+   "normal": "leafy_grass_nor_gl_4k.exr",
+   "roughness": "leafy_grass_rough_4k.exr"
+  },
+  {
+   "id": "rock_05",
+   "diffuse": "rock_05_diff_4k.jpg",
+   "normal": "rock_05_nor_gl_4k.exr",
+   "roughness": "rock_05_rough_4k.jpg"
+  },
+  {
+   "id": "slate_floor_03",
+   "diffuse": "slate_floor_03_diff_4k.jpg",
+   "normal": "slate_floor_03_nor_gl_4k.exr",
+   "roughness": "slate_floor_03_rough_4k.exr"
+  },
+  {
+   "id": "aerial_rocks_01",
+   "diffuse": "aerial_rocks_01_diff_4k.jpg",
+   "normal": "aerial_rocks_01_nor_gl_4k.exr",
+   "roughness": "aerial_rocks_01_rough_4k.jpg"
+  },
+  {
+   "id": "coast_sand_04",
+   "diffuse": "coast_sand_04_diff_4k.jpg",
+   "normal": "coast_sand_04_nor_gl_4k.exr",
+   "roughness": "coast_sand_04_rough_4k.exr"
+  },
+  {
+   "id": "dry_riverbed_rock",
+   "diffuse": "dry_riverbed_rock_diff_4k.jpg",
+   "normal": "dry_riverbed_rock_nor_gl_4k.exr",
+   "roughness": "dry_riverbed_rock_rough_4k.exr"
+  },
+  {
+   "id": "gravel_floor_02",
+   "diffuse": "gravel_floor_02_diff_4k.jpg",
+   "normal": "gravel_floor_02_nor_gl_4k.exr",
+   "roughness": "gravel_floor_02_rough_4k.exr"
+  },
+  {
+   "id": "leather_white",
+   "diffuse": "leather_white_diff_4k.jpg",
+   "normal": "leather_white_nor_gl_4k.exr",
+   "roughness": "leather_white_rough_4k.exr"
+  },
+  {
+   "id": "old_linoleum_flooring_01",
+   "diffuse": "old_linoleum_flooring_01_diff_4k.jpg",
+   "normal": "old_linoleum_flooring_01_nor_gl_4k.exr",
+   "roughness": "old_linoleum_flooring_01_rough_4k.exr"
+  },
+  {
+   "id": "rock_06",
+   "diffuse": "rock_06_diff_4k.jpg",
+   "normal": "rock_06_nor_gl_4k.exr",
+   "roughness": "rock_06_rough_4k.jpg"
+  },
+  {
+   "id": "volcanic_rock_tiles",
+   "diffuse": "volcanic_rock_tiles_diff_4k.jpg",
+   "normal": "volcanic_rock_tiles_nor_gl_4k.exr",
+   "roughness": "volcanic_rock_tiles_rough_4k.exr"
+  },
+  {
+   "id": "aerial_rocks_02",
+   "diffuse": "aerial_rocks_02_diff_4k.jpg",
+   "normal": "aerial_rocks_02_nor_gl_4k.exr",
+   "roughness": "aerial_rocks_02_rough_4k.jpg"
+  },
+  {
+   "id": "coast_sand_05",
+   "diffuse": "coast_sand_05_diff_4k.jpg",
+   "normal": "coast_sand_05_nor_gl_4k.exr",
+   "roughness": "coast_sand_05_rough_4k.exr"
+  },
+  {
+   "id": "gravel_floor_03",
+   "diffuse": "gravel_floor_03_diff_4k.jpg",
+   "normal": "gravel_floor_03_nor_gl_4k.exr",
+   "roughness": "gravel_floor_03_rough_4k.exr"
+  },
+  {
+   "id": "leaves_forest_ground",
+   "diffuse": "leaves_forest_ground_diff_4k.jpg",
+   "normal": "leaves_forest_ground_nor_gl_4k.exr",
+   "roughness": "leaves_forest_ground_rough_4k.exr"
+  },
+  {
+   "id": "rock_08",
+   "diffuse": "rock_08_diff_4k.jpg",
+   "normal": "rock_08_nor_gl_4k.exr",
+   "roughness": "rock_08_rough_4k.jpg"
+  },
+  {
+   "id": "rough_linen",
+   "diffuse": "rough_linen_diff_4k.jpg",
+   "normal": "rough_linen_nor_gl_4k.exr",
+   "roughness": "rough_linen_rough_4k.exr"
+  },
+  {
+   "id": "snow_01",
+   "diffuse": "snow_01_diff_4k.jpg",
+   "normal": "snow_01_nor_gl_4k.exr",
+   "roughness": "snow_01_rough_4k.jpg"
+  },
+  {
+   "id": "waffle_pique_cotton",
+   "diffuse": "waffle_pique_cotton_diff_4k.jpg",
+   "normal": "waffle_pique_cotton_nor_gl_4k.exr",
+   "roughness": "waffle_pique_cotton_rough_4k.exr"
+  },
+  {
+   "id": "aerial_rocks_04",
+   "diffuse": "aerial_rocks_04_diff_4k.jpg",
+   "normal": "aerial_rocks_04_nor_gl_4k.exr",
+   "roughness": "aerial_rocks_04_rough_4k.jpg"
+  },
+  {
+   "id": "coast_sand_rocks_02",
+   "diffuse": "coast_sand_rocks_02_diff_4k.jpg",
+   "normal": "coast_sand_rocks_02_nor_gl_4k.exr",
+   "roughness": "coast_sand_rocks_02_rough_4k.exr"
+  },
+  {
+   "id": "excavated_soil_wall",
+   "diffuse": "excavated_soil_wall_diff_4k.jpg",
+   "normal": "excavated_soil_wall_nor_gl_4k.exr",
+   "roughness": "excavated_soil_wall_rough_4k.exr"
+  },
+  {
+   "id": "gravel_ground_01",
+   "diffuse": "gravel_ground_01_diff_4k.jpg",
+   "normal": "gravel_ground_01_nor_gl_4k.exr",
+   "roughness": "gravel_ground_01_rough_4k.jpg"
+  },
+  {
+   "id": "lichen_rock",
+   "diffuse": "lichen_rock_diff_4k.jpg",
+   "normal": "lichen_rock_nor_gl_4k.exr",
+   "roughness": "lichen_rock_rough_4k.exr"
+  },
+  {
+   "id": "old_sandstone_02",
+   "diffuse": "old_sandstone_02_diff_4k.jpg",
+   "normal": "old_sandstone_02_nor_gl_4k.exr",
+   "roughness": "old_sandstone_02_rough_4k.exr"
+  },
+  {
+   "id": "rock_2",
+   "diffuse": "rock_2_diff_4k.jpg",
+   "normal": "rock_2_nor_gl_4k.exr",
+   "roughness": "rock_2_rough_4k.jpg"
+  },
+  {
+   "id": "snow_02",
+   "diffuse": "snow_02_diff_4k.jpg",
+   "normal": "snow_02_nor_gl_4k.exr",
+   "roughness": "snow_02_rough_4k.jpg"
+  },
+  {
+   "id": "aerial_sand",
+   "diffuse": "aerial_sand_diff_4k.jpg",
+   "normal": "aerial_sand_nor_gl_4k.exr",
+   "roughness": "aerial_sand_rough_4k.jpg"
+  },
+  {
+   "id": "gravel_road",
+   "diffuse": "gravel_road_diff_4k.jpg",
+   "normal": "gravel_road_nor_gl_4k.exr",
+   "roughness": "gravel_road_rough_4k.exr"
+  },
+  {
+   "id": "old_stone_wall",
+   "diffuse": "old_stone_wall_diff_4k.jpg",
+   "normal": "old_stone_wall_nor_gl_4k.exr",
+   "roughness": "old_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "rock_3",
+   "diffuse": "rock_3_diff_4k.jpg",
+   "normal": "rock_3_nor_gl_4k.exr",
+   "roughness": "rock_3_rough_4k.jpg"
+  },
+  {
+   "id": "snow_03",
+   "diffuse": "snow_03_diff_4k.jpg",
+   "normal": "snow_03_nor_gl_4k.exr",
+   "roughness": "snow_03_rough_4k.jpg"
+  },
+  {
+   "id": "container_side",
+   "diffuse": "container_side_diff_4k.jpg",
+   "normal": "container_side_nor_gl_4k.exr",
+   "roughness": "container_side_rough_4k.exr"
+  },
+  {
+   "id": "fabric_leather_01",
+   "diffuse": "fabric_leather_01_diff_4k.jpg",
+   "normal": "fabric_leather_01_nor_gl_4k.exr",
+   "roughness": "fabric_leather_01_rough_4k.jpg"
+  },
+  {
+   "id": "gravel_stones",
+   "diffuse": "gravel_stones_diff_4k.jpg",
+   "normal": "gravel_stones_nor_gl_4k.exr",
+   "roughness": "gravel_stones_rough_4k.exr"
+  },
+  {
+   "id": "long_white_tiles",
+   "diffuse": "long_white_tiles_diff_4k.jpg",
+   "normal": "long_white_tiles_nor_gl_4k.exr",
+   "roughness": "long_white_tiles_rough_4k.exr"
+  },
+  {
+   "id": "rock_boulder_cracked",
+   "diffuse": "rock_boulder_cracked_diff_4k.jpg",
+   "normal": "rock_boulder_cracked_nor_gl_4k.exr",
+   "roughness": "rock_boulder_cracked_rough_4k.exr"
+  },
+  {
+   "id": "snow_04",
+   "diffuse": "snow_04_diff_4k.jpg",
+   "normal": "snow_04_nor_gl_4k.exr",
+   "roughness": "snow_04_rough_4k.jpg"
+  },
+  {
+   "id": "anti_skid_tiles",
+   "diffuse": "anti_skid_tiles_diff_4k.jpg",
+   "normal": "anti_skid_tiles_nor_gl_4k.exr",
+   "roughness": "anti_skid_tiles_rough_4k.exr"
+  },
+  {
+   "id": "fabric_leather_02",
+   "diffuse": "fabric_leather_02_diff_4k.jpg",
+   "normal": "fabric_leather_02_nor_gl_4k.exr",
+   "roughness": "fabric_leather_02_rough_4k.jpg"
+  },
+  {
+   "id": "gravelly_sand",
+   "diffuse": "gravelly_sand_diff_4k.jpg",
+   "normal": "gravelly_sand_nor_gl_4k.exr",
+   "roughness": "gravelly_sand_rough_4k.exr"
+  },
+  {
+   "id": "low_tide_rocks",
+   "diffuse": "low_tide_rocks_diff_4k.jpg",
+   "normal": "low_tide_rocks_nor_gl_4k.exr",
+   "roughness": "low_tide_rocks_rough_4k.exr"
+  },
+  {
+   "id": "rock_boulder_dry",
+   "diffuse": "rock_boulder_dry_diff_4k.jpg",
+   "normal": "rock_boulder_dry_nor_gl_4k.exr",
+   "roughness": "rock_boulder_dry_rough_4k.exr"
+  },
+  {
+   "id": "snow_05",
+   "diffuse": "snow_05_diff_4k.jpg",
+   "normal": "snow_05_nor_gl_4k.exr",
+   "roughness": "snow_05_rough_4k.jpg"
+  },
+  {
+   "id": "fabric_pattern_05",
+   "diffuse": null,
+   "normal": "fabric_pattern_05_nor_gl_4k.exr",
+   "roughness": "fabric_pattern_05_rough_4k.jpg"
+  },
+  {
+   "id": "gray_rocks",
+   "diffuse": "gray_rocks_diff_4k.jpg",
+   "normal": "gray_rocks_nor_gl_4k.exr",
+   "roughness": "gray_rocks_rough_4k.exr"
+  },
+  {
+   "id": "macro_flour",
+   "diffuse": "macro_flour_diff_4k.jpg",
+   "normal": "macro_flour_nor_gl_4k.exr",
+   "roughness": "macro_flour_rough_4k.exr"
+  },
+  {
+   "id": "snow_field_aerial",
+   "diffuse": null,
+   "normal": "snow_field_aerial_nor_gl_4k.exr",
+   "roughness": "snow_field_aerial_rough_4k.jpg"
+  },
+  {
+   "id": "asbestos_sheet",
+   "diffuse": "asbestos_sheet_diff_4k.jpg",
+   "normal": "asbestos_sheet_nor_gl_4k.exr",
+   "roughness": "asbestos_sheet_rough_4k.exr"
+  },
+  {
+   "id": "coral_fort_wall_03",
+   "diffuse": "coral_fort_wall_03_diff_4k.jpg",
+   "normal": "coral_fort_wall_03_nor_gl_4k.exr",
+   "roughness": "coral_fort_wall_03_rough_4k.exr"
+  },
+  {
+   "id": "fabric_pattern_07",
+   "diffuse": null,
+   "normal": "fabric_pattern_07_nor_gl_4k.exr",
+   "roughness": "fabric_pattern_07_rough_4k.jpg"
+  },
+  {
+   "id": "green_metal_rust",
+   "diffuse": "green_metal_rust_diff_4k.jpg",
+   "normal": "green_metal_rust_nor_gl_4k.exr",
+   "roughness": "green_metal_rust_rough_4k.jpg"
+  },
+  {
+   "id": "marble_01",
+   "diffuse": "marble_01_diff_4k.jpg",
+   "normal": "marble_01_nor_gl_4k.exr",
+   "roughness": "marble_01_rough_4k.jpg"
+  },
+  {
+   "id": "snow_floor",
+   "diffuse": "snow_floor_diff_4k.jpg",
+   "normal": "snow_floor_nor_gl_4k.exr",
+   "roughness": "snow_floor_rough_4k.exr"
+  },
+  {
+   "id": "asbestos_sheet_02",
+   "diffuse": "asbestos_sheet_02_diff_4k.jpg",
+   "normal": "asbestos_sheet_02_nor_gl_4k.exr",
+   "roughness": "asbestos_sheet_02_rough_4k.exr"
+  },
+  {
+   "id": "broken_wall",
+   "diffuse": "broken_wall_diff_4k.jpg",
+   "normal": "broken_wall_nor_gl_4k.exr",
+   "roughness": "broken_wall_rough_4k.jpg"
+  },
+  {
+   "id": "coral_gravel",
+   "diffuse": "coral_gravel_diff_4k.jpg",
+   "normal": "coral_gravel_nor_gl_4k.exr",
+   "roughness": "coral_gravel_rough_4k.jpg"
+  },
+  {
+   "id": "marble_mosaic_tiles",
+   "diffuse": "marble_mosaic_tiles_diff_4k.jpg",
+   "normal": "marble_mosaic_tiles_nor_gl_4k.exr",
+   "roughness": "marble_mosaic_tiles_rough_4k.exr"
+  },
+  {
+   "id": "rock_embedded_tiles",
+   "diffuse": "rock_embedded_tiles_diff_4k.jpg",
+   "normal": "rock_embedded_tiles_nor_gl_4k.exr",
+   "roughness": "rock_embedded_tiles_rough_4k.exr"
+  },
+  {
+   "id": "sparse_grass",
+   "diffuse": "sparse_grass_diff_4k.jpg",
+   "normal": "sparse_grass_nor_gl_4k.exr",
+   "roughness": "sparse_grass_rough_4k.exr"
+  },
+  {
+   "id": "asphalt_01",
+   "diffuse": "asphalt_01_diff_4k.jpg",
+   "normal": "asphalt_01_nor_gl_4k.exr",
+   "roughness": "asphalt_01_rough_4k.exr"
+  },
+  {
+   "id": "coral_ground_02",
+   "diffuse": "coral_ground_02_diff_4k.jpg",
+   "normal": "coral_ground_02_nor_gl_4k.exr",
+   "roughness": "coral_ground_02_rough_4k.jpg"
+  },
+  {
+   "id": "factory_wall",
+   "diffuse": "factory_wall_diff_4k.jpg",
+   "normal": "factory_wall_nor_gl_4k.exr",
+   "roughness": "factory_wall_rough_4k.jpg"
+  },
+  {
+   "id": "grey_cartago_01",
+   "diffuse": "grey_cartago_01_diff_4k.jpg",
+   "normal": "grey_cartago_01_nor_gl_4k.exr",
+   "roughness": "grey_cartago_01_rough_4k.exr"
+  },
+  {
+   "id": "marble_tiles",
+   "diffuse": "marble_tiles_diff_4k.jpg",
+   "normal": "marble_tiles_nor_gl_4k.exr",
+   "roughness": "marble_tiles_rough_4k.exr"
+  },
+  {
+   "id": "rock_face",
+   "diffuse": "rock_face_diff_4k.jpg",
+   "normal": "rock_face_nor_gl_4k.exr",
+   "roughness": "rock_face_rough_4k.exr"
+  },
+  {
+   "id": "asphalt_02",
+   "diffuse": "asphalt_02_diff_4k.jpg",
+   "normal": "asphalt_02_nor_gl_4k.exr",
+   "roughness": "asphalt_02_rough_4k.jpg"
+  },
+  {
+   "id": "brown_floor_tiles",
+   "diffuse": "brown_floor_tiles_diff_4k.jpg",
+   "normal": "brown_floor_tiles_nor_gl_4k.exr",
+   "roughness": "brown_floor_tiles_rough_4k.exr"
+  },
+  {
+   "id": "coral_mud_01",
+   "diffuse": "coral_mud_01_diff_4k.jpg",
+   "normal": "coral_mud_01_nor_gl_4k.exr",
+   "roughness": "coral_mud_01_rough_4k.jpg"
+  },
+  {
+   "id": "faux_fur_geometric",
+   "diffuse": "faux_fur_geometric_diff_4k.jpg",
+   "normal": "faux_fur_geometric_nor_gl_4k.exr",
+   "roughness": "faux_fur_geometric_rough_4k.exr"
+  },
+  {
+   "id": "grey_cartago_02",
+   "diffuse": "grey_cartago_02_diff_4k.jpg",
+   "normal": "grey_cartago_02_nor_gl_4k.exr",
+   "roughness": "grey_cartago_02_rough_4k.exr"
+  },
+  {
+   "id": "medieval_blocks_02",
+   "diffuse": "medieval_blocks_02_diff_4k.jpg",
+   "normal": "medieval_blocks_02_nor_gl_4k.exr",
+   "roughness": "medieval_blocks_02_rough_4k.jpg"
+  },
+  {
+   "id": "painted_metal_shutter",
+   "diffuse": "painted_metal_shutter_diff_4k.jpg",
+   "normal": "painted_metal_shutter_nor_gl_4k.exr",
+   "roughness": "painted_metal_shutter_rough_4k.exr"
+  },
+  {
+   "id": "rock_face_03",
+   "diffuse": "rock_face_03_diff_4k.jpg",
+   "normal": "rock_face_03_nor_gl_4k.exr",
+   "roughness": "rock_face_03_rough_4k.exr"
+  },
+  {
+   "id": "asphalt_03",
+   "diffuse": "asphalt_03_diff_4k.jpg",
+   "normal": "asphalt_03_nor_gl_4k.exr",
+   "roughness": "asphalt_03_rough_4k.exr"
+  },
+  {
+   "id": "brown_leather",
+   "diffuse": null,
+   "normal": "brown_leather_nor_gl_4k.exr",
+   "roughness": "brown_leather_rough_4k.jpg"
+  },
+  {
+   "id": "coral_stone_wall",
+   "diffuse": "coral_stone_wall_diff_4k.jpg",
+   "normal": "coral_stone_wall_nor_gl_4k.exr",
+   "roughness": "coral_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "grey_cartago_03",
+   "diffuse": "grey_cartago_03_diff_4k.jpg",
+   "normal": "grey_cartago_03_nor_gl_4k.exr",
+   "roughness": "grey_cartago_03_rough_4k.exr"
+  },
+  {
+   "id": "playground_sand",
+   "diffuse": "playground_sand_diff_4k.jpg",
+   "normal": "playground_sand_nor_gl_4k.exr",
+   "roughness": "playground_sand_rough_4k.exr"
+  },
+  {
+   "id": "rock_ground",
+   "diffuse": "rock_ground_diff_4k.jpg",
+   "normal": "rock_ground_nor_gl_4k.exr",
+   "roughness": "rock_ground_rough_4k.jpg"
+  },
+  {
+   "id": "asphalt_04",
+   "diffuse": "asphalt_04_diff_4k.jpg",
+   "normal": "asphalt_04_nor_gl_4k.exr",
+   "roughness": "asphalt_04_rough_4k.exr"
+  },
+  {
+   "id": "brown_mud",
+   "diffuse": "brown_mud_diff_4k.jpg",
+   "normal": "brown_mud_nor_gl_4k.exr",
+   "roughness": "brown_mud_rough_4k.jpg"
+  },
+  {
+   "id": "corrugated_iron",
+   "diffuse": "corrugated_iron_diff_4k.jpg",
+   "normal": "corrugated_iron_nor_gl_4k.exr",
+   "roughness": "corrugated_iron_rough_4k.exr"
+  },
+  {
+   "id": "medieval_blocks_05",
+   "diffuse": "medieval_blocks_05_diff_4k.jpg",
+   "normal": "medieval_blocks_05_nor_gl_4k.exr",
+   "roughness": "medieval_blocks_05_rough_4k.jpg"
+  },
+  {
+   "id": "rock_ground_02",
+   "diffuse": "rock_ground_02_diff_4k.jpg",
+   "normal": "rock_ground_02_nor_gl_4k.exr",
+   "roughness": "rock_ground_02_rough_4k.jpg"
+  },
+  {
+   "id": "asphalt_05",
+   "diffuse": "asphalt_05_diff_4k.jpg",
+   "normal": "asphalt_05_nor_gl_4k.exr",
+   "roughness": "asphalt_05_rough_4k.exr"
+  },
+  {
+   "id": "brown_mud_02",
+   "diffuse": "brown_mud_02_diff_4k.jpg",
+   "normal": "brown_mud_02_nor_gl_4k.exr",
+   "roughness": "brown_mud_02_rough_4k.jpg"
+  },
+  {
+   "id": "corrugated_iron_02",
+   "diffuse": "corrugated_iron_02_diff_4k.jpg",
+   "normal": "corrugated_iron_02_nor_gl_4k.exr",
+   "roughness": "corrugated_iron_02_rough_4k.exr"
+  },
+  {
+   "id": "medieval_blocks_06",
+   "diffuse": "medieval_blocks_06_diff_4k.jpg",
+   "normal": "medieval_blocks_06_nor_gl_4k.exr",
+   "roughness": "medieval_blocks_06_rough_4k.jpg"
+  },
+  {
+   "id": "polar_fleece",
+   "diffuse": "polar_fleece_diff_4k.jpg",
+   "normal": "polar_fleece_nor_gl_4k.exr",
+   "roughness": "polar_fleece_rough_4k.exr"
+  },
+  {
+   "id": "rock_path",
+   "diffuse": "rock_path_diff_4k.jpg",
+   "normal": "rock_path_nor_gl_4k.exr",
+   "roughness": "rock_path_rough_4k.exr"
+  },
+  {
+   "id": "square_floor",
+   "diffuse": "square_floor_diff_4k.jpg",
+   "normal": "square_floor_nor_gl_4k.exr",
+   "roughness": "square_floor_rough_4k.jpg"
+  },
+  {
+   "id": "asphalt_06",
+   "diffuse": "asphalt_06_diff_4k.jpg",
+   "normal": "asphalt_06_nor_gl_4k.exr",
+   "roughness": "asphalt_06_rough_4k.exr"
+  },
+  {
+   "id": "brown_mud_03",
+   "diffuse": "brown_mud_03_diff_4k.jpg",
+   "normal": "brown_mud_03_nor_gl_4k.exr",
+   "roughness": null
+  },
+  {
+   "id": "corrugated_iron_03",
+   "diffuse": "corrugated_iron_03_diff_4k.jpg",
+   "normal": "corrugated_iron_03_nor_gl_4k.exr",
+   "roughness": "corrugated_iron_03_rough_4k.exr"
+  },
+  {
+   "id": "poly_wool_herringbone",
+   "diffuse": "poly_wool_herringbone_diff_4k.jpg",
+   "normal": "poly_wool_herringbone_nor_gl_4k.exr",
+   "roughness": "poly_wool_herringbone_rough_4k.exr"
+  },
+  {
+   "id": "rock_pitted_mossy",
+   "diffuse": "rock_pitted_mossy_diff_4k.jpg",
+   "normal": "rock_pitted_mossy_nor_gl_4k.exr",
+   "roughness": "rock_pitted_mossy_rough_4k.exr"
+  },
+  {
+   "id": "square_floor_patern_01",
+   "diffuse": "square_floor_patern_01_diff_4k.jpg",
+   "normal": "square_floor_patern_01_nor_gl_4k.exr",
+   "roughness": "square_floor_patern_01_rough_4k.exr"
+  },
+  {
+   "id": "brown_mud_dry",
+   "diffuse": "brown_mud_dry_diff_4k.jpg",
+   "normal": "brown_mud_dry_nor_gl_4k.exr",
+   "roughness": "brown_mud_dry_rough_4k.jpg"
+  },
+  {
+   "id": "cotton_jersey",
+   "diffuse": "cotton_jersey_diff_4k.jpg",
+   "normal": "cotton_jersey_nor_gl_4k.exr",
+   "roughness": "cotton_jersey_rough_4k.exr"
+  },
+  {
+   "id": "grey_roof_01",
+   "diffuse": "grey_roof_01_diff_4k.jpg",
+   "normal": "grey_roof_01_nor_gl_4k.exr",
+   "roughness": "grey_roof_01_rough_4k.jpg"
+  },
+  {
+   "id": "park_dirt",
+   "diffuse": "park_dirt_diff_4k.jpg",
+   "normal": "park_dirt_nor_gl_4k.exr",
+   "roughness": "park_dirt_rough_4k.exr"
+  },
+  {
+   "id": "polystyrene",
+   "diffuse": "polystyrene_diff_4k.jpg",
+   "normal": "polystyrene_nor_gl_4k.exr",
+   "roughness": "polystyrene_rough_4k.exr"
+  },
+  {
+   "id": "rock_surface",
+   "diffuse": "rock_surface_diff_4k.jpg",
+   "normal": "rock_surface_nor_gl_4k.exr",
+   "roughness": "rock_surface_rough_4k.exr"
+  },
+  {
+   "id": "rounded_square_tiled_wall",
+   "diffuse": "rounded_square_tiled_wall_diff_4k.jpg",
+   "normal": "rounded_square_tiled_wall_nor_gl_4k.exr",
+   "roughness": "rounded_square_tiled_wall_rough_4k.exr"
+  },
+  {
+   "id": "square_tiled_wall",
+   "diffuse": "square_tiled_wall_diff_4k.jpg",
+   "normal": "square_tiled_wall_nor_gl_4k.exr",
+   "roughness": "square_tiled_wall_rough_4k.exr"
+  },
+  {
+   "id": "asphalt_pit_lane",
+   "diffuse": "asphalt_pit_lane_diff_4k.jpg",
+   "normal": "asphalt_pit_lane_nor_gl_4k.exr",
+   "roughness": "asphalt_pit_lane_rough_4k.exr"
+  },
+  {
+   "id": "brown_mud_leaves_01",
+   "diffuse": "brown_mud_leaves_01_diff_4k.jpg",
+   "normal": "brown_mud_leaves_01_nor_gl_4k.exr",
+   "roughness": "brown_mud_leaves_01_rough_4k.exr"
+  },
+  {
+   "id": "grey_roof_tiles",
+   "diffuse": "grey_roof_tiles_diff_4k.jpg",
+   "normal": "grey_roof_tiles_nor_gl_4k.exr",
+   "roughness": "grey_roof_tiles_rough_4k.jpg"
+  },
+  {
+   "id": "park_sand",
+   "diffuse": "park_sand_diff_4k.jpg",
+   "normal": "park_sand_nor_gl_4k.exr",
+   "roughness": "park_sand_rough_4k.exr"
+  },
+  {
+   "id": "rock_tile_floor",
+   "diffuse": "rock_tile_floor_diff_4k.jpg",
+   "normal": "rock_tile_floor_nor_gl_4k.exr",
+   "roughness": "rock_tile_floor_rough_4k.exr"
+  },
+  {
+   "id": "rubber_tiles",
+   "diffuse": "rubber_tiles_diff_4k.jpg",
+   "normal": "rubber_tiles_nor_gl_4k.exr",
+   "roughness": "rubber_tiles_rough_4k.exr"
+  },
+  {
+   "id": "square_tiles",
+   "diffuse": "square_tiles_diff_4k.jpg",
+   "normal": "square_tiles_nor_gl_4k.exr",
+   "roughness": "square_tiles_rough_4k.exr"
+  },
+  {
+   "id": "winter_leaves",
+   "diffuse": "winter_leaves_diff_4k.jpg",
+   "normal": "winter_leaves_nor_gl_4k.exr",
+   "roughness": "winter_leaves_rough_4k.exr"
+  },
+  {
+   "id": "asphalt_snow",
+   "diffuse": "asphalt_snow_diff_4k.jpg",
+   "normal": "asphalt_snow_nor_gl_4k.exr",
+   "roughness": "asphalt_snow_rough_4k.exr"
+  },
+  {
+   "id": "brown_mud_rocks_01",
+   "diffuse": "brown_mud_rocks_01_diff_4k.jpg",
+   "normal": "brown_mud_rocks_01_nor_gl_4k.exr",
+   "roughness": "brown_mud_rocks_01_rough_4k.jpg"
+  },
+  {
+   "id": "grey_roof_tiles_02",
+   "diffuse": "grey_roof_tiles_02_diff_4k.jpg",
+   "normal": "grey_roof_tiles_02_nor_gl_4k.exr",
+   "roughness": "grey_roof_tiles_02_rough_4k.jpg"
+  },
+  {
+   "id": "patio_tiles",
+   "diffuse": "patio_tiles_diff_4k.jpg",
+   "normal": "patio_tiles_nor_gl_4k.exr",
+   "roughness": "patio_tiles_rough_4k.exr"
+  },
+  {
+   "id": "rock_tile_floor_02",
+   "diffuse": "rock_tile_floor_02_diff_4k.jpg",
+   "normal": "rock_tile_floor_02_nor_gl_4k.exr",
+   "roughness": "rock_tile_floor_02_rough_4k.exr"
+  },
+  {
+   "id": "rubberized_track",
+   "diffuse": "rubberized_track_diff_4k.jpg",
+   "normal": "rubberized_track_nor_gl_4k.exr",
+   "roughness": "rubberized_track_rough_4k.exr"
+  },
+  {
+   "id": "square_tiles_02",
+   "diffuse": "square_tiles_02_diff_4k.jpg",
+   "normal": "square_tiles_02_nor_gl_4k.exr",
+   "roughness": "square_tiles_02_rough_4k.exr"
+  },
+  {
+   "id": "withered_grass",
+   "diffuse": "withered_grass_diff_4k.jpg",
+   "normal": "withered_grass_nor_gl_4k.exr",
+   "roughness": "withered_grass_rough_4k.exr"
+  },
+  {
+   "id": "asphalt_track",
+   "diffuse": "asphalt_track_diff_4k.jpg",
+   "normal": "asphalt_track_nor_gl_4k.exr",
+   "roughness": "asphalt_track_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall",
+   "diffuse": "rock_wall_diff_4k.jpg",
+   "normal": "rock_wall_nor_gl_4k.exr",
+   "roughness": "rock_wall_rough_4k.exr"
+  },
+  {
+   "id": "square_tiles_03",
+   "diffuse": "square_tiles_03_diff_4k.jpg",
+   "normal": "square_tiles_03_nor_gl_4k.exr",
+   "roughness": "square_tiles_03_rough_4k.exr"
+  },
+  {
+   "id": "cracked_red_ground",
+   "diffuse": "cracked_red_ground_diff_4k.jpg",
+   "normal": "cracked_red_ground_nor_gl_4k.exr",
+   "roughness": "cracked_red_ground_rough_4k.exr"
+  },
+  {
+   "id": "floor_pebbles_01",
+   "diffuse": "floor_pebbles_01_diff_4k.jpg",
+   "normal": "floor_pebbles_01_nor_gl_4k.exr",
+   "roughness": "floor_pebbles_01_rough_4k.jpg"
+  },
+  {
+   "id": "metal_grate_rusty",
+   "diffuse": "metal_grate_rusty_diff_4k.jpg",
+   "normal": "metal_grate_rusty_nor_gl_4k.exr",
+   "roughness": "metal_grate_rusty_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_02",
+   "diffuse": "rock_wall_02_diff_4k.jpg",
+   "normal": "rock_wall_02_nor_gl_4k.exr",
+   "roughness": "rock_wall_02_rough_4k.jpg"
+  },
+  {
+   "id": "running_track",
+   "diffuse": "running_track_diff_4k.jpg",
+   "normal": "running_track_nor_gl_4k.exr",
+   "roughness": "running_track_rough_4k.exr"
+  },
+  {
+   "id": "stacked_stone_wall",
+   "diffuse": "stacked_stone_wall_diff_4k.jpg",
+   "normal": "stacked_stone_wall_nor_gl_4k.exr",
+   "roughness": "stacked_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "crepe_georgette",
+   "diffuse": "crepe_georgette_diff_4k.jpg",
+   "normal": "crepe_georgette_nor_gl_4k.exr",
+   "roughness": "crepe_georgette_rough_4k.exr"
+  },
+  {
+   "id": "floor_tiles_02",
+   "diffuse": "floor_tiles_02_diff_4k.jpg",
+   "normal": "floor_tiles_02_nor_gl_4k.exr",
+   "roughness": "floor_tiles_02_rough_4k.jpg"
+  },
+  {
+   "id": "metal_plate",
+   "diffuse": "metal_plate_diff_4k.jpg",
+   "normal": "metal_plate_nor_gl_4k.exr",
+   "roughness": "metal_plate_rough_4k.exr"
+  },
+  {
+   "id": "quarry_wall",
+   "diffuse": "quarry_wall_diff_4k.jpg",
+   "normal": "quarry_wall_nor_gl_4k.exr",
+   "roughness": "quarry_wall_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_03",
+   "diffuse": "rock_wall_03_diff_4k.jpg",
+   "normal": "rock_wall_03_nor_gl_4k.exr",
+   "roughness": "rock_wall_03_rough_4k.exr"
+  },
+  {
+   "id": "rust_coarse_01",
+   "diffuse": "rust_coarse_01_diff_4k.jpg",
+   "normal": "rust_coarse_01_nor_gl_4k.exr",
+   "roughness": "rust_coarse_01_rough_4k.exr"
+  },
+  {
+   "id": "crepe_satin",
+   "diffuse": "crepe_satin_diff_4k.jpg",
+   "normal": "crepe_satin_nor_gl_4k.exr",
+   "roughness": "crepe_satin_rough_4k.exr"
+  },
+  {
+   "id": "floor_tiles_04",
+   "diffuse": "floor_tiles_04_diff_4k.jpg",
+   "normal": "floor_tiles_04_nor_gl_4k.exr",
+   "roughness": "floor_tiles_04_rough_4k.jpg"
+  },
+  {
+   "id": "metal_plate_02",
+   "diffuse": "metal_plate_02_diff_4k.jpg",
+   "normal": "metal_plate_02_nor_gl_4k.exr",
+   "roughness": "metal_plate_02_rough_4k.exr"
+  },
+  {
+   "id": "quarry_wall_02",
+   "diffuse": "quarry_wall_02_diff_4k.jpg",
+   "normal": "quarry_wall_02_nor_gl_4k.exr",
+   "roughness": "quarry_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_04",
+   "diffuse": "rock_wall_04_diff_4k.jpg",
+   "normal": "rock_wall_04_nor_gl_4k.exr",
+   "roughness": "rock_wall_04_rough_4k.exr"
+  },
+  {
+   "id": "rusted_shutter",
+   "diffuse": "rusted_shutter_diff_4k.jpg",
+   "normal": "rusted_shutter_nor_gl_4k.exr",
+   "roughness": "rusted_shutter_rough_4k.exr"
+  },
+  {
+   "id": "curly_teddy_checkered",
+   "diffuse": "curly_teddy_checkered_diff_4k.jpg",
+   "normal": "curly_teddy_checkered_nor_gl_4k.exr",
+   "roughness": "curly_teddy_checkered_rough_4k.exr"
+  },
+  {
+   "id": "floor_tiles_06",
+   "diffuse": "floor_tiles_06_diff_4k.jpg",
+   "normal": "floor_tiles_06_nor_gl_4k.exr",
+   "roughness": "floor_tiles_06_rough_4k.jpg"
+  },
+  {
+   "id": "quatrefoil_jacquard_fabric",
+   "diffuse": "quatrefoil_jacquard_fabric_diff_4k.jpg",
+   "normal": "quatrefoil_jacquard_fabric_nor_gl_4k.exr",
+   "roughness": "quatrefoil_jacquard_fabric_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_05",
+   "diffuse": "rock_wall_05_diff_4k.jpg",
+   "normal": "rock_wall_05_nor_gl_4k.exr",
+   "roughness": "rock_wall_05_rough_4k.exr"
+  },
+  {
+   "id": "rustic_stone_wall",
+   "diffuse": "rustic_stone_wall_diff_4k.jpg",
+   "normal": "rustic_stone_wall_nor_gl_4k.exr",
+   "roughness": "rustic_stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "stone_block_wall",
+   "diffuse": "stone_block_wall_diff_4k.jpg",
+   "normal": "stone_block_wall_nor_gl_4k.exr",
+   "roughness": "stone_block_wall_rough_4k.exr"
+  },
+  {
+   "id": "curly_teddy_natural",
+   "diffuse": "curly_teddy_natural_diff_4k.jpg",
+   "normal": "curly_teddy_natural_nor_gl_4k.exr",
+   "roughness": "curly_teddy_natural_rough_4k.exr"
+  },
+  {
+   "id": "floor_tiles_08",
+   "diffuse": "floor_tiles_08_diff_4k.jpg",
+   "normal": "floor_tiles_08_nor_gl_4k.exr",
+   "roughness": "floor_tiles_08_rough_4k.jpg"
+  },
+  {
+   "id": "rabdentse_ruins_wall",
+   "diffuse": "rabdentse_ruins_wall_diff_4k.jpg",
+   "normal": "rabdentse_ruins_wall_nor_gl_4k.exr",
+   "roughness": "rabdentse_ruins_wall_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_06",
+   "diffuse": "rock_wall_06_diff_4k.jpg",
+   "normal": "rock_wall_06_nor_gl_4k.exr",
+   "roughness": "rock_wall_06_rough_4k.exr"
+  },
+  {
+   "id": "rustic_stone_wall_02",
+   "diffuse": "rustic_stone_wall_02_diff_4k.jpg",
+   "normal": "rustic_stone_wall_02_nor_gl_4k.exr",
+   "roughness": "rustic_stone_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "mixed_rock_tiles",
+   "diffuse": "mixed_rock_tiles_diff_4k.jpg",
+   "normal": "mixed_rock_tiles_nor_gl_4k.exr",
+   "roughness": "mixed_rock_tiles_rough_4k.exr"
+  },
+  {
+   "id": "raked_dirt",
+   "diffuse": "raked_dirt_diff_4k.jpg",
+   "normal": "raked_dirt_nor_gl_4k.exr",
+   "roughness": "raked_dirt_rough_4k.exr"
+  },
+  {
+   "id": "rusty_corrugated_iron",
+   "diffuse": "rusty_corrugated_iron_diff_4k.jpg",
+   "normal": "rusty_corrugated_iron_nor_gl_4k.exr",
+   "roughness": "rusty_corrugated_iron_rough_4k.exr"
+  },
+  {
+   "id": "baseball_playground",
+   "diffuse": "baseball_playground_diff_4k.jpg",
+   "normal": "baseball_playground_nor_gl_4k.exr",
+   "roughness": "baseball_playground_rough_4k.exr"
+  },
+  {
+   "id": "floral_jacquard",
+   "diffuse": "floral_jacquard_diff_4k.jpg",
+   "normal": "floral_jacquard_nor_gl_4k.exr",
+   "roughness": "floral_jacquard_rough_4k.exr"
+  },
+  {
+   "id": "mixed_stone_tiles",
+   "diffuse": "mixed_stone_tiles_diff_4k.jpg",
+   "normal": "mixed_stone_tiles_nor_gl_4k.exr",
+   "roughness": "mixed_stone_tiles_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_08",
+   "diffuse": "rock_wall_08_diff_4k.jpg",
+   "normal": "rock_wall_08_nor_gl_4k.exr",
+   "roughness": "rock_wall_08_rough_4k.exr"
+  },
+  {
+   "id": "rusty_metal",
+   "diffuse": "rusty_metal_diff_4k.jpg",
+   "normal": "rusty_metal_nor_gl_4k.exr",
+   "roughness": "rusty_metal_rough_4k.jpg"
+  },
+  {
+   "id": "stone_embedded_tiles",
+   "diffuse": "stone_embedded_tiles_diff_4k.jpg",
+   "normal": "stone_embedded_tiles_nor_gl_4k.exr",
+   "roughness": "stone_embedded_tiles_rough_4k.exr"
+  },
+  {
+   "id": "flour",
+   "diffuse": "flour_diff_4k.jpg",
+   "normal": "flour_nor_gl_4k.exr",
+   "roughness": "flour_rough_4k.exr"
+  },
+  {
+   "id": "monastery_stone_floor",
+   "diffuse": "monastery_stone_floor_diff_4k.jpg",
+   "normal": "monastery_stone_floor_nor_gl_4k.exr",
+   "roughness": "monastery_stone_floor_rough_4k.exr"
+  },
+  {
+   "id": "rusty_metal_02",
+   "diffuse": "rusty_metal_02_diff_4k.jpg",
+   "normal": "rusty_metal_02_nor_gl_4k.exr",
+   "roughness": "rusty_metal_02_rough_4k.jpg"
+  },
+  {
+   "id": "burned_ground_01",
+   "diffuse": "burned_ground_01_diff_4k.jpg",
+   "normal": "burned_ground_01_nor_gl_4k.exr",
+   "roughness": "burned_ground_01_rough_4k.jpg"
+  },
+  {
+   "id": "flower_scattered_asphalt",
+   "diffuse": "flower_scattered_asphalt_diff_4k.jpg",
+   "normal": "flower_scattered_asphalt_nor_gl_4k.exr",
+   "roughness": "flower_scattered_asphalt_rough_4k.exr"
+  },
+  {
+   "id": "moon_01",
+   "diffuse": "moon_01_diff_4k.jpg",
+   "normal": "moon_01_nor_gl_4k.exr",
+   "roughness": "moon_01_rough_4k.exr"
+  },
+  {
+   "id": "patterned_clay_wall",
+   "diffuse": "patterned_clay_wall_diff_4k.jpg",
+   "normal": "patterned_clay_wall_nor_gl_4k.exr",
+   "roughness": "patterned_clay_wall_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_10",
+   "diffuse": "rock_wall_10_diff_4k.jpg",
+   "normal": "rock_wall_10_nor_gl_4k.exr",
+   "roughness": "rock_wall_10_rough_4k.exr"
+  },
+  {
+   "id": "rusty_metal_03",
+   "diffuse": "rusty_metal_03_diff_4k.jpg",
+   "normal": "rusty_metal_03_nor_gl_4k.exr",
+   "roughness": "rusty_metal_03_rough_4k.exr"
+  },
+  {
+   "id": "stone_pathway",
+   "diffuse": "stone_pathway_diff_4k.jpg",
+   "normal": "stone_pathway_nor_gl_4k.exr",
+   "roughness": "stone_pathway_rough_4k.exr"
+  },
+  {
+   "id": "caban",
+   "diffuse": "caban_diff_4k.jpg",
+   "normal": "caban_nor_gl_4k.exr",
+   "roughness": "caban_rough_4k.exr"
+  },
+  {
+   "id": "flower_scattered_dirt",
+   "diffuse": "flower_scattered_dirt_diff_4k.jpg",
+   "normal": "flower_scattered_dirt_nor_gl_4k.exr",
+   "roughness": "flower_scattered_dirt_rough_4k.exr"
+  },
+  {
+   "id": "herringbone_pavement_02",
+   "diffuse": "herringbone_pavement_02_diff_4k.jpg",
+   "normal": "herringbone_pavement_02_nor_gl_4k.exr",
+   "roughness": "herringbone_pavement_02_rough_4k.exr"
+  },
+  {
+   "id": "moon_02",
+   "diffuse": "moon_02_diff_4k.jpg",
+   "normal": "moon_02_nor_gl_4k.exr",
+   "roughness": "moon_02_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_11",
+   "diffuse": "rock_wall_11_diff_4k.jpg",
+   "normal": "rock_wall_11_nor_gl_4k.exr",
+   "roughness": "rock_wall_11_rough_4k.exr"
+  },
+  {
+   "id": "rusty_metal_04",
+   "diffuse": "rusty_metal_04_diff_4k.jpg",
+   "normal": "rusty_metal_04_nor_gl_4k.exr",
+   "roughness": "rusty_metal_04_rough_4k.exr"
+  },
+  {
+   "id": "bi_stretch",
+   "diffuse": "bi_stretch_diff_4k.jpg",
+   "normal": "bi_stretch_nor_gl_4k.exr",
+   "roughness": "bi_stretch_rough_4k.exr"
+  },
+  {
+   "id": "damp_sand",
+   "diffuse": "damp_sand_diff_4k.jpg",
+   "normal": "damp_sand_nor_gl_4k.exr",
+   "roughness": "damp_sand_rough_4k.exr"
+  },
+  {
+   "id": "flower_scattered_gravel",
+   "diffuse": "flower_scattered_gravel_diff_4k.jpg",
+   "normal": "flower_scattered_gravel_nor_gl_4k.exr",
+   "roughness": "flower_scattered_gravel_rough_4k.exr"
+  },
+  {
+   "id": "moon_03",
+   "diffuse": "moon_03_diff_4k.jpg",
+   "normal": "moon_03_nor_gl_4k.exr",
+   "roughness": "moon_03_rough_4k.exr"
+  },
+  {
+   "id": "rusty_metal_05",
+   "diffuse": "rusty_metal_05_diff_4k.jpg",
+   "normal": "rusty_metal_05_nor_gl_4k.exr",
+   "roughness": "rusty_metal_05_rough_4k.exr"
+  },
+  {
+   "id": "bicolour_gravel",
+   "diffuse": "bicolour_gravel_diff_4k.jpg",
+   "normal": "bicolour_gravel_nor_gl_4k.exr",
+   "roughness": "bicolour_gravel_rough_4k.exr"
+  },
+  {
+   "id": "forest_floor",
+   "diffuse": "forest_floor_diff_4k.jpg",
+   "normal": "forest_floor_nor_gl_4k.exr",
+   "roughness": "forest_floor_rough_4k.exr"
+  },
+  {
+   "id": "herringbone_pavement_04",
+   "diffuse": "herringbone_pavement_04_diff_4k.jpg",
+   "normal": "herringbone_pavement_04_nor_gl_4k.exr",
+   "roughness": "herringbone_pavement_04_rough_4k.exr"
+  },
+  {
+   "id": "moon_04",
+   "diffuse": "moon_04_diff_4k.jpg",
+   "normal": "moon_04_nor_gl_4k.exr",
+   "roughness": "moon_04_rough_4k.exr"
+  },
+  {
+   "id": "rusty_metal_grid",
+   "diffuse": "rusty_metal_grid_diff_4k.jpg",
+   "normal": "rusty_metal_grid_nor_gl_4k.exr",
+   "roughness": "rusty_metal_grid_rough_4k.exr"
+  },
+  {
+   "id": "stone_tile_wall",
+   "diffuse": "stone_tile_wall_diff_4k.jpg",
+   "normal": "stone_tile_wall_nor_gl_4k.exr",
+   "roughness": "stone_tile_wall_rough_4k.exr"
+  },
+  {
+   "id": "bitumen",
+   "diffuse": "bitumen_diff_4k.jpg",
+   "normal": "bitumen_nor_gl_4k.exr",
+   "roughness": "bitumen_rough_4k.exr"
+  },
+  {
+   "id": "forest_ground_04",
+   "diffuse": "forest_ground_04_diff_4k.jpg",
+   "normal": "forest_ground_04_nor_gl_4k.exr",
+   "roughness": "forest_ground_04_rough_4k.exr"
+  },
+  {
+   "id": "hessian_230",
+   "diffuse": "hessian_230_diff_4k.jpg",
+   "normal": "hessian_230_nor_gl_4k.exr",
+   "roughness": "hessian_230_rough_4k.exr"
+  },
+  {
+   "id": "moon_dusted_01",
+   "diffuse": "moon_dusted_01_diff_4k.jpg",
+   "normal": "moon_dusted_01_nor_gl_4k.exr",
+   "roughness": "moon_dusted_01_rough_4k.exr"
+  },
+  {
+   "id": "rectangular_paving",
+   "diffuse": "rectangular_paving_diff_4k.jpg",
+   "normal": "rectangular_paving_nor_gl_4k.exr",
+   "roughness": "rectangular_paving_rough_4k.exr"
+  },
+  {
+   "id": "rusty_metal_sheet",
+   "diffuse": "rusty_metal_sheet_diff_4k.jpg",
+   "normal": "rusty_metal_sheet_nor_gl_4k.exr",
+   "roughness": "rusty_metal_sheet_rough_4k.exr"
+  },
+  {
+   "id": "stone_tiles",
+   "diffuse": "stone_tiles_diff_4k.jpg",
+   "normal": "stone_tiles_nor_gl_4k.exr",
+   "roughness": "stone_tiles_rough_4k.exr"
+  },
+  {
+   "id": "forest_leaves_02",
+   "diffuse": null,
+   "normal": "forest_leaves_02_nor_gl_4k.exr",
+   "roughness": "forest_leaves_02_rough_4k.jpg"
+  },
+  {
+   "id": "hessian_380",
+   "diffuse": "hessian_380_diff_4k.jpg",
+   "normal": "hessian_380_nor_gl_4k.exr",
+   "roughness": "hessian_380_rough_4k.exr"
+  },
+  {
+   "id": "moon_dusted_02",
+   "diffuse": "moon_dusted_02_diff_4k.jpg",
+   "normal": "moon_dusted_02_nor_gl_4k.exr",
+   "roughness": "moon_dusted_02_rough_4k.exr"
+  },
+  {
+   "id": "rusty_metal_shutter",
+   "diffuse": "rusty_metal_shutter_diff_4k.jpg",
+   "normal": "rusty_metal_shutter_nor_gl_4k.exr",
+   "roughness": "rusty_metal_shutter_rough_4k.exr"
+  },
+  {
+   "id": "stone_tiles_02",
+   "diffuse": "stone_tiles_02_diff_4k.jpg",
+   "normal": "stone_tiles_02_nor_gl_4k.exr",
+   "roughness": "stone_tiles_02_rough_4k.exr"
+  },
+  {
+   "id": "forest_leaves_03",
+   "diffuse": "forest_leaves_03_diff_4k.jpg",
+   "normal": "forest_leaves_03_nor_gl_4k.exr",
+   "roughness": "forest_leaves_03_rough_4k.exr"
+  },
+  {
+   "id": "moon_dusted_03",
+   "diffuse": "moon_dusted_03_diff_4k.jpg",
+   "normal": "moon_dusted_03_nor_gl_4k.exr",
+   "roughness": "moon_dusted_03_rough_4k.exr"
+  },
+  {
+   "id": "rock_wall_16",
+   "diffuse": "rock_wall_16_diff_4k.jpg",
+   "normal": "rock_wall_16_nor_gl_4k.exr",
+   "roughness": "rock_wall_16_rough_4k.exr"
+  },
+  {
+   "id": "rusty_painted_metal",
+   "diffuse": "rusty_painted_metal_diff_4k.jpg",
+   "normal": "rusty_painted_metal_nor_gl_4k.exr",
+   "roughness": "rusty_painted_metal_rough_4k.exr"
+  },
+  {
+   "id": "stone_tiles_03",
+   "diffuse": "stone_tiles_03_diff_4k.jpg",
+   "normal": "stone_tiles_03_nor_gl_4k.exr",
+   "roughness": "stone_tiles_03_rough_4k.exr"
+  },
+  {
+   "id": "blue_metal_plate",
+   "diffuse": "blue_metal_plate_diff_4k.jpg",
+   "normal": "blue_metal_plate_nor_gl_4k.exr",
+   "roughness": "blue_metal_plate_rough_4k.exr"
+  },
+  {
+   "id": "castle_wall_slates",
+   "diffuse": "castle_wall_slates_diff_4k.jpg",
+   "normal": "castle_wall_slates_nor_gl_4k.exr",
+   "roughness": "castle_wall_slates_rough_4k.jpg"
+  },
+  {
+   "id": "decrepit_wallpaper",
+   "diffuse": "decrepit_wallpaper_diff_4k.jpg",
+   "normal": "decrepit_wallpaper_nor_gl_4k.exr",
+   "roughness": "decrepit_wallpaper_rough_4k.exr"
+  },
+  {
+   "id": "forest_leaves_04",
+   "diffuse": "forest_leaves_04_diff_4k.jpg",
+   "normal": "forest_leaves_04_nor_gl_4k.exr",
+   "roughness": "forest_leaves_04_rough_4k.jpg"
+  },
+  {
+   "id": "interior_tiles",
+   "diffuse": "interior_tiles_diff_4k.jpg",
+   "normal": "interior_tiles_nor_gl_4k.exr",
+   "roughness": "interior_tiles_rough_4k.exr"
+  },
+  {
+   "id": "moon_dusted_04",
+   "diffuse": "moon_dusted_04_diff_4k.jpg",
+   "normal": "moon_dusted_04_nor_gl_4k.exr",
+   "roughness": "moon_dusted_04_rough_4k.exr"
+  },
+  {
+   "id": "patterned_paving",
+   "diffuse": "patterned_paving_diff_4k.jpg",
+   "normal": "patterned_paving_nor_gl_4k.exr",
+   "roughness": "patterned_paving_rough_4k.exr"
+  },
+  {
+   "id": "rocks_ground_01",
+   "diffuse": "rocks_ground_01_diff_4k.jpg",
+   "normal": "rocks_ground_01_nor_gl_4k.exr",
+   "roughness": "rocks_ground_01_rough_4k.jpg"
+  },
+  {
+   "id": "stone_wall",
+   "diffuse": "stone_wall_diff_4k.jpg",
+   "normal": "stone_wall_nor_gl_4k.exr",
+   "roughness": "stone_wall_rough_4k.exr"
+  },
+  {
+   "id": "castle_wall_varriation",
+   "diffuse": "castle_wall_varriation_diff_4k.jpg",
+   "normal": "castle_wall_varriation_nor_gl_4k.exr",
+   "roughness": "castle_wall_varriation_rough_4k.jpg"
+  },
+  {
+   "id": "defense_wall",
+   "diffuse": "defense_wall_diff_4k.jpg",
+   "normal": "defense_wall_nor_gl_4k.exr",
+   "roughness": "defense_wall_rough_4k.jpg"
+  },
+  {
+   "id": "forrest_ground_01",
+   "diffuse": "forrest_ground_01_diff_4k.jpg",
+   "normal": "forrest_ground_01_nor_gl_4k.exr",
+   "roughness": "forrest_ground_01_rough_4k.jpg"
+  },
+  {
+   "id": "moon_dusted_05",
+   "diffuse": "moon_dusted_05_diff_4k.jpg",
+   "normal": "moon_dusted_05_nor_gl_4k.exr",
+   "roughness": "moon_dusted_05_rough_4k.exr"
+  },
+  {
+   "id": "patterned_paving_02",
+   "diffuse": "patterned_paving_02_diff_4k.jpg",
+   "normal": "patterned_paving_02_nor_gl_4k.exr",
+   "roughness": "patterned_paving_02_rough_4k.exr"
+  },
+  {
+   "id": "rocks_ground_02",
+   "diffuse": null,
+   "normal": "rocks_ground_02_nor_gl_4k.exr",
+   "roughness": "rocks_ground_02_rough_4k.jpg"
+  },
+  {
+   "id": "stone_wall_02",
+   "diffuse": "stone_wall_02_diff_4k.jpg",
+   "normal": "stone_wall_02_nor_gl_4k.exr",
+   "roughness": "stone_wall_02_rough_4k.exr"
+  },
+  {
+   "id": "ceiling_interior",
+   "diffuse": "ceiling_interior_diff_4k.jpg",
+   "normal": "ceiling_interior_nor_gl_4k.exr",
+   "roughness": "ceiling_interior_rough_4k.exr"
+  },
+  {
+   "id": "defense_wall_02",
+   "diffuse": "defense_wall_02_diff_4k.jpg",
+   "normal": "defense_wall_02_nor_gl_4k.exr",
+   "roughness": "defense_wall_02_rough_4k.jpg"
+  },
+  {
+   "id": "forrest_ground_03",
+   "diffuse": "forrest_ground_03_diff_4k.jpg",
+   "normal": "forrest_ground_03_nor_gl_4k.exr",
+   "roughness": "forrest_ground_03_rough_4k.jpg"
+  },
+  {
+   "id": "moon_flat_macro_01",
+   "diffuse": "moon_flat_macro_01_diff_4k.jpg",
+   "normal": "moon_flat_macro_01_nor_gl_4k.exr",
+   "roughness": "moon_flat_macro_01_rough_4k.exr"
+  },
+  {
+   "id": "rocks_ground_03",
+   "diffuse": "rocks_ground_03_diff_4k.jpg",
+   "normal": "rocks_ground_03_nor_gl_4k.exr",
+   "roughness": "rocks_ground_03_rough_4k.jpg"
+  },
+  {
+   "id": "sand_02",
+   "diffuse": "sand_02_diff_4k.jpg",
+   "normal": "sand_02_nor_gl_4k.exr",
+   "roughness": "sand_02_rough_4k.exr"
+  }
+ ]
+}

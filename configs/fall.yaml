@@ -1,0 +1,9 @@
+scenario: fall
+args:
+  num_objects: 1
+  num_static: 2
+  num_perturbs: 4
+  perturb_start_min: 1
+  perturb_start_max: 6
+  perturb_target_speed_min: 30
+  perturb_target_speed_max: 50

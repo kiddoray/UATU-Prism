@@ -1,0 +1,9 @@
+scenario: throw
+args:
+  num_objects: 2
+  num_static: 1
+  num_perturbs: 4
+  perturb_start_min: 1
+  perturb_start_max: 4
+  perturb_target_speed_min: 30
+  perturb_target_speed_max: 50

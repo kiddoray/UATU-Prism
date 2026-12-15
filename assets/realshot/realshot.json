@@ -1,0 +1,40 @@
+{
+    "name": "realshot",
+    "version": "1.0",
+    "assets": {
+        "handmade_rose_mug": {
+            "asset_type": "FileBasedObject",
+            "id": "handmade_rose_mug",
+            "kwargs": {
+                "bounds": [
+                    [
+                        -0.0580103634562953,
+                        -0.051401993768288204,
+                        -0.04611399489896587
+                    ],
+                    [
+                        0.0833632746073739,
+                        0.05144022168032973,
+                        0.05196225177986332
+                    ]
+                ],
+                "friction": 0.6,
+                "mass": 0.3642706568038524,
+                "render_filename": "{asset_dir}/visual_geometry.glb",
+                "restitution": 0.2,
+                "simulation_filename": "{asset_dir}/object.urdf"
+            },
+            "license": "CC BY 4.0",
+            "metadata": {
+                "category": "mug",
+                "description": "Hand-made ceramic mug, black glaze with painted roses; reconstructed from 11 phone photos",
+                "mass_from": "watertight visual mesh",
+                "nr_collision_hulls": 112,
+                "nr_faces": 75168,
+                "nr_vertices": 38237,
+                "surface_area": 0.06586781836089373,
+                "volume": 0.0001821353284019262
+            }
+        }
+    }
+}

@@ -1,0 +1,8 @@
+scenario: simple
+args:
+  num_objects: 2
+  num_static: 1
+  perturb_start_min: 16
+  perturb_start_max: 24
+  perturb_target_speed_min: 10
+  perturb_target_speed_max: 30

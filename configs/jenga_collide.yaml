@@ -1,0 +1,9 @@
+scenario: jenga_collide
+args:
+  num_objects: 2
+  min_layers: 4
+  max_layers: 8
+  perturb_start_min: 3
+  perturb_start_max: 6
+  perturb_target_speed_min: 20
+  perturb_target_speed_max: 30

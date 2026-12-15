@@ -1,0 +1,6666 @@
+{
+ "11pro_SL_TRX_FG": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "2_of_Jenga_Classic_Game": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "30_CONSTRUCTION_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "3D_Dollhouse_Happy_Brother": {
+  "friction": 0.45,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "3D_Dollhouse_Lamp": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "3D_Dollhouse_Refrigerator": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "3D_Dollhouse_Sink": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "3D_Dollhouse_Sofa": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "3D_Dollhouse_Swing": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "3D_Dollhouse_TablePurple": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "3M_Antislip_Surfacing_Light_Duty_White": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "3M_Vinyl_Tape_Green_1_x_36_yd": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "45oz_RAMEKIN_ASST_DEEP_COLORS": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "50_BLOCKS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "5_HTP": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "60_CONSTRUCTION_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "ACE_Coffee_Mug_Kristen_16_oz_cup": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "ALPHABET_AZ_GRADIENT": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "ALPHABET_AZ_GRADIENT_WQb1ufEycSj": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "AMBERLIGHT_UP_W": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GEL1140V_WhiteBlackSilver": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GEL1140V_WhiteRoyalSilver": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GELAce_Pro_Pearl_WhitePink": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GELBlur33_20_GS_BlackWhiteSafety_Orange": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GELBlur33_20_GS_Flash_YellowHot_PunchSilver": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GELChallenger_9_Royal_BlueWhiteBlack": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "ASICS_GELDirt_Dog_4_SunFlameBlack": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GELLinksmaster_WhiteCoffeeSand": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GELLinksmaster_WhiteRasberryGunmetal": {
+  "friction": 0.45,
+  "restitution": 0.4,
+  "category": "Shoe",
+  "tokens": [
+   "metal|steel|aluminum|brass"
+  ]
+ },
+ "ASICS_GELLinksmaster_WhiteSilverCarolina_Blue": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GELResolution_5_Flash_YellowBlackSilver": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ASICS_GELTour_Lyte_WhiteOrchidSilver": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": [
+   "sneaker|running|athletic|trainer"
+  ]
+ },
+ "ASICS_HyperRocketgirl_SP_5_WhiteMalibu_BlueBlack": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "ASSORTED_VEGETABLE_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Adrenaline_GTS_13_Color_DrkDenimWhtBachlorBttnSlvr_Size_50_yfK40TNjq0V": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": [
+   "sneaker|running|athletic|trainer"
+  ]
+ },
+ "Adrenaline_GTS_13_Color_WhtObsdianBlckOlmpcSlvr_Size_70": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": [
+   "sneaker|running|athletic|trainer"
+  ]
+ },
+ "Air_Hogs_Wind_Flyers_Set_Airplane_Red": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "AllergenFree_JarroDophilus": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Android_Figure_Chrome": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Android_Figure_Orange": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Android_Figure_Panda": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Android_Lego": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "Animal_Crossing_New_Leaf_Nintendo_3DS_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Animal_Planet_Foam_2Headed_Dragon": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Apples_to_Apples_Kids_Edition": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Arm_Hammer_Diaper_Pail_Refills_12_Pack_MFWkmoweejt": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Aroma_Stainless_Steel_Milk_Frother_2_Cup": {
+  "friction": 0.45,
+  "restitution": 0.4,
+  "category": "Consumer Goods",
+  "tokens": [
+   "metal|steel|aluminum|brass"
+  ]
+ },
+ "Asus_80211ac_DualBand_Gigabit_Wireless_Router_RTAC68R": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Asus_M5A78LMUSB3_Motherboard_Micro_ATX_Socket_AM3": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Asus_M5A99FX_PRO_R20_Motherboard_ATX_Socket_AM3": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Asus_Sabertooth_990FX_20_Motherboard_ATX_Socket_AM3": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Asus_Sabertooth_Z97_MARK_1_Motherboard_ATX_LGA1150_Socket": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Asus_X99Deluxe_Motherboard_ATX_LGA2011v3_Socket": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Asus_Z87PRO_Motherboard_ATX_LGA1150_Socket": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Asus_Z97AR_LGA_1150_Intel_ATX_Motherboard": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Asus_Z97IPLUS_Motherboard_Mini_ITX_LGA1150_Socket": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Avengers_Gamma_Green_Smash_Fists": {
+  "friction": 0.65,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Avengers_Thor_PLlrpYniaeB": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Azure_Snake_Tieks_Leather_Snake_Print_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "BABY_CAR": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BAGEL_WITH_CHEESE": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BAKING_UTENSILS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BALANCING_CACTUS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BATHROOM_CLASSIC": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BATHROOM_FURNITURE_SET_1": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "rubber",
+   "wood|timber|oak|pine"
+  ]
+ },
+ "BEDROOM_CLASSIC": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BEDROOM_CLASSIC_Gi22DjScTVS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BEDROOM_NEO": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BIA_Cordon_Bleu_White_Porcelain_Utensil_Holder_900028": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "BIA_Porcelain_Ramekin_With_Glazed_Rim_35_45_oz_cup": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "BIRD_RATTLE": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BRAILLE_ALPHABET_AZ": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BREAKFAST_MENU": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BUILD_A_ROBOT": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BUILD_A_ZOO": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "BUNNY_RACER": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "BUNNY_RATTLE": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Baby_Elements_Stacking_Cups": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Balderdash_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Beetle_Adventure_Racing_Nintendo_64": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Beta_Glucan": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Beyonc_Life_is_But_a_Dream_DVD": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Bifidus_Balance_FOS": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Big_Dot_Aqua_Pencil_Case": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Big_Dot_Pink_Pencil_Case": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Big_O_Sponges_Assorted_Cellulose_12_pack": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "BlackBlack_Nintendo_3DSXL": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Black_Decker_CM2035B_12Cup_Thermal_Coffeemaker": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Black_Decker_Stainless_Steel_Toaster_4_Slice": {
+  "friction": 0.5,
+  "restitution": 0.4,
+  "category": "None",
+  "tokens": [
+   "metal|steel|aluminum|brass"
+  ]
+ },
+ "Black_Elderberry_Syrup_54_oz_Gaia_Herbs": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Black_Forest_Fruit_Snacks_28_Pack_Grape": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Black_Forest_Fruit_Snacks_Juicy_Filled_Centers_10_pouches_9_oz_total": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Black_and_Decker_PBJ2000_FusionBlade_Blender_Jars": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Black_and_Decker_TR3500SD_2Slice_Toaster": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Blackcurrant_Lutein": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "BlueBlack_Nintendo_3DSXL": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Blue_Jasmine_Includes_Digital_Copy_UltraViolet_DVD": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Borage_GLA240Gamma_Tocopherol": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Bradshaw_International_11642_7_Qt_MP_Plastic_Bowl": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "None",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "Breyer_Horse_Of_The_Year_2015": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Brisk_Iced_Tea_Lemon_12_12_fl_oz_355_ml_cans_144_fl_oz_426_lt": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Brother_Ink_Cartridge_Magenta_LC75M": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Brother_LC_1053PKS_Ink_Cartridge_CyanMagentaYellow_1pack": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Brother_Printing_Cartridge_PC501": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "CARSII": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CAR_CARRIER_TRAIN": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CASTLE_BLOCKS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CHICKEN_NESTING": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CHICKEN_RACER": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CHILDRENS_ROOM_NEO": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CHILDREN_BEDROOM_CLASSIC": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CITY_TAXI_POLICE_CAR": {
+  "friction": 0.55,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CLIMACOOL_BOAT_BREEZE_IE6CyqSaDwN": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "COAST_GUARD_BOAT": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CONE_SORTING": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CONE_SORTING_kg5fbARBwts": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "CREATIVE_BLOCKS_35_MM": {
+  "friction": 0.65,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "California_Navy_Tieks_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Calphalon_Kitchen_Essentials_12_Cast_Iron_Fry_Pan_Black": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Canon_225226_Ink_Cartridges_BlackColor_Cyan_Magenta_Yellow_6_count": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Canon_Ink_Cartridge_Green_6": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Canon_Pixma_Chromalife_100_Magenta_8": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Canon_Pixma_Ink_Cartridge_251_M": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Canon_Pixma_Ink_Cartridge_8": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Canon_Pixma_Ink_Cartridge_8_Green": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Canon_Pixma_Ink_Cartridge_8_Red": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Canon_Pixma_Ink_Cartridge_Cyan_251": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Cascadia_8_Color_AquariusHibscsBearingSeaBlk_Size_50": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede",
+   "sneaker|running|athletic|trainer",
+   "boot"
+  ]
+ },
+ "Central_Garden_Flower_Pot_Goo_425": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Chef_Style_Round_Cake_Pan_9_inch_pan": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Chefmate_8_Frypan": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Chelsea_BlkHeelPMP_DwxLtZNxLZZ": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Chelsea_lo_fl_rdheel_nQ0LPNF1oMw": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Chelsea_lo_fl_rdheel_zAQrnhlEfw8": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Circo_Fish_Toothbrush_Holder_14995988": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "ClimaCool_Aerate_2_W_Wide": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Clorox_Premium_Choice_Gloves_SM_1_pair": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Closetmaid_Premium_Fabric_Cube_Red": {
+  "friction": 0.9,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Clue_Board_Game_Classic_Edition": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "CoQ10": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "CoQ10_BjTLbuRVt1t": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "CoQ10_wSSVoxVppVD": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Cole_Hardware_Antislip_Surfacing_Material_White": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Antislip_Surfacing_White_2_x_60": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Bowl_Scirocco_YellowBlue": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Butter_Dish_Square_Red": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Cole_Hardware_Deep_Bowl_Good_Earth_1075": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Dishtowel_Blue": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Cole_Hardware_Dishtowel_BlueWhite": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Cole_Hardware_Dishtowel_Multicolors": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Cole_Hardware_Dishtowel_Red": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Cole_Hardware_Dishtowel_Stripe": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Cole_Hardware_Electric_Pot_Assortment_55": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Electric_Pot_Cabana_55": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Flower_Pot_1025": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Hammer_Black": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Mini_Honey_Dipper": {
+  "friction": 0.45,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Cole_Hardware_Mug_Classic_Blue": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Orchid_Pot_85": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Plant_Saucer_Brown_125": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Plant_Saucer_Glazed_9": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Saucer_Electric": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_Saucer_Glazed_6": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Cole_Hardware_School_Bell_Solid_Brass_38": {
+  "friction": 0.45,
+  "restitution": 0.4,
+  "category": "Consumer Goods",
+  "tokens": [
+   "metal|steel|aluminum|brass"
+  ]
+ },
+ "Colton_Wntr_Chukka_y4jO0I8JQFW": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Connect_4_Launchers": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Cootie_Game": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Cootie_Game_tDhURNbfU5J": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Copperhead_Snake_Tieks_Brown_Snake_Print_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "metal|steel|aluminum|brass",
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Corningware_CW_by_Corningware_3qt_Oblong_Casserole_Dish_Blue": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Court_Attitude": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Craftsman_Grip_Screwdriver_Phillips_Cushion": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Crayola_Bonus_64_Crayons": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Crayola_Crayons_120_crayons": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Crayola_Crayons_24_count": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Crayola_Crayons_Washable_24_crayons": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Crayola_Model_Magic_Modeling_Material_Single_Packs_6_pack_05_oz_packs": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Crayola_Model_Magic_Modeling_Material_White_3_oz": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Crayola_Washable_Fingerpaint_Red_Blue_Yellow_3_count_8_fl_oz_bottes_each": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Crayola_Washable_Sidewalk_Chalk_16_pack": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Crayola_Washable_Sidewalk_Chalk_16_pack_wDZECiw7J6s": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Crazy_8": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Crazy_Shadow_2": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Crazy_Shadow_2_oW4Jd10HFFr": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Cream_Tieks_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Creatine_Monohydrate": {
+  "friction": 0.45,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Crosley_Alarm_Clock_Vintage_Metal": {
+  "friction": 0.45,
+  "restitution": 0.4,
+  "category": "Consumer Goods",
+  "tokens": [
+   "metal|steel|aluminum|brass"
+  ]
+ },
+ "Crunch_Girl_Scouts_Candy_Bars_Peanut_Butter_Creme_78_oz_box": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Curver_Storage_Bin_Black_Small": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "DANCING_ALLIGATOR": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "DANCING_ALLIGATOR_zoWBjc0jbTs": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "DIM_CDG": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "DINING_ROOM_CLASSIC": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "DINING_ROOM_CLASSIC_UJuxQ0hv5XU": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "DINNING_ROOM_FURNITURE_SET_1": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "rubber",
+   "wood|timber|oak|pine"
+  ]
+ },
+ "DOLL_FAMILY": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "DPC_Handmade_Hat_Brown": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Hat",
+  "tokens": []
+ },
+ "DPC_Thinsulate_Isolate_Gloves_Brown": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "DPC_tropical_Trends_Hat": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Hat",
+  "tokens": []
+ },
+ "DRAGON_W": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "D_ROSE_45": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "D_ROSE_773_II_Kqclsph05pE": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "D_ROSE_773_II_hvInJwJ5HUD": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "D_ROSE_ENGLEWOOD_II": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Dell_Ink_Cartridge": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Dell_Ink_Cartridge_Yellow_31": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Dell_Series_9_Color_Ink_Cartridge_MK993_High_Yield": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Design_Ideas_Drawer_Store_Organizer": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Deskstar_Desk_Top_Hard_Drive_1_TB": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Diamond_Visions_Scissors_Red": {
+  "friction": 0.45,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Diet_Pepsi_Soda_Cola12_Pack_12_oz_Cans": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Digital_Camo_Double_Decker_Lunch_Bag": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Dino_3": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Dino_4": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Dino_5": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Dixie_10_ounce_Bowls_35_ct": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Dog": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Don_Franciscos_Gourmet_Coffee_Medium_Decaf_100_Colombian_12_oz_340_g": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Down_To_Earth_Ceramic_Orchid_Pot_Asst_Blue": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Down_To_Earth_Orchid_Pot_Ceramic_Lime": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "Consumer Goods",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Down_To_Earth_Orchid_Pot_Ceramic_Red": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "Consumer Goods",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "ENFR_MID_ENFORCER": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Eat_to_Live_The_Amazing_NutrientRich_Program_for_Fast_and_Sustained_Weight_Loss_Revised_Edition_Book": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Ecoforms_Cup_B4_SAN": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Garden_Pot_GP16ATurquois": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Bowl_Atlas_Low": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Bowl_Turquoise_7": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_12_Pot_Nova": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_B4_Har": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_FB6_Tur": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_GP16AMOCHA": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_GP16A_Coral": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_QP6CORAL": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_QP6HARVEST": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_QP_Harvest": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_QP_Turquoise": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_Quadra_Sand_QP6": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_Quadra_Turquoise_QP12": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_S14Turquoise": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_S24NATURAL": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_S24Turquoise": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_SB9Turquoise": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_URN_NAT": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_URN_SAN": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_Urn_55_Avocado": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Container_Urn_55_Mocha": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Plate_S11Turquoise": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Pot_GP9AAvocado": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Pot_GP9_SAND": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Saucer_S14MOCHA": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Saucer_S14NATURAL": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Saucer_S17MOCHA": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Saucer_S20MOCHA": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Saucer_SQ1HARVEST": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plant_Saucer_SQ8COR": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Planter_Bowl_Cole_Hardware": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Planter_Pot_GP12AAvocado": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Planter_Pot_QP6Ebony": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Plate_S20Avocado": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Pot_Nova_6_Turquoise": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Quadra_Saucer_SQ1_Avocado": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ecoforms_Saucer_SQ3_Turquoise": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Elephant": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Embark_Lunch_Cooler_Blue": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Envision_Home_Dish_Drying_Mat_Red_6_x_18": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Epson_273XL_Ink_Cartridge_Magenta": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Epson_DURABrite_Ultra_786_Black_Ink_Cartridge_T786120S": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Epson_Ink_Cartridge_126_Yellow": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Epson_Ink_Cartridge_Black_200": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Epson_LabelWorks_LC4WBN9_Tape_reel_labels_047_x_295_Roll_Black_on_White": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Epson_LabelWorks_LC5WBN9_Tape_reel_labels_071_x_295_Roll_Black_on_White": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Epson_T5803_Ink_Cartridge_Magenta_1pack": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Epson_UltraChrome_T0543_Ink_Cartridge_Magenta_1pack": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Epson_UltraChrome_T0548_Ink_Cartridge_Matte_Black_1pack": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "F10_TRX_FG_ssscuo9tGxb": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "F10_TRX_TF_rH7tmKCdUJq": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "F5_TRX_FG": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "FAIRY_TALE_BLOCKS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "FARM_ANIMAL": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "FARM_ANIMAL_9GyfdcPyESK": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "FIRE_ENGINE": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "FIRE_TRUCK": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "FISHING_GAME": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "FOOD_BEVERAGE_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "FRACTION_FUN_n4h4qte23QR": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Toys",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "FRUIT_VEGGIE_DOMINO_GRADIENT": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "FRUIT_VEGGIE_MEMO_GRADIENT": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "FYW_ALTERNATION": {
+  "friction": 0.95,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "FYW_DIVISION": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "FemDophilus": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Final_Fantasy_XIV_A_Realm_Reborn_60Day_Subscription": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Firefly_Clue_Board_Game": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "FisherPrice_Make_A_Match_Game_Thomas_Friends": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Fisher_price_Classic_Toys_Buzzy_Bee": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Focus_8643_Lime_Squeezer_10x35x188_Enamelled_Aluminum_Light": {
+  "friction": 0.45,
+  "restitution": 0.4,
+  "category": "None",
+  "tokens": [
+   "metal|steel|aluminum|brass"
+  ]
+ },
+ "Folic_Acid": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Footed_Bowl_Sand": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Fresca_Peach_Citrus_Sparkling_Flavored_Soda_12_PK": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Frozen_Olafs_In_Trouble_PopOMatic_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Frozen_Olafs_In_Trouble_PopOMatic_Game_OEu83W9T8pD": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Frozen_Scrabble_Jr": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Fruity_Friends": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Fujifilm_instax_SHARE_SP1_10_photos": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Full_Circle_Happy_Scraps_Out_Collector_Gray": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "GARDEN_SWING": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "GEARS_PUZZLES_STANDARD_gcYxhNHhKlI": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "GEOMETRIC_PEG_BOARD": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "GEOMETRIC_SORTING_BOARD": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "GEOMETRIC_SORTING_BOARD_MNi4Rbuz9vj": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "GIRLS_DECKHAND": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "GRANDFATHER_DOLL": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "GRANDMOTHER": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Germanium_GE132": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Ghost_6_Color_BlckWhtLavaSlvrCitrus_Size_80": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": [
+   "sneaker|running|athletic|trainer"
+  ]
+ },
+ "Ghost_6_Color_MdngtDenmPomBrtePnkSlvBlk_Size_50": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": [
+   "sneaker|running|athletic|trainer"
+  ]
+ },
+ "Ghost_6_GTX_Color_AnthBlckSlvrFernSulphSprng_Size_80": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Gigabyte_GA78LMTUSB3_50_Motherboard_Micro_ATX_Socket_AM3": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Gigabyte_GA970AUD3P_10_Motherboard_ATX_Socket_AM3": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Gigabyte_GAZ97XSLI_10_motherboard_ATX_LGA1150_Socket_Z97": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Glycerin_11_Color_AqrsDrsdnBluBlkSlvShckOrng_Size_50": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Glycerin_11_Color_BrllntBluSkydvrSlvrBlckWht_Size_80": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "GoPro_HERO3_Composite_Cable": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Google_Cardboard_Original_package": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Grand_Prix": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Granimals_20_Wooden_ABC_Blocks_Wagon": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Granimals_20_Wooden_ABC_Blocks_Wagon_85VdSftGsLi": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Granimals_20_Wooden_ABC_Blocks_Wagon_g2TinmUGGHI": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Great_Dinos_Triceratops_Toy": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Great_Jones_Wingtip": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Great_Jones_Wingtip_j5NV8GRnitM": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Great_Jones_Wingtip_kAqSg6EgG0I": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Great_Jones_Wingtip_wxH3dbtlvBC": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Grreat_Choice_Dog_Double_Dish_Plastic_Blue": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "None",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "Grreatv_Choice_Dog_Bowl_Gray_Bones_Plastic_20_fl_oz_total": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "None",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "Guardians_of_the_Galaxy_Galactic_Battlers_Rocket_Raccoon_Figure": {
+  "friction": 0.5,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "HAMMER_BALL": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "HAMMER_PEG": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "HAPPY_ENGINE": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "HELICOPTER": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "HP_1800_Tablet_8GB_7": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "HP_Card_Invitation_Kit": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Hasbro_Cranium_Performance_and_Acting_Game": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Hasbro_Dont_Wake_Daddy_Board_Game": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Hasbro_Dont_Wake_Daddy_Board_Game_NJnjGna4u1a": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Hasbro_Life_Board_Game": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Hasbro_Monopoly_Hotels_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Hasbro_Trivial_Pursuit_Family_Edition_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "HeavyDuty_Flashlight": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Hefty_Waste_Basket_Decorative_Bronze_85_liter": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Hey_You_Pikachu_Nintendo_64": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Hilary": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Home_Fashions_Washcloth_Linen": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Home_Fashions_Washcloth_Olive_Green": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Horse_Dreams_Pencil_Case": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Horses_in_Pink_Pencil_Case": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "House_of_Cards_The_Complete_First_Season_4_Discs_DVD": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Hyaluronic_Acid": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "HyperX_Cloud_II_Headset_Gun_Metal": {
+  "friction": 0.93,
+  "restitution": 0.07,
+  "category": "Headphones",
+  "tokens": [
+   "metal|steel|aluminum|brass",
+   "boot"
+  ]
+ },
+ "HyperX_Cloud_II_Headset_Red": {
+  "friction": 0.93,
+  "restitution": 0.07,
+  "category": "Headphones",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "INTERNATIONAL_PAPER_Willamette_4_Brown_Bag_500Count": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Imaginext_Castle_Ogre": {
+  "friction": 0.6,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "In_Green_Company_Surface_Saver_Ring_10_Terra_Cotta": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Inositol": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "InterDesign_Over_Door": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "IsoRich_Soy": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "JA_Henckels_International_Premio_Cutlery_Block_Set_14Piece": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "JBL_Charge_Speaker_portable_wireless_wired_Green": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "JS_WINGS_20_BLACK_FLAG": {
+  "friction": 0.95,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "JUICER_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "JUNGLE_HEIGHT": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Jansport_School_Backpack_Blue_Streak": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "JarroDophilusFOS_Value_Size": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "JarroSil_Activated_Silicon": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "JarroSil_Activated_Silicon_5exdZHIeLAp": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Jarrow_Formulas_Glucosamine_Hci_Mega_1000_100_ct": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Jarrow_Glucosamine_Chondroitin_Combination_120_Caps": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Jawbone_UP24_Wireless_Activity_Tracker_Pink_Coral_L": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Just_For_Men_Mustache_Beard_Brushin_Hair_Color_Gel_Kit_Jet_Black_M60": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Just_For_Men_Mustache_Beard_Brushin_Hair_Color_Gel_MediumDark_Brown_M40": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Just_For_Men_ShampooIn_Haircolor_Jet_Black_60": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Just_For_Men_ShampooIn_Haircolor_Light_Brown_25": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Just_For_Men_Shampoo_In_Haircolor_Darkest_Brown_50": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Justified_The_Complete_Fourth_Season_3_Discs_DVD": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "KID_ROOM_FURNITURE_SET_1": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "rubber",
+   "wood|timber|oak|pine"
+  ]
+ },
+ "KITCHEN_FURNITURE_SET_1": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "rubber",
+   "wood|timber|oak|pine"
+  ]
+ },
+ "KITCHEN_SET_CLASSIC_40HwCHfeG0H": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "KS_Chocolate_Cube_Box_Assortment_By_Neuhaus_2010_Ounces": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Kanex_MultiSync_Wireless_Keyboard": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Keyboard",
+  "tokens": []
+ },
+ "Kid_Icarus_Uprising_Nintendo_3DS_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Kingston_DT4000MR_G2_Management_Ready_USB_64GB": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Kong_Puppy_Teething_Rubber_Small_Pink": {
+  "friction": 0.575,
+  "restitution": 0.252,
+  "category": "Consumer Goods",
+  "tokens": [
+   "rubber"
+  ]
+ },
+ "Kotex_U_Barely_There_Liners_Thin_60_count": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Kotex_U_Tween_Pads_16_pads": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "Consumer Goods",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "Kotobuki_Saucer_Dragon_Fly": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Krill_Oil": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "LACING_SHEEP": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "LADYBUG_BEAD": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "LEGO_5887_Dino_Defense_HQ": {
+  "friction": 0.6,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "LEGO_Bricks_More_Creative_Suitcase": {
+  "friction": 0.6,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "LEGO_City_Advent_Calendar": {
+  "friction": 0.6,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "LEGO_Creationary_Game": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "LEGO_Creationary_Game_ZJa163wlWp2": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "LEGO_Duplo_Build_and_Play_Box_4629": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "LEGO_Duplo_Creative_Animals_10573": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "LEGO_Fusion_Set_Town_Master": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "LEGO_Star_Wars_Advent_Calendar": {
+  "friction": 0.6,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "LEUCIPPUS_ADIPURE": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "LTyrosine": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Lactoferrin": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Lalaloopsy_Peanut_Big_Top_Tricycle": {
+  "friction": 0.55,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Lavender_Snake_Tieks_Snake_Print_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Leap_Frog_Paint_Dabber_Dot_Art_5_paint_bottles": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Lego_Friends_Advent_Calendar": {
+  "friction": 0.6,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "Lego_Friends_Mia": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "Lenovo_Yoga_2_11": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Little_Big_Planet_3_Plush_Edition": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Little_Debbie_Chocolate_Cupcakes_8_ct": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Little_Debbie_Cloud_Cakes_10_ct": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Little_Debbie_Donut_Sticks_6_cake_donuts_10_oz_total": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Little_House_on_the_Prairie_Season_Two_5_Discs_Includes_Digital": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Logitech_Ultimate_Ears_Boom_Wireless_Speaker_Night_Black": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Lovable_Huggable_Cuddly_Boutique_Teddy_Bear_Beige": {
+  "friction": 0.85,
+  "restitution": 0.25,
+  "category": "Stuffed Toys",
+  "tokens": []
+ },
+ "Lovestruck_Tieks_Glittery_Rose_Gold_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Luigis_Mansion_Dark_Moon_Nintendo_3DS_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Lutein": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "MARTIN_WEDGE_LACE_BOOT": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede",
+   "boot"
+  ]
+ },
+ "MEAT_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "MINI_EXCAVATOR": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "MINI_FIRE_ENGINE": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "MINI_ROLLER": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "MIRACLE_POUNDING": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "MK7": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "MODERN_DOLL_FAMILY": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "MONKEY_BOWLING": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "MOSAIC": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "MOVING_MOUSE_PW_6PCSSET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "MY_MOOD_MEMO": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Mad_Gab_Refresh_Card_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Magnifying_Glassassrt": {
+  "friction": 0.3,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Marc_Anthony_Skip_Professional_Oil_of_Morocco_Conditioner_with_Argan_Oil": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Marc_Anthony_Strictly_Curls_Curl_Envy_Perfect_Curl_Cream_6_fl_oz_bottle": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Marc_Anthony_True_Professional_Oil_of_Morocco_Argan_Oil_Treatment": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Marc_Anthony_True_Professional_Strictly_Curls_Curl_Defining_Lotion": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Mario_Luigi_Dream_Team_Nintendo_3DS_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Mario_Party_9_Wii_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Markings_Desk_Caddy": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Markings_Letter_Holder": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Marvel_Avengers_Titan_Hero_Series_Doctor_Doom": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Mastic_Gum": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Matte_Black_Tieks_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Mattel_SKIP_BO_Card_Game": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Melissa_Doug_Cart_Turtle_Block": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Melissa_Doug_Chunky_Puzzle_Vehicles": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Melissa_Doug_Felt_Food_Pizza_Set": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Melissa_Doug_Jumbo_Knob_Puzzles_Barnyard_Animals": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Melissa_Doug_Pattern_Blocks_and_Boards": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Melissa_Doug_Pound_and_Roll": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Melissa_Doug_See_Spell": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Melissa_Doug_Shape_Sorting_Clock": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Melissa_Doug_Traffic_Signs_and_Vehicles": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Mens_ASV_Billfish_Boat_Shoe_in_Dark_Brown_Leather_zdHVHXueI3w": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Mens_ASV_Billfish_Boat_Shoe_in_Tan_Leather_wmUJ5PbwANc": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Mens_ASV_Shock_Light_Bungee_in_Light_Grey_xGCOvtLDnQJ": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Authentic_Original_Boat_Shoe_in_Navy_Leather_NHHQddDLQys": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Mens_Authentic_Original_Boat_Shoe_in_Navy_Leather_RpT4GvUXRRP": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Mens_Authentic_Original_Boat_Shoe_in_Navy_Leather_xgoEcZtRNmH": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Mens_Bahama_in_Black_b4ADzYywRHl": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Bahama_in_Khaki_Oyster_xU2jeqYwhQJ": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Bahama_in_White_vSwvGMCo32f": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Billfish_3Eye_Boat_Shoe_in_Dark_Tan_wyns9HRcEuH": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Billfish_Slip_On_in_Coffee_e8bPKE9Lfgo": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Billfish_Slip_On_in_Coffee_nK6AJJAHOae": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Billfish_Slip_On_in_Tan_Beige_aaVUk0tNTv8": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Billfish_Ultra_Lite_Boat_Shoe_in_Dark_Brown_Blue_c6zDZTtRJr6": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Gold_Cup_ASV_2Eye_Boat_Shoe_in_Cognac_Leather": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Mens_Gold_Cup_ASV_Capetown_Penny_Loafer_in_Black_EjPnk3E8fCs": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Gold_Cup_ASV_Capetown_Penny_Loafer_in_Black_GkQBKqABeQN": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Gold_Cup_ASV_Dress_Casual_Venetian_in_Dark_Brown_Leather": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Mens_Largo_Slip_On_in_Taupe_gooyS417q4R": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_9d05GG33QQQ": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_OysterTaupe_otyRrfvPMiA": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_RR_Moc_in_Navy_Suede_vmFfijhBzL3": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Mens_Santa_Cruz_Thong_in_Chocolate_La1fo2mAovE": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "Mens_Santa_Cruz_Thong_in_Chocolate_lvxYW7lek6B": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "Mens_Santa_Cruz_Thong_in_Tan_r59C69daRPh": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "Mens_Striper_Sneaker_in_White_rnp8HUli59Y": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": [
+   "sneaker|running|athletic|trainer"
+  ]
+ },
+ "Mens_Tremont_Kiltie_Tassel_Loafer_in_Black_Amaretto": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Tremont_Kiltie_Tassel_Loafer_in_Black_Amaretto_FT0I9OjSA6O": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Tremont_Kiltie_Tassel_Loafer_in_Black_Amaretto_rCdzRZqgCnI": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Mens_Wave_Driver_Kiltie_Moc_in_Tan_Leather": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Metallic_Gold_Tieks_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "metal|steel|aluminum|brass",
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Metallic_Pewter_Tieks_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "metal|steel|aluminum|brass",
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Mist_Wipe_Warmer": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "My_First_Animal_Tower": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "My_First_Rolling_Lion": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "My_First_Wiggle_Crocodile": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "My_Little_Pony_Princess_Celestia": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "My_Monopoly_Board_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "NAPA_VALLEY_NAVAJO_SANDAL": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "NESCAFE_NESCAFE_TC_STKS_DECAF_6_CT": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "NUTS_BOLTS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "NattoMax": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Neat_Solutions_Character_Bib_2_pack": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Nescafe_16Count_Dolce_Gusto_Cappuccino_Capsules": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nescafe_Memento_Latte_Caramel_8_08_oz_23_g_packets_64_oz_184_g": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nescafe_Momento_Mocha_Specialty_Coffee_Mix_8_ct": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nescafe_Tasters_Choice_Instant_Coffee_Decaf_House_Blend_Light_7_oz": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Nestl_Crunch_Girl_Scouts_Cookie_Flavors_Caramel_Coconut_78_oz_box": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nestl_Skinny_Cow_Heavenly_Crisp_Candy_Bar_Chocolate_Raspberry_6_pack_462_oz_total": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nestle_Candy_19_oz_Butterfinger_Singles_116567": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nestle_Carnation_Cinnamon_Coffeecake_Kit_1913OZ": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nestle_Nesquik_Chocolate_Powder_Flavored_Milk_Additive_109_Oz_Canister": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Consumer Goods",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Nestle_Nips_Hard_Candy_Peanut_Butter": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nestle_Pure_Life_Exotics_Sparkling_Water_Strawberry_Dragon_Fruit_8_count_12_fl_oz_can": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nestle_Pure_Life_Exotics_Sparkling_Water_Strawberry_Dragon_Fruit_8_count_12_fl_oz_can_aX0ygjh3bxi": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nestle_Raisinets_Milk_Chocolate_35_oz_992_g": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nestle_Skinny_Cow_Dreamy_Clusters_Candy_Dark_Chocolate_6_pack_1_oz_pouches": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Netgear_Ac1750_Router_Wireless_Dual_Band_Gigabit_Router": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Netgear_N750_Wireless_Dual_Band_Gigabit_Router": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Netgear_Nighthawk_X6_AC3200_TriBand_Gigabit_Wireless_Router": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "New_Super_Mario_BrosWii_Wii_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Nickelodeon_Teenage_Mutant_Ninja_Turtles_Leonardo": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Nickelodeon_Teenage_Mutant_Ninja_Turtles_Michelangelo": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Nickelodeon_Teenage_Mutant_Ninja_Turtles_Raphael": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Nickelodeon_The_Spongebob_Movie_PopAPart_Spongebob": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Nightmare_Before_Christmas_Collectors_Edition_Operation": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Nikon_1_AW1_w11275mm_Lens_Silver": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Camera",
+  "tokens": []
+ },
+ "Nintendo_2DS_Crimson_Red": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Nintendo_Mario_Action_Figure": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Nintendo_Wii_Party_U_with_Controller_Wii_U_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Nintendo_Yoshi_Action_Figure": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Nips_Hard_Candy_Rich_Creamy_Butter_Rum_4_oz_1133_g": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Nordic_Ware_Original_Bundt_Pan": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Now_Designs_Bowl_Akita_Black": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Now_Designs_Dish_Towel_Mojave_18_x_28": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Now_Designs_Snack_Bags_Bicycle_2_count": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "OVAL_XYLOPHONE": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "OWL_SORTER": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "OXO_Cookie_Spatula": {
+  "friction": 0.5,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "OXO_Soft_Works_Can_Opener_SnapLock": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Object": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Object_REmvBDJStub": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ocedar_Snap_On_Dust_Pan_And_Brush_1_ct": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Office_Depot_Canon_CL211XL_Remanufactured_Ink_Cartridge_TriColor": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_CLI36_Remanufactured_Ink_Cartridge_TriColor": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_CLI_221BK_Ink_Cartridge_Black_2946B001": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_CLI_8CMY_Remanufactured_Ink_Cartridges_Color_Cyan_Magenta_Yellow_3_count": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_CLI_8Y_Ink_Cartridge_Yellow_0623B002": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_CL_41_Remanufactured_Ink_Cartridge_TriColor": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_PG21XL_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_PGI22_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_PGI35_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_PGI5BK_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Canon_PG_240XL_Ink_Cartridge_Black_5206B001": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Dell_Series_11_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Dell_Series_11_Remanufactured_Ink_Cartridge_TriColor": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Dell_Series_1_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Dell_Series_1_Remanufactured_Ink_Cartridge_TriColor": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Dell_Series_5_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Dell_Series_9_Color_Ink_Ink_Cartridge_MK991_MK993": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_Dell_Series_9_Ink_Cartridge_Black_MK992": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_2_Remanufactured_Ink_Cartridges_Color_Cyan_Magenta_Yellow_3_count": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_564XL_Ink_Cartridge_Black_CN684WN": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_564XL_Remanufactured_Ink_Cartridges_Color_Cyan_Magenta_Yellow_3_count": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_61Tricolor_Ink_Cartridge": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_71_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_74XL75_Remanufactured_Ink_Cartridges_BlackTriColor_2_count": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_75_Remanufactured_Ink_Cartridge_TriColor": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_920XL_920_High_Yield_Black_and_Standard_CMY_Color_Ink_Cartridges": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_932XL_Ink_Cartridge_Black_CN053A": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_950XL_Ink_Cartridge_Black_CN045AN": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_96_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Office_Depot_HP_98_Remanufactured_Ink_Cartridge_Black": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Olive_Kids_Birdie_Lunch_Box": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Birdie_Munch_n_Lunch": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Birdie_Pack_n_Snack": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Birdie_Sidekick_Backpack": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Butterfly_Garden_Munch_n_Lunch_Bag": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Butterfly_Garden_Pencil_Case": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Dinosaur_Land_Lunch_Box": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Dinosaur_Land_Munch_n_Lunch": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Dinosaur_Land_Pack_n_Snack": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Dinosaur_Land_Sidekick_Backpack": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Game_On_Lunch_Box": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Game_On_Munch_n_Lunch": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Game_On_Pack_n_Snack": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Mermaids_Pack_n_Snack_Backpack": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Paisley_Pencil_Case": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Robots_Pencil_Case": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Trains_Planes_Trucks_Bogo_Backpack": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Olive_Kids_Trains_Planes_Trucks_Munch_n_Lunch_Bag": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Orbit_Bubblemint_Mini_Bottle_6_ct": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Organic_Whey_Protein_Unflavored": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Organic_Whey_Protein_Vanilla": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Ortho_Forward_Facing": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ortho_Forward_Facing_3Q6J2oKJD92": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ortho_Forward_Facing_CkAW6rL25xH": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ortho_Forward_Facing_QCaor9ImJ2G": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "PARENT_ROOM_FURNITURE_SET_1": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "rubber",
+   "wood|timber|oak|pine"
+  ]
+ },
+ "PARENT_ROOM_FURNITURE_SET_1_DLKEy8H4mwK": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "rubber",
+   "wood|timber|oak|pine"
+  ]
+ },
+ "PEEKABOO_ROLLER": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "PEPSI_NEXT_CACRV": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "PETS_ACCESSORIES": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "PHEEHAN_RUN": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "PINEAPPLE_MARACA_6_PCSSET": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "POUNDING_MUSHROOMS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "PUNCH_DROP": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "PUNCH_DROP_TjicLPMqLvz": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Paint_Maker": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Paper_Mario_Sticker_Star_Nintendo_3DS_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Pass_The_Popcorn_Movie_Guessing_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Paul_Frank_Dot_Lunch_Box": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Pennington_Electric_Pot_Cabana_4": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Pepsi_Caffeine_Free_Diet_12_CT": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Pepsi_Cola_Caffeine_Free_12_12_fl_oz_355_ml_cans_144_fl_oz_426_lt": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Pepsi_Cola_Wild_Cherry_Diet_12_12_fl_oz_355_ml_cans_144_fl_oz_426_lt": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Pepsi_Max_Cola_Zero_Calorie_12_12_fl_oz_355_ml_cans_144_fl_oz_426_lt": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricoen_MD_No_Concealer_Concealer": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_AcylGlutathione_Deep_Crease_Serum": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_AcylGlutathione_Eye_Lid_Serum": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Best_of_Perricone_7Piece_Collection_MEGsO6GIsyL": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Blue_Plasma_Orbital": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Chia_Serum": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Cold_Plasma": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Cold_Plasma_Body": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Face_Finishing_Moisturizer": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Face_Finishing_Moisturizer_4_oz": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Firming_Neck_Therapy_Treatment": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Health_Weight_Management_Supplements": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_High_Potency_Evening_Repair": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Hypoallergenic_Firming_Eye_Cream_05_oz": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Hypoallergenic_Gentle_Cleanser": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Neuropeptide_Facial_Conformer": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Neuropeptide_Firming_Moisturizer": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_No_Bronzer_Bronzer": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_No_Foundation_Foundation_No_1": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_No_Foundation_Serum": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_No_Lipstick_Lipstick": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_No_Mascara_Mascara": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Nutritive_Cleanser": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_OVM": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Omega_3_Supplements": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Photo_Plasma": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Skin_Clear_Supplements": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Skin_Total_Body_Supplements": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Super_Berry_Powder_with_Acai_Supplements": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_The_Cold_Plasma_Face_Eyes_Duo": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_The_Crease_Cure_Duo": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_The_Metabolic_Formula_Supplements": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_The_Power_Treatments": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Vitamin_C_Ester_15": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Perricone_MD_Vitamin_C_Ester_Serum": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Persona_Q_Shadow_of_the_Labyrinth_Nintendo_3DS": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Pet_Dophilus_powder": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Philips_60ct_Warm_White_LED_Smooth_Mini_String_Lights": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Philips_EcoVantage_43_W_Light_Bulbs_Natural_Light_2_pack": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Philips_Sonicare_Tooth_Brush_2_count": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Phillips_Caplets_Size_24": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Phillips_Colon_Health_Probiotic_Capsule": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Phillips_Milk_of_Magnesia_Saline_Laxative_Liquid_Original": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Phillips_Stool_Softener_Liquid_Gels_30_liquid_gels": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "PhosphOmega": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Pinwheel_Pencil_Case": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Playmates_Industrial_CoSplinter_Teenage_Mutant_Ninja_Turtle_Action_Figure": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Playmates_nickelodeon_teenage_mutant_ninja_turtles_shredder": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Poise_Ultimate_Pads_Long": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Consumer Goods",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "Pokmon_Conquest_Nintendo_DS_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Pokmon_X_Nintendo_3DS_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Pokmon_Y_Nintendo_3DS_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Pok\u00e9mon_Omega_Ruby_Alpha_Sapphire_Dual_Pack_Nintendo_3DS": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Pok\u00e9mon_Yellow_Special_Pikachu_Edition_Nintendo_Game_Boy_Color": {
+  "friction": 0.43,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Polar_Herring_Fillets_Smoked_Peppered_705_oz_total": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Pony_C_Clamp_1440": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Poppin_File_Sorter_Blue": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Poppin_File_Sorter_Pink": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Poppin_File_Sorter_White": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Predator_LZ_TRX_FG": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Predito_LZ_TRX_FG_W": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ProSport_Harness_to_Booster_Seat": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Car Seat",
+  "tokens": []
+ },
+ "Progressive_Rubber_Spatulas_3_count": {
+  "friction": 0.6325,
+  "restitution": 0.225,
+  "category": "None",
+  "tokens": [
+   "rubber"
+  ]
+ },
+ "Prostate_Optimizer": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Provence_Bath_Towel_Royal_Blue": {
+  "friction": 0.9,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "PureCadence_2_Color_HiRskRedNghtlfeSlvrBlckWht_Size_70": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "PureCadence_2_Color_TleBluLmePnchSlvMoodIndgWh_Size_50_EEzAfcBfHHO": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "PureConnect_2_Color_AnthrcteKnckoutPnkGrnGecko_Size_50": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "PureConnect_2_Color_BlckBrllntBluNghtlfeAnthrct_Size_70": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "PureConnect_2_Color_FernNightlifeSilverBlack_Size_70_5w0BYsiogeV": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "PureFlow_2_Color_RylPurHibiscusBlkSlvrWht_Size_50": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "QAbsorb_CoQ10": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "Bottles and Cans and Cups",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "QAbsorb_CoQ10_53iUqjWjW3O": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "Bottles and Cans and Cups",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "QHPomegranate": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Quercetin_500": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "REEF_BANTU": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "REEF_BRAIDED_CUSHION": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "REEF_ZENFUN": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "RESCUE_CREW": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "RJ_Rabbit_Easter_Basket_Blue": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "ROAD_CONSTRUCTION_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Racoon": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Ravenna_4_Color_WhtOlyBluBlkShkOrngSlvRdO_Size_70": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Rayna_BootieWP": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "Razer_Abyssus_Ambidextrous_Gaming_Mouse": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Mouse",
+  "tokens": []
+ },
+ "Razer_BlackWidow_Stealth_2014_Keyboard_07VFzIVabgh": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Keyboard",
+  "tokens": []
+ },
+ "Razer_BlackWidow_Ultimate_2014_Mechanical_Gaming_Keyboard": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Keyboard",
+  "tokens": []
+ },
+ "Razer_Blackwidow_Tournament_Edition_Keyboard": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Keyboard",
+  "tokens": []
+ },
+ "Razer_Goliathus_Control_Edition_Small_Soft_Gaming_Mouse_Mat": {
+  "friction": 0.6325,
+  "restitution": 0.225,
+  "category": "None",
+  "tokens": [
+   "rubber"
+  ]
+ },
+ "Razer_Kraken_71_Chroma_headset_Full_size_Black": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Headphones",
+  "tokens": []
+ },
+ "Razer_Kraken_Pro_headset_Full_size_Black": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Headphones",
+  "tokens": []
+ },
+ "Razer_Naga_MMO_Gaming_Mouse": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Mouse",
+  "tokens": []
+ },
+ "Razer_Taipan_Black_Ambidextrous_Gaming_Mouse": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Mouse",
+  "tokens": []
+ },
+ "Razer_Taipan_White_Ambidextrous_Gaming_Mouse": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Mouse",
+  "tokens": []
+ },
+ "ReadytoUse_Rolled_Fondant_Pure_White_24_oz_box": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Real_Deal_1nIwCHX1MTh": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "RedBlack_Nintendo_3DSXL": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Reebok_ALLYLYNN": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_BREAKPOINT_LO_2V": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_BREAKPOINT_MID": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_CLASSIC_JOGGER": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_CLASSIC_LEGACY_II": {
+  "friction": 0.95,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_CL_DIBELLO_II": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_CL_LTHR_R12": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_CL_RAYEN": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_COMFORT_REEFRESH_FLIP": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "Reebok_DMX_MAX_MANIA_WD_D": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_DMX_MAX_PLUS_ATHLETIC": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": [
+   "sneaker|running|athletic|trainer"
+  ]
+ },
+ "Reebok_DMX_MAX_PLUS_RAINWALKER": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_EASYTONE_CL_LEATHER": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Reebok_FS_HI_INT_R12": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_FS_HI_MINI": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_FUELTRAIN": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_GL_6000": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_HIMARA_LTR": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_JR_ZIG_COOPERSTOWN_MR": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_KAMIKAZE_II_MID": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_PUMP_OMNI_LITE_HLS": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_REALFLEX_SELECT": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_REESCULPT_TRAINER_II": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": [
+   "sneaker|running|athletic|trainer"
+  ]
+ },
+ "Reebok_RETRO_RUSH_2V": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_R_CROSSFIT_OLY_UFORM": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_R_DANCE_FLASH": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_SH_COURT_MID_II": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_SH_NEWPORT_LOW": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_SH_PRIME_COURT_LOW": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_SH_PRIME_COURT_MID": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_SL_FLIP_UPDATE": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "Reebok_SMOOTHFLEX_CUSHRUN_20": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_SOMERSET_RUN": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_STUDIO_BEAT_LOW_V": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_TRIPLE_BREAK_LITE": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_TURBO_RC": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_ULTIMATIC_2V": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_VERSA_TRAIN": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_ZIGCOOPERSTOWN_QUAG": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_ZIGLITE_RUSH": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_ZIGLITE_RUSH_AC": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_ZIGSTORM": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reebok_ZIGTECH_SHARK_MAYHEM360": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Reef_Star_Cushion_Flipflops_Size_8_Black": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "Remington_1_12_inch_Hair_Straightener": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Remington_TStudio_Hair_Dryer": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Remington_TStudio_Silk_Ceramic_Hair_Straightener_2_Inch_Floating_Plates": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "Consumer Goods",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Retail_Leadership_Summit": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Retail_Leadership_Summit_eCT3zqHYIkX": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Retail_Leadership_Summit_tQFCizMt6g0": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Rexy_Glove_Heavy_Duty_Gloves_Medium": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Rexy_Glove_Heavy_Duty_Large": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Romantic_Blush_Tieks_Metallic_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "metal|steel|aluminum|brass",
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Room_Essentials_Bowl_Turquiose": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Room_Essentials_Dish_Drainer_Collapsible_White": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Room_Essentials_Fabric_Cube_Lavender": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Room_Essentials_Kitchen_Towels_16_x_26_2_count": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Room_Essentials_Mug_White_Yellow": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Room_Essentials_Salad_Plate_Turquoise": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Rose_Garden_Tieks_Leather_Ballet_Flats_with_Floral_Rosettes": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede",
+   "towel|cloth|fabric"
+  ]
+ },
+ "Rubbermaid_Large_Drainer": {
+  "friction": 0.6325,
+  "restitution": 0.225,
+  "category": "None",
+  "tokens": [
+   "rubber"
+  ]
+ },
+ "SAMBA_HEMP": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "SAMOA": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "SAMe_200": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Consumer Goods",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "SAMe_200_KX7ZmOw47co": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Consumer Goods",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "SANDWICH_MEAL": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "SAPPHIRE_R7_260X_OC": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "SCHOOL_BUS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "SHAPE_MATCHING": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Toys",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "SHAPE_MATCHING_NxacpAY9jDt": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Toys",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "SHAPE_SORTER": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "SIT_N_WALK_PUPPY": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "SLACK_CRUISER": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "SNAIL_MEASURING_TAPE": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "SORTING_BUS": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "SORTING_TRAIN": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "SPEED_BOAT": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "STACKING_BEAR": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "STACKING_BEAR_V04KKgGBn2A": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "STACKING_RING": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "STEAK_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "SUPERSTAR_CLR": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Saccharomyces_Boulardii_MOS_Value_Size": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Samoa_onepiece": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Samsung_CLTC406S_Toner_Cartridge_Cyan_1pack": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Santa_Cruz_Mens": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Santa_Cruz_Mens_G7kQXK7cIky": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Santa_Cruz_Mens_YmsMDkFf11Z": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Santa_Cruz_Mens_umxTczr1Ygg": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Santa_Cruz_Mens_vnbiTDDt5xH": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Sapota_Threshold_4_Ceramic_Round_Planter_Red": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "Consumer Goods",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Schleich_African_Black_Rhino": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Schleich_Allosaurus": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Schleich_Bald_Eagle": {
+  "friction": 0.55,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Schleich_Hereford_Bull": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Schleich_Lion_Action_Figure": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Schleich_S_Bayala_Unicorn_70432": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Schleich_Spinosaurus_Action_Figure": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Schleich_Therizinosaurus_ln9cruulPqc": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Sea_to_Summit_Xl_Bowl": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Seagate_1TB_Backup_Plus_portable_drive_Blue": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Seagate_1TB_Backup_Plus_portable_drive_Silver": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Seagate_1TB_Backup_Plus_portable_drive_for_Mac": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Seagate_1TB_Wireless_Plus_mobile_device_storage": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Seagate_3TB_Central_shared_storage": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Seagate_Archive_HDD_8_TB_Internal_hard_drive_SATA_6Gbs_35_ST8000AS0002": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Shark": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Shaxon_100_Molded_Category_6_RJ45RJ45_Shielded_Patch_Cord_White": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Shurtape_30_Day_Removal_UV_Delct_15": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Shurtape_Gaffers_Tape_Silver_2_x_60_yd": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Shurtape_Tape_Purple_CP28": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Sienna_Brown_Croc_Tieks_Patent_Leather_Crocodile_Print_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Simon_Swipe_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Sleep_Optimizer": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Consumer Goods",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Smith_Hawken_Woven_BasketTray_Organizer_with_3_Compartments_95_x_9_x_13": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Snack_Catcher_Snack_Dispenser": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Sonicare_2_Series_Toothbrush_Plaque_Control": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Sonny_School_Bus": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Sony_Acid_Music_Studio": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Sony_Downloadable_Loops": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Sootheze_Cold_Therapy_Elephant": {
+  "friction": 0.85,
+  "restitution": 0.25,
+  "category": "Stuffed Toys",
+  "tokens": []
+ },
+ "Sootheze_Toasty_Orca": {
+  "friction": 0.85,
+  "restitution": 0.25,
+  "category": "Stuffed Toys",
+  "tokens": []
+ },
+ "Sorry_Sliders_Board_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Spectrum_Wall_Mount": {
+  "friction": 0.45,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Sperry_TopSider_pSUFPWQXPp3": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Sperry_TopSider_tNB9t6YBUf3": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "SpiderMan_Titan_Hero_12Inch_Action_Figure_5Hnn4mtkFsP": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "SpiderMan_Titan_Hero_12Inch_Action_Figure_oo1qph4wwiW": {
+  "friction": 0.55,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Spritz_Easter_Basket_Plastic_Teal": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "None",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "Squirrel": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Squirt_Strain_Fruit_Basket": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Squirtin_Barnyard_Friends_4pk": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Star_Wars_Rogue_Squadron_Nintendo_64": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Starstruck_Tieks_Glittery_Gold_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Sterilite_Caddy_Blue_Sky_17_58_x_12_58_x_9_14": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Super_Mario_3D_World_Deluxe_Set": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Super_Mario_3D_World_Deluxe_Set_yThuvW9vZed": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Super_Mario_3D_World_Wii_U_Game": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Super_Mario_Kart_Super_Nintendo_Entertainment_System": {
+  "friction": 0.48,
+  "restitution": 0.32,
+  "category": "Media Cases",
+  "tokens": []
+ },
+ "Superman_Battle_of_Smallville": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Legos",
+  "tokens": []
+ },
+ "Supernatural_Ouija_Board_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Sushi_Mat": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Swiss_Miss_Hot_Cocoa_KCups_Milk_Chocolate_12_count": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "TABLEWARE_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "TABLEWARE_SET_5CHkPjjxVpp": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "TABLEWARE_SET_5ww1UFLuCJG": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "TEA_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "TERREX_FAST_R": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "TERREX_FAST_X_GTX": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "TOOL_BELT": {
+  "friction": 0.9,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "TOP_TEN_HI": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "TOP_TEN_HI_60KlbRbdoJA": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "TOWER_TUMBLING": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "TROCHILUS_BOOST": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "TURBOPROP_AIRPLANE_WITH_PILOT": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "TWISTED_PUZZLE": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "TWISTED_PUZZLE_twb4AyFtu8Q": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "TWIST_SHAPE": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Toys",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "TZX_Runner": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Tag_Dishtowel_18_x_26": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Tag_Dishtowel_Basket_Weave_Red_18_x_26": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Tag_Dishtowel_Dobby_Stripe_Blue_18_x_26": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Tag_Dishtowel_Green": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Tag_Dishtowel_Waffle_Gray_Checks_18_x_26": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Target_Basket_Medium": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Teenage_Mutant_Ninja_Turtles_Rahzar_Action_Figure": {
+  "friction": 0.5,
+  "restitution": 0.22,
+  "category": "Action Figures",
+  "tokens": []
+ },
+ "Tena_Pads_Heavy_Long_42_pads": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Tetris_Link_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "The_Coffee_Bean_Tea_Leaf_KCup_Packs_Jasmine_Green_Tea_16_count": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "The_Scooper_Hooper": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Theanine": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Thomas_Friends_Woodan_Railway_Henry": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Thomas_Friends_Wooden_Railway_Ascending_Track_Riser_Pack": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Thomas_Friends_Wooden_Railway_Deluxe_Track_Accessory_Pack": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Thomas_Friends_Wooden_Railway_Porter_5JzRhMm3a9o": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Consumer Goods",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Thomas_Friends_Wooden_Railway_Talking_Thomas_z7yi7UFHJRj": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Threshold_Bamboo_Ceramic_Soap_Dish": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Basket_Natural_Finish_Fabric_Liner_Small": {
+  "friction": 0.9,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Threshold_Bead_Cereal_Bowl_White": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Threshold_Bistro_Ceramic_Dinner_Plate_Ruby_Ring": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Dinner_Plate_Square_Rim_White_Porcelain": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Hand_Towel_Blue_Medallion_16_x_27": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Threshold_Performance_Bath_Sheet_Sandoval_Blue_33_x_63": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Threshold_Porcelain_Coffee_Mug_All_Over_Bead_White": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Porcelain_Pitcher_White": {
+  "friction": 0.4,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Porcelain_Serving_Bowl_Coupe_White": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Porcelain_Spoon_Rest_White": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "Bottles and Cans and Cups",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Porcelain_Teapot_White": {
+  "friction": 0.4,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Ramekin_White_Porcelain": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Salad_Plate_Square_Rim_Porcelain": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Threshold_Textured_Damask_Bath_Towel_Pink": {
+  "friction": 0.9,
+  "restitution": 0.2,
+  "category": "None",
+  "tokens": [
+   "towel|cloth|fabric"
+  ]
+ },
+ "Threshold_Tray_Rectangle_Porcelain": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Tiek_Blue_Patent_Tieks_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Tieks_Ballet_Flats_Diamond_White_Croc": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Tieks_Ballet_Flats_Electric_Snake": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "metal|steel|aluminum|brass",
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Timberland_Mens_Classic_2Eye_Boat_Shoe": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Timberland_Mens_Earthkeepers_Casco_Bay_Canvas_Oxford": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine",
+   "plastic|polymer|abs"
+  ]
+ },
+ "Timberland_Mens_Earthkeepers_Casco_Bay_Canvas_SlipOn": {
+  "friction": 0.5,
+  "restitution": 0.3,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine",
+   "leather|suede",
+   "plastic|polymer|abs"
+  ]
+ },
+ "Timberland_Mens_Earthkeepers_Casco_Bay_Suede_1Eye": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine",
+   "leather|suede"
+  ]
+ },
+ "Timberland_Mens_Earthkeepers_Heritage_2Eye_Boat_Shoe": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine",
+   "leather|suede"
+  ]
+ },
+ "Timberland_Mens_Earthkeepers_Newmarket_6Inch_Cupsole_Boot": {
+  "friction": 0.93,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine",
+   "leather|suede",
+   "boot"
+  ]
+ },
+ "Timberland_Mens_Earthkeepers_Stormbuck_Chukka": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine",
+   "leather|suede"
+  ]
+ },
+ "Timberland_Mens_Earthkeepers_Stormbuck_Lite_Plain_Toe_Oxford": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Timberland_Mens_Earthkeepers_Stormbuck_Plain_Toe_Oxford": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Timberland_Womens_Classic_Amherst_2Eye_Boat_Shoe": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine",
+   "boot"
+  ]
+ },
+ "Timberland_Womens_Earthkeepers_Classic_Unlined_Boat_Shoe": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Timberland_Womens_Waterproof_Nellie_Chukka_Double": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Top_Paw_Dog_Bow_Bone_Ceramic_13_fl_oz_total": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Top_Paw_Dog_Bowl_Blue_Paw_Bone_Ceramic_25_fl_oz_total": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "Tory_Burch_Kaitlin_Ballet_Mestico_in_BlackGold": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Tory_Burch_Kiernan_Riding_Boot": {
+  "friction": 0.93,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "metal|steel|aluminum|brass",
+   "leather|suede",
+   "boot"
+  ]
+ },
+ "Tory_Burch_Reva_Metal_Logo_Litus_Snake_Print_in_dark_BranchGold": {
+  "friction": 0.45,
+  "restitution": 0.4,
+  "category": "Shoe",
+  "tokens": [
+   "metal|steel|aluminum|brass"
+  ]
+ },
+ "Tory_Burch_Sabe_65mm_Bootie_Split_Suede_in_Caramel": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede",
+   "boot"
+  ]
+ },
+ "Toys_R_Us_Treat_Dispenser_Smart_Puzzle_Foobler": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Toysmith_Windem_Up_Flippin_Animals_Dog": {
+  "friction": 0.75,
+  "restitution": 0.15,
+  "category": "Consumer Goods",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "Transformers_Age_of_Extinction_Mega_1Step_Bumblebee_Figure": {
+  "friction": 0.8,
+  "restitution": 0.15,
+  "category": "Toys",
+  "tokens": [
+   "sandal|flipflop|flip|thong"
+  ]
+ },
+ "Transformers_Age_of_Extinction_Stomp_and_Chomp_Grimlock_Figure": {
+  "friction": 0.65,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Travel_Mate_P_series_Notebook": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Travel_Smart_Neck_Rest_Inflatable": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "TriStar_Products_PPC_Power_Pressure_Cooker_XL_in_Black": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Tune_Belt_Sport_Armband_For_Samsung_Galaxy_S3": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Twinlab_100_Whey_Protein_Fuel_Chocolate": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Bottles and Cans and Cups",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "Twinlab_100_Whey_Protein_Fuel_Cookies_and_Cream": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Bottles and Cans and Cups",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "Twinlab_100_Whey_Protein_Fuel_Vanilla": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Bottles and Cans and Cups",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "Twinlab_Nitric_Fuel": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Twinlab_Premium_Creatine_Fuel_Powder": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "UGG_Bailey_Bow_Womens_Clogs_Black_7": {
+  "friction": 0.95,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "UGG_Bailey_Button_Triplet_Womens_Boots_Black_7": {
+  "friction": 0.93,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine",
+   "boot"
+  ]
+ },
+ "UGG_Bailey_Button_Womens_Boots_Black_7": {
+  "friction": 0.93,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "wood|timber|oak|pine",
+   "boot"
+  ]
+ },
+ "UGG_Cambridge_Womens_Black_7": {
+  "friction": 0.95,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "UGG_Classic_Tall_Womens_Boots_Chestnut_7": {
+  "friction": 0.93,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "UGG_Classic_Tall_Womens_Boots_Grey_7": {
+  "friction": 0.93,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "UGG_Jena_Womens_Java_7": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "US_Army_Stash_Lunch_Bag": {
+  "friction": 0.6,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "U_By_Kotex_Cleanwear_Heavy_Flow_Pads_32_Ct": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Consumer Goods",
+  "tokens": [
+   "plastic|polymer|abs"
+  ]
+ },
+ "U_By_Kotex_Sleek_Regular_Unscented_Tampons_36_Ct_Box": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Ubisoft_RockSmith_Real_Tone_Cable_Xbox_360": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Ultra_JarroDophilus": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Unmellow_Yellow_Tieks_Neon_Patent_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Utana_5_Porcelain_Ramekin_Large": {
+  "friction": 0.35,
+  "restitution": 0.05,
+  "category": "None",
+  "tokens": [
+   "glass|ceramic|porcelain"
+  ]
+ },
+ "VANS_FIRE_ROASTED_VEGGIE_CRACKERS_GLUTEN_FREE": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "VEGETABLE_GARDEN": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Vans_Cereal_Honey_Nut_Crunch_11_oz_box": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Victor_Reversible_Bookend": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Vtech_Cruise_Learn_Car_25_Years": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "Vtech_Roll_Learn_Turtle": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Vtech_Stack_Sing_Rings_636_Months": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "WATER_LANDING_NET": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "WHALE_WHISTLE_6PCS_SET": {
+  "friction": 0.6,
+  "restitution": 0.2,
+  "category": "Toys",
+  "tokens": []
+ },
+ "W_Lou_z0dkC78niiZ": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Weisshai_Great_White_Shark": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "None",
+  "tokens": []
+ },
+ "Weston_No_22_Cajun_Jerky_Tonic_12_fl_oz_nLj64ZnGwDh": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Weston_No_33_Signature_Sausage_Tonic_12_fl_oz": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Whey_Protein_3_Flavor_Variety_Pack_12_Packets": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Whey_Protein_Chocolate_12_Packets": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Whey_Protein_Vanilla": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Whey_Protein_Vanilla_12_Packets": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "White_Rose_Tieks_Leather_Ballet_Flats_with_Floral_Rosettes": {
+  "friction": 0.85,
+  "restitution": 0.2,
+  "category": "Shoe",
+  "tokens": [
+   "rubber",
+   "leather|suede",
+   "towel|cloth|fabric"
+  ]
+ },
+ "Wild_Copper_Tieks_Metallic_Italian_Leather_Ballet_Flats": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "metal|steel|aluminum|brass",
+   "rubber",
+   "leather|suede"
+  ]
+ },
+ "Wilton_Easy_Layers_Cake_Pan_Set": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Wilton_Pearlized_Sugar_Sprinkles_525_oz_Gold": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Wilton_PreCut_Parchment_Sheets_10_x_15_24_sheets": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Winning_Moves_1180_Aggravation_Board_Game": {
+  "friction": 0.55,
+  "restitution": 0.3,
+  "category": "Board Games",
+  "tokens": []
+ },
+ "Wishbone_Pencil_Case": {
+  "friction": 0.55,
+  "restitution": 0.25,
+  "category": "Bag",
+  "tokens": []
+ },
+ "Womens_Angelfish_Boat_Shoe_in_Linen_Leopard_Sequin_NJDwosWNeZz": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Angelfish_Boat_Shoe_in_Linen_Oat": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Audrey_Slip_On_Boat_Shoe_in_Graphite_Nubuck_xWVkCJ5vxZe": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Authentic_Original_Boat_Shoe_in_Classic_Brown_Leather": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Authentic_Original_Boat_Shoe_in_Classic_Brown_Leather_48Nh7VuMwW6": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Authentic_Original_Boat_Shoe_in_Classic_Brown_Leather_cJSCWiH7QmB": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Authentic_Original_Boat_Shoe_in_Navy_Deerskin_50lWJaLWG8R": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Betty_Chukka_Boot_in_Grey_Jersey_Sequin": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "Womens_Betty_Chukka_Boot_in_Navy_Jersey_Sequin_y0SsHk7dKUX": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "Womens_Betty_Chukka_Boot_in_Navy_aEE8OqvMII4": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "Womens_Betty_Chukka_Boot_in_Salt_Washed_Red_AL2YrOt9CRy": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "Womens_Bluefish_2Eye_Boat_Shoe_in_Brown_Deerskin_JJ2pfEHTZG7": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Bluefish_2Eye_Boat_Shoe_in_Brown_Deerskin_i1TgjjO0AKY": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Natural_Sparkle_Suede_kqi81aojcOR": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Natural_Sparkle_Suede_w34KNQ41csH": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Oat": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Oat_IbrSyJdpT3h": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Oat_niKJKeWsmxY": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Bluefish_2Eye_Boat_Shoe_in_Tan": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Bluefish_2Eye_Boat_Shoe_in_White_Tumbled_YG44xIePRHw": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Womens_Canvas_Bahama_in_Black": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Canvas_Bahama_in_Black_vnJULsDVyq5": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Canvas_Bahama_in_White_4UyOhP6rYGO": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Canvas_Bahama_in_White_UfZPHGQpvz0": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Cloud_Logo_Authentic_Original_Boat_Shoe_in_Black_Supersoft_8LigQYwf4gr": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Cloud_Logo_Authentic_Original_Boat_Shoe_in_Black_Supersoft_cZR022qFI4k": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Hikerfish_Boot_in_Black_Leopard_bVSNY1Le1sm": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "Womens_Hikerfish_Boot_in_Black_Leopard_ridcCWsv8rW": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "Womens_Hikerfish_Boot_in_Linen_Leather_Sparkle_Suede_QktIyAkonrU": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede",
+   "boot"
+  ]
+ },
+ "Womens_Hikerfish_Boot_in_Linen_Leather_Sparkle_Suede_imlP8VkwqIH": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede",
+   "boot"
+  ]
+ },
+ "Womens_Multi_13": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "Womens_Sequin_Bahama_in_White_Sequin_V9K1hf24Oxe": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Sequin_Bahama_in_White_Sequin_XoR8xTlxj1g": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Sequin_Bahama_in_White_Sequin_yGVsSA4tOwJ": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "Womens_Sparkle_Suede_Angelfish_in_Grey_Sparkle_Suede_Silver": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Sparkle_Suede_Bahama_in_Silver_Sparkle_Suede_Grey_Patent_tYrIBLMhSTN": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Sparkle_Suede_Bahama_in_Silver_Sparkle_Suede_Grey_Patent_x9rclU7EJXx": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Suede_Bahama_in_Graphite_Suede_cUAjIMhWSO9": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Suede_Bahama_in_Graphite_Suede_p1KUwoWbw7R": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Suede_Bahama_in_Graphite_Suede_t22AJSRjBOX": {
+  "friction": 0.7,
+  "restitution": 0.15,
+  "category": "Shoe",
+  "tokens": [
+   "leather|suede"
+  ]
+ },
+ "Womens_Teva_Capistrano_Bootie": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "Womens_Teva_Capistrano_Bootie_ldjRT9yZ5Ht": {
+  "friction": 0.88,
+  "restitution": 0.07,
+  "category": "Shoe",
+  "tokens": [
+   "boot"
+  ]
+ },
+ "Wooden_ABC_123_Blocks_50_pack": {
+  "friction": 0.65,
+  "restitution": 0.25,
+  "category": "Toys",
+  "tokens": [
+   "wood|timber|oak|pine"
+  ]
+ },
+ "Wrigley_Orbit_Mint_Variety_18_Count": {
+  "friction": 0.55,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "Xyli_Pure_Xylitol": {
+  "friction": 0.4,
+  "restitution": 0.35,
+  "category": "Bottles and Cans and Cups",
+  "tokens": []
+ },
+ "YumYum_D3_Liquid": {
+  "friction": 0.5,
+  "restitution": 0.28,
+  "category": "Consumer Goods",
+  "tokens": []
+ },
+ "ZX700_lYiwcTIekXk": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ZX700_mf9Pc06uL06": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ZX700_mzGbdP3u6JB": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "ZigKick_Hoops": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "adiZero_Slide_2_SC": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "adistar_boost_m": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "adizero_5Tool_25": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ },
+ "adizero_F50_TRX_FG_LEA": {
+  "friction": 0.9,
+  "restitution": 0.06,
+  "category": "Shoe",
+  "tokens": []
+ }
+}
