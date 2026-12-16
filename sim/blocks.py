@@ -1,4 +1,5 @@
 """Jenga tower, jenga_collide and domino chain scenarios."""
+import copy
 import logging
 import os
 
@@ -323,6 +324,8 @@ class BlocksSimulation(Simulation):
             "domino_chain_layout": layout,
         })
         self.static_objects = blocks
+        # Keep the original target even if removal shifts the list indices.
+        self.domino_target = blocks[args.perturb_object_index]
         self.setup_blocks_camera(blocks)
 
     # ------------------------------------------------------------ camera
@@ -380,9 +383,10 @@ class BlocksSimulation(Simulation):
 
     def remove_counterfactual_object(self):
         if self.args.scenario == "domino":
-            choices = list(range(len(self.static_objects) - 1))
-            choices.remove(self.args.perturb_object_index)
-            self.scene.remove(self.static_objects.pop(self.rng.choice(choices)))
+            choices = [i for i, block in enumerate(self.static_objects[:-1]) if block is not self.domino_target]
+            # Preserve the removal draw without advancing the shared push timing RNG.
+            removed = copy.deepcopy(self.rng).choice(choices)
+            self.scene.remove(self.static_objects.pop(removed))
         elif self.args.scenario == "jenga_collide":
             n_remove = int(self.rng.randint(1, self.layer_count))
             first_removed = self.layer_count - n_remove
@@ -411,7 +415,7 @@ class BlocksSimulation(Simulation):
         if self.args.scenario == "jenga":
             return [self.select_jenga_block()]
         if self.args.scenario == "domino":
-            return [self.static_objects[self.args.perturb_object_index]]
+            return [self.domino_target]
         return [self.dynamic_objects[self.args.perturb_object_index]]
 
     def select_jenga_block(self):
@@ -430,10 +434,12 @@ class BlocksSimulation(Simulation):
         return candidates[int(self.rng.choice(indices))]
 
     def domino_direction(self, obj):
-        neighbor = obj.metadata["chain_index"] + 1
-        if neighbor >= len(self.static_objects):
+        # Aim along the original chain even when the next domino was removed.
+        layout = self.metadata["domino_chain_layout"]
+        index = obj.metadata["chain_index"]
+        if index + 1 >= len(layout):
             return None
-        delta = np.array(self.static_objects[neighbor].position[:2]) - np.array(obj.position[:2])
+        delta = np.subtract(layout[index + 1]["position_xy"], layout[index]["position_xy"])
         return delta / float(np.linalg.norm(delta))
 
     def sample_force(self, obj, num_frames, rng):
