@@ -22,11 +22,32 @@ TABLE_TEXTURES = ASSETS_DIR / "objs" / "table_asset"
 GROUND_FRICTION = 0.6  # used for the perturbation force floor
 
 
+class SimulationPyBullet(PyBullet):
+    """Resolve custom static bodies in contact records without linking them for pose updates."""
+
+    def __init__(self, scene, scratch_dir):
+        self._external_colliders = {}
+        super().__init__(scene, scratch_dir)
+
+    def register_collider(self, body_id, asset):
+        self._external_colliders[body_id] = asset
+
+    def remove_collider(self, body_id):
+        self._physics_client.removeBody(body_id)
+        # PyBullet can reuse this ID for a later body.
+        del self._external_colliders[body_id]
+
+    def _obj_idx_to_asset(self, idx): # private method, needs to be checked if kubric updates this method
+        if idx in self._external_colliders:
+            return self._external_colliders[idx]
+        return super()._obj_idx_to_asset(idx)
+
+
 class Simulation:
     def __init__(self, args):
         self.args = args
         self.scene, self.rng, _, self.scratch_dir = kb.setup(args)
-        self.simulator = PyBullet(self.scene, self.scratch_dir)
+        self.simulator = SimulationPyBullet(self.scene, self.scratch_dir)
         self.renderer = Blender(self.scene, self.scratch_dir, use_denoising=True,
                                 samples_per_pixel=64, adaptive_sampling=True)
         bpy.context.scene.render.engine = "CYCLES"
@@ -573,6 +594,7 @@ class Simulation:
         body_id = client.createMultiBody(baseMass=0, baseCollisionShapeIndex=shape,
                                          basePosition=list(position), baseOrientation=orientation)
         client.changeDynamics(body_id, -1, lateralFriction=friction, restitution=restitution, collisionMargin=0.001)
+        self.simulator.register_collider(body_id, asset)
         return int(body_id)
 
     def place_table(self, height_range=(0.40, 0.90), xy_range=(3.5, 5.0), friction_range=(0.15, 0.45)):
@@ -608,6 +630,7 @@ class Simulation:
         self.scene.add(platform)
         self._bind_visual(platform, meshes)
         client.removeBody(platform.linked_objects.pop(self.simulator))
+        self.simulator.register_collider(body_id, platform)
 
         platform.metadata["is_dynamic"] = False
         platform.metadata["asset_id"] = "cube_platform"
@@ -622,7 +645,7 @@ class Simulation:
 
     def remove_platform(self, platform):
         bpy.data.objects.remove(platform.visual, do_unlink=True)
-        self.simulator._physics_client.removeBody(platform.metadata["platform"]["physics_body_id"])
+        self.simulator.remove_collider(platform.metadata["platform"]["physics_body_id"])
         self.scene.remove(platform)
 
     def build_slide_down(self):
