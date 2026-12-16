@@ -1,7 +1,5 @@
 """Jenga tower, jenga_collide and domino chain scenarios."""
 import copy
-import logging
-import os
 
 import bpy
 import kubric as kb
@@ -486,18 +484,6 @@ class BlocksSimulation(Simulation):
         for meta, obj in zip(self.metadata["static_objects"], self.static_objects):
             meta["per_frame"] = utils.per_frame_positions(obj, self.scene.frame_end)
 
-    def after_view(self, view_dir, meta):
-        """Resolve the segmentation id of the perturbed object at the perturbation start frame."""
-        if self.args.disable_segmentation or "perturbation" not in meta:
-            return
-        pert = meta["perturbation"]
-        seg = utils.load_frame(os.path.join(view_dir, f"segmentation_{pert['start_frame']:05d}.npz"))
-        seg_id = segmentation_id_at(seg, pert["object_image_position"])
-        if seg_id is not None:
-            pert["segmentation_id"] = seg_id
-            utils.write_json(os.path.join(view_dir, "metadata.json"), meta)
-            logging.info("Resolved perturbation segmentation_id=%s", seg_id)
-
 
 def catmull_rom(control_points, num_samples):
     pts = np.asarray(control_points, dtype=float)
@@ -529,18 +515,3 @@ def arc_length_sample(curve, min_spacing, max_spacing):
                 curvature = 1.0 - np.dot(v1 / n1, v2 / n2)
         dist += max_spacing - (max_spacing - min_spacing) * min(1.0, curvature)
     return np.asarray(positions, dtype=float)
-
-
-def segmentation_id_at(seg_map, target, tolerance=0.1):
-    """Segmentation id whose mask centroid is closest to a normalized image position."""
-    seg_map = seg_map.squeeze()
-    height, width = seg_map.shape
-    best_id, best_dist = None, float("inf")
-    for uid in np.unique(seg_map):
-        if uid <= 1:
-            continue
-        ys, xs = np.where(seg_map == uid)
-        dist = np.sqrt((np.mean(xs) / width - target[0]) ** 2 + (np.mean(ys) / height - target[1]) ** 2)
-        if dist < best_dist:
-            best_id, best_dist = int(uid), dist
-    return best_id if best_dist <= tolerance else None

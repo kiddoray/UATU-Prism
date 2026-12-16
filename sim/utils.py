@@ -106,10 +106,6 @@ def save_frame(directory, prefix, idx, array):
     np.savez_compressed(os.path.join(directory, f"{prefix}_{idx:05d}.npz"), data=array)
 
 
-def load_frame(path):
-    return np.load(path)["data"]
-
-
 def save_video(rgba, path, fps):
     """Encode a (T, H, W, 4) uint8 stack to H.264 mp4."""
     t, h, w, _ = rgba.shape

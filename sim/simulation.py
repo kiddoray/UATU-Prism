@@ -84,6 +84,13 @@ class Simulation:
         if self.args.counterfactual:
             self.remove_counterfactual_object()
 
+        # Match Kubric's Cryptomatte lookup after counterfactual removal. Both
+        # object_metadata and get_instance_info copy the asset's metadata.
+        asset_ids = {asset: i for i, asset in enumerate(self.scene.assets, start=1)}
+        for obj in self.static_objects + self.dynamic_objects:
+            label = getattr(obj, "segmentation_id", None)
+            obj.metadata["segmentation_id"] = asset_ids[obj] if label is None else int(label)
+
         for obj in self.dynamic_objects:
             self.metadata["dynamic_objects"].append(utils.object_metadata(obj))
         for obj in self.static_objects:
@@ -1052,6 +1059,7 @@ class Simulation:
                 "object_index": idx,
                 "object_asset_id": getattr(obj, "asset_id", "unknown"),
                 "object_id": obj.linked_objects[self.simulator],
+                "segmentation_id": obj.metadata["segmentation_id"],
                 **self.object_info(obj),
                 "start_frame": start,
                 "force": list(force),
@@ -1119,9 +1127,6 @@ class Simulation:
             )[:2].tolist()
         return meta
 
-    def after_view(self, view_dir, meta):
-        pass
-
     def render(self):
         args = self.args
         self.metadata["frame_compress"] = "npz"
@@ -1156,5 +1161,4 @@ class Simulation:
                 for name in layers[1:]:
                     utils.save_frame(view_dir, name, i, data[name][i].astype(outputs[name][1]))
             utils.save_video(data["rgba"], os.path.join(view_dir, "rgba.mp4"), args.frame_rate)
-            self.after_view(view_dir, meta)
         shutil.rmtree(self.scratch_dir)

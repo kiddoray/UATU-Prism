@@ -98,12 +98,7 @@ args:
 variants:
   perturbation_0: {perturbation: true, perturb_variant: 0, perturb_object_index: -1}
 ```
-<!-- For `jenga` and `jenga_collide`, a seed whose tower is still moving after four build attempts fails with
-`unable to build a stable Jenga tower`; all variants of that sample fail together, so tetrads stay complete.
-After the generator exits successfully, the batch runner checks that every requested view has nonempty
-metadata, video and enabled per-frame files, then writes a `.complete` marker in the sample directory. -->
 Rerunning skips only samples with a matching `.complete` marker for the same generation options. 
-<!-- Interrupted jobs,older samples without markers and samples with changed options are rendered again in place. -->
 Use `--overwrite` to force a rerun. The batch finishes the queued jobs and exits with status 1 if any
 job failed, including rejected tower seeds. Check `<variant>/logs/<video_id>.log` for generator output.
 
@@ -125,6 +120,22 @@ output/<config>/<variant>/<scenario>_sample_<id>/
 
 Multi-view samples hold one such directory per camera (`view_01` ... `view_08`). Each `.npz` stores its frame under
 the key `data`.
+
+### Matching objects to segmentation masks
+
+Use `segmentation_id` in `instances`, `static_objects`, `dynamic_objects` or each `perturbation` record
+to select pixels in a saved mask. For example, to select the first instance in a view, use
+`np.load("segmentation_00000.npz")["data"] == metadata["instances"][0]["segmentation_id"]`.
+An occluded or out-of-frame object can have no matching pixels.
+
+- Kubric uses the asset's explicit segmentation ID when set. Otherwise it uses the asset's zero-based
+  index in the full scene plus one. Zero is reserved for background.
+- Collision pairs in `events.collisions[].instances` index the zero-based `instances` list, which
+  contains static objects followed by dynamic objects. This list omits other scene assets.
+- `perturbation.object_id` identifies a PyBullet body. Use `perturbation.segmentation_id` for its mask.
+
+IDs are shared across views of one simulation. Read the IDs from each variant's metadata because
+removing an object can change the remaining labels.
 
 ## License
 
