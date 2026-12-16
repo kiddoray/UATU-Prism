@@ -100,6 +100,14 @@ class Simulation:
             self.perturb()
         else:
             self.run_simulation(0, self.scene.frame_end + 1)
+        self.metadata["frame_info"] = {
+            "index_base": 0,
+            "num_frames": self.scene.frame_end - self.scene.frame_start + 1,
+            "frame_rate": self.scene.frame_rate,
+            "simulation_frame_start": self.scene.frame_start,
+            "simulation_frame_end": self.scene.frame_end,
+            "initial_state_frame": 0,
+        }
         self.record_trajectories()
         self.render()
 
@@ -110,7 +118,7 @@ class Simulation:
 
     def record_trajectories(self):
         for meta, obj in zip(self.metadata["dynamic_objects"], self.dynamic_objects):
-            meta["per_frame"] = utils.per_frame_positions(obj, self.scene.frame_end)
+            meta["per_frame"] = utils.per_frame_positions(obj, self.scene)
 
     # ------------------------------------------------------------ background / camera
 
@@ -1061,7 +1069,7 @@ class Simulation:
                 "object_id": obj.linked_objects[self.simulator],
                 "segmentation_id": obj.metadata["segmentation_id"],
                 **self.object_info(obj),
-                "start_frame": start,
+                "simulation_start_frame": start,
                 "force": list(force),
                 **force_info,
                 "num_frames": num_frames,
@@ -1081,8 +1089,15 @@ class Simulation:
             current += 1
         self.run_simulation(current, self.scene.frame_end + 1)
 
+        # A push from simulation frame s to s + 1 first appears at s + 1.
+        # Clip the video slice while retaining the full simulation interval.
+        reference = start - self.scene.frame_start
+        count = self.scene.frame_end - self.scene.frame_start + 1
         for rec in records:
-            rec["end_frame"] = current
+            rec["simulation_end_frame"] = current
+            rec["reference_frame"] = reference if 0 <= reference < count else None
+            rec["start_frame"] = min(count, max(0, reference + 1))
+            rec["end_frame"] = min(count, max(0, current + 1 - self.scene.frame_start))
         if args.perturb_object_index >= 0:
             del records[0]["object_index"]
             self.metadata["perturbation"] = records[0]
@@ -1096,12 +1111,15 @@ class Simulation:
         best = {}
         for c in self.collisions:
             frame = int(round(c["frame"]))
+            if not self.scene.frame_start <= frame <= self.scene.frame_end:
+                continue
             i, j = index.get(id(c["instances"][0]), -1), index.get(id(c["instances"][1]), -1)
             if i == -1 or j == -1:
                 continue
             key = (frame, i, j)
             if key not in best or c["force"] > best[key]["force"]:
-                best[key] = {"instances": (i, j), "contact_normal": c["contact_normal"], "frame": float(frame),
+                best[key] = {"instances": (i, j), "contact_normal": c["contact_normal"],
+                             "frame": frame - self.scene.frame_start, "simulation_frame": frame,
                              "force": c["force"], "position": c["position"],
                              "image_position": self.scene.camera.project_point(c["position"], frame=frame)[:2]}
         return sorted(best.values(), key=lambda e: e["frame"])
@@ -1115,7 +1133,7 @@ class Simulation:
                 trajectory = obj["per_frame"]
                 trajectory["image_positions"] = [
                     camera.project_point(pos, frame=frame)[:2].tolist()
-                    for frame, pos in enumerate(trajectory["positions"])
+                    for frame, pos in enumerate(trajectory["positions"], start=self.scene.frame_start)
                 ]
 
         perturbations = meta.get("perturbation", [])
@@ -1123,7 +1141,7 @@ class Simulation:
             perturbations = [perturbations]
         for record in perturbations:
             record["object_image_position"] = camera.project_point(
-                record["object_position"], frame=record["start_frame"]
+                record["object_position"], frame=record["simulation_start_frame"]
             )[:2].tolist()
         return meta
 

@@ -121,6 +121,66 @@ output/<config>/<variant>/<scenario>_sample_<id>/
 Multi-view samples hold one such directory per camera (`view_01` ... `view_08`). Each `.npz` stores its frame under
 the key `data`.
 
+### Frame numbering
+
+Use the same zero-based video index `t` for decoded RGB frames, NPZ suffixes, `instances` trajectories
+and every available `per_frame` array. For example, `frames[0]`, `segmentation_00000.npz` and
+`obj["per_frame"]["positions"][0]` refer to the first rendered frame. Forward flow at `t` describes
+motion toward `t + 1`. The final frame has no following RGB frame in the clip.
+
+Each view's `metadata.json` includes a top-level `frame_info` object.
+
+| Key | Default | Meaning |
+|---|---:|---|
+| `index_base` | 0 | First video index |
+| `num_frames` | 81 | Number of rendered frames and entries in each trajectory |
+| `frame_rate` | 16 | Video frames per second |
+| `simulation_frame_start` | 1 | First rendered Kubric frame, inclusive |
+| `simulation_frame_end` | 81 | Last rendered Kubric frame, inclusive |
+| `initial_state_frame` | 0 | Simulation frame of the initial object state |
+
+Convert with `simulation_frame = frame_info["simulation_frame_start"] + t`.
+The default video indices 0 through 80 correspond to simulation frames 1 through 81.
+The object-level `position`, `quaternion`, `velocity` and `angular_velocity` in `static_objects` and
+`dynamic_objects` describe the initial state, even when the video begins later.
+
+#### Perturbations
+
+These keys apply to a single `perturbation` record or each record in a multi-force list.
+
+| Key | Meaning |
+|---|---|
+| `reference_frame` | Video index of the pre-force state used for `object_position` and `object_image_position`. It is `null` if that state falls outside the clip. |
+| `start_frame` | Inclusive video index of the first frame following a force application in the clip |
+| `end_frame` | Exclusive stop index for the video slice. It can equal the video length. |
+| `num_frames` | Total number of force application intervals in the simulation |
+| `simulation_start_frame` | Kubric frame of the pre-force state, where the first force interval begins |
+| `simulation_end_frame` | Kubric frame reached at the end of the final force interval |
+
+For example, a three-interval push from simulation frame 9 to 12 uses `frames[8]` as its reference
+under the default rendering range. The three resulting states appear in `frames[9:12]`.
+Motion can continue after the push ends.
+
+```python
+# p is one perturbation record
+reference = frames[p["reference_frame"]] if p["reference_frame"] is not None else None
+during_push = frames[p["start_frame"]:p["end_frame"]]
+```
+
+For a cropped render, the slice contains only the resulting states inside the video. It can be
+shorter than `num_frames` or empty. Simulation timestamps always describe the full push.
+
+#### Collisions
+
+For each record in `events.collisions`, use `frames[event["frame"]]` to inspect the contact.
+`simulation_frame` is the contact time rounded to the nearest Kubric frame. Contacts whose rounded
+frame falls outside the rendered range are omitted. For example, simulation frame 14 maps to
+video index 13 by default.
+
+Older samples without `frame_info` may include simulation frame 0 in `per_frame` and use simulation
+numbers in collision records. A matching batch completion marker skips regeneration. Use
+`--overwrite` to regenerate those samples with the new metadata.
+
 ### Matching objects to segmentation masks
 
 Use `segmentation_id` in `instances`, `static_objects`, `dynamic_objects` or each `perturbation` record

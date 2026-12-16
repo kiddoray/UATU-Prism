@@ -482,7 +482,7 @@ class BlocksSimulation(Simulation):
     def record_trajectories(self):
         super().record_trajectories()
         for meta, obj in zip(self.metadata["static_objects"], self.static_objects):
-            meta["per_frame"] = utils.per_frame_positions(obj, self.scene.frame_end)
+            meta["per_frame"] = utils.per_frame_positions(obj, self.scene)
 
 
 def catmull_rom(control_points, num_samples):
