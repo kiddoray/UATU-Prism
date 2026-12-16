@@ -1,4 +1,7 @@
+# Blender distributes the Python 3.10 wheel for bpy 3.6 here.
+--find-links https://download.blender.org/pypi/bpy/
 bpy==3.6.0
+openexr==3.4.4
 pybullet==3.2.7
 numpy==1.23.5
 imageio-ffmpeg

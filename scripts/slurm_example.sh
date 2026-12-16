@@ -11,6 +11,7 @@
 #SBATCH --output=logs/%x_%A_%a.out
 
 source activate uatu-sim
+export LD_LIBRARY_PATH="$CONDA_PREFIX/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 cd "$SLURM_SUBMIT_DIR"
 
 CONFIGS=(configs/*.yaml)

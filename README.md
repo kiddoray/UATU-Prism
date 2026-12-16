@@ -12,16 +12,47 @@ same scene:
 
 ## Installation
 
+The tested platform is Linux x86-64 with CPython 3.10. Clone the repository with its GPU-enabled
+Kubric fork. Replace `<repo-url>` with the URL of this repository.
+
 ```bash
-git clone --recursive <this repo> && cd UATU-sim
-conda create -n uatu-sim python=3.10 && conda activate uatu-sim
-pip install -r requirements.txt
-pip install --no-deps -e ./kubric
+git clone --recursive <repo-url> UATU-sim
+cd UATU-sim
 ```
 
-The `kubric` submodule is a fork of Kubric with GPU rendering support. On headless machines `bpy` may fail with
-`libXxf86vm.so.1: cannot open shared object file`; install it with `conda install -c conda-forge xorg-libxxf86vm`
-and add `$CONDA_PREFIX/lib` to `LD_LIBRARY_PATH`.
+If you already cloned without `--recursive`, run `git submodule update --init --recursive` in the repository.
+
+Create the environment with the graphics libraries Blender needs on headless Linux nodes.
+The `python_abi` constraint keeps Conda on CPython when resolving the Blender dependencies.
+
+```bash
+conda create -n uatu-sim -c defaults -c conda-forge python=3.10 'python_abi=3.10=*_cp310' pip \
+    xorg-libxxf86vm xorg-libxfixes xorg-libxi libxkbcommon libgl
+conda activate uatu-sim
+export LD_LIBRARY_PATH="$CONDA_PREFIX/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+python -m pip install -r requirements.txt
+python -m pip install --no-deps -e ./kubric
+```
+
+The requirements file points pip to the [Blender wheel directory](https://download.blender.org/pypi/bpy/)
+for `bpy==3.6.0` and installs `openexr` for Kubric's `OpenEXR` and `Imath` imports.
+
+### Headless Linux and SLURM
+
+Repeat the `LD_LIBRARY_PATH` export after activating the environment in each new shell or job.
+For an existing CPython 3.10 environment missing any of `libXxf86vm.so.1`, `libXfixes.so.3`,
+`libXi.so.6`, `libxkbcommon.so.0` or `libGL.so.1`, install the libraries in that environment.
+
+```bash
+conda install -n uatu-sim -c defaults -c conda-forge python=3.10 'python_abi=3.10=*_cp310' \
+    xorg-libxxf86vm xorg-libxfixes xorg-libxi libxkbcommon libgl
+```
+
+Verify the renderer imports on the machine that will run the simulation. This check needs no assets.
+
+```bash
+python -c 'import bpy, OpenEXR, Imath, pybullet; from kubric.renderer import Blender; print(bpy.app.version)'
+```
 
 ## Assets
 
