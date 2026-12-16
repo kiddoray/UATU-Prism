@@ -24,10 +24,10 @@ Every sample can be rendered as a *tetrad* of videos that share the same scene:
 ## Installation
 
 The tested platform is Linux x86-64 with CPython 3.10. Clone the repository with its GPU-enabled
-Kubric fork. Replace `<repo-url>` with the URL of this repository.
+Kubric fork.
 
 ```bash
-git clone --recursive <repo-url> UATU-Prism
+git clone --recursive https://github.com/kiddoray/UATU-Prism.git UATU-Prism
 cd UATU-Prism
 ```
 
