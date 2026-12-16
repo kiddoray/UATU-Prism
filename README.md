@@ -240,7 +240,7 @@ IDs are shared across views of one simulation. Read the IDs from each variant's 
 removing an object can change the remaining labels.
 
 ## Acknowledgements
-Thanks for the wonderful works  
+Thanks for these wonderful works: [Kubric](https://github.com/google-research/kubric), [Pisa-Experiments](https://github.com/vision-x-nyu/pisa-experiments), and [PhyCo](https://github.com/nnsriram97/phyco).
 
 
 ## License
