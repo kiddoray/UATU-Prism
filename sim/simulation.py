@@ -82,7 +82,7 @@ class Simulation:
 
     def record_trajectories(self):
         for meta, obj in zip(self.metadata["dynamic_objects"], self.dynamic_objects):
-            meta["per_frame"] = utils.per_frame_positions(obj, self.scene.frame_end, self.scene)
+            meta["per_frame"] = utils.per_frame_positions(obj, self.scene.frame_end)
 
     # ------------------------------------------------------------ background / camera
 
@@ -1036,7 +1036,6 @@ class Simulation:
                 "num_frames": num_frames,
                 "perturb_variant": args.perturb_variant,
                 "object_position": list(pos),
-                "object_image_position": self.scene.camera.project_point(point3d=np.array(pos), frame=start)[:2].tolist(),
             })
             forces.append((obj, force))
 
@@ -1076,6 +1075,27 @@ class Simulation:
                              "image_position": self.scene.camera.project_point(c["position"], frame=frame)[:2]}
         return sorted(best.values(), key=lambda e: e["frame"])
 
+    def metadata_for_view(self):
+        """Project shared world trajectories with the active camera, keeping view annotations isolated."""
+        meta = copy.deepcopy(self.metadata)
+        camera = self.scene.camera
+        for obj in meta["static_objects"] + meta["dynamic_objects"]:
+            if "per_frame" in obj:
+                trajectory = obj["per_frame"]
+                trajectory["image_positions"] = [
+                    camera.project_point(pos, frame=frame)[:2].tolist()
+                    for frame, pos in enumerate(trajectory["positions"])
+                ]
+
+        perturbations = meta.get("perturbation", [])
+        if isinstance(perturbations, dict):
+            perturbations = [perturbations]
+        for record in perturbations:
+            record["object_image_position"] = camera.project_point(
+                record["object_position"], frame=record["start_frame"]
+            )[:2].tolist()
+        return meta
+
     def after_view(self, view_dir, meta):
         pass
 
@@ -1098,7 +1118,7 @@ class Simulation:
             view_dir = self.output_dir if args.num_views == 1 else os.path.join(self.output_dir, f"view_{vidx:02d}")
             os.makedirs(view_dir, exist_ok=True)
 
-            meta = dict(self.metadata)
+            meta = self.metadata_for_view()
             meta["camera"] = utils.camera_metadata(self.scene.camera)
             meta["camera_view_index"] = vidx
             meta["camera_pose"] = {"position": list(self.scene.camera.position), "look_at": list(view["look_at"])}

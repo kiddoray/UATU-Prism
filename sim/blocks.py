@@ -478,7 +478,7 @@ class BlocksSimulation(Simulation):
     def record_trajectories(self):
         super().record_trajectories()
         for meta, obj in zip(self.metadata["static_objects"], self.static_objects):
-            meta["per_frame"] = utils.per_frame_positions(obj, self.scene.frame_end, self.scene)
+            meta["per_frame"] = utils.per_frame_positions(obj, self.scene.frame_end)
 
     def after_view(self, view_dir, meta):
         """Resolve the segmentation id of the perturbed object at the perturbation start frame."""

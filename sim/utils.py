@@ -72,15 +72,14 @@ def object_metadata(obj):
     return meta
 
 
-def per_frame_positions(obj, frame_end, scene):
-    positions, quaternions, image_positions = [], [], []
+def per_frame_positions(obj, frame_end):
+    """Capture world-space poses once, including the initial state at frame zero."""
+    positions, quaternions = [], []
     for frame in range(frame_end + 1):
         with obj.at_frame(frame):
-            pos = obj.position.tolist()
-            positions.append(pos)
+            positions.append(obj.position.tolist())
             quaternions.append(obj.quaternion.tolist())
-            image_positions.append(scene.camera.project_point(pos)[:2])
-    return {"positions": positions, "quaternions": quaternions, "image_positions": image_positions}
+    return {"positions": positions, "quaternions": quaternions}
 
 
 def camera_metadata(camera):
