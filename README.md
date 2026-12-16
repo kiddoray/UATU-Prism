@@ -1,6 +1,6 @@
 <h1>
   UATU-Prism
-  <img src="assets/teasers/uatu-prism-icon-v2.svg" alt="UATU-Prism icon" width="20" height="20" align="absmiddle">
+  <img src="assets/teasers/uatu-prism-icon-v2.svg" alt="UATU-Prism icon" width="24" height="32" align="absmiddle">
 </h1>
 
 > *"Time. Space. Reality. It's more than a linear path. It's a **prism** of endless possibility, where a single choice can branch out into infinite realities, creating alternate worlds from the ones you know."*
