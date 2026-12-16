@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="UATU-Prism icon">
+  <defs>
+    <!-- Soft outer crystal aura -->
+    <radialGradient id="crystalGlow" cx="50%" cy="48%" r="46%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Back interior crystal facets (seen through front glass) -->
+    <linearGradient id="backLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="backCenter" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.50"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#312e81" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="backRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4c1d95" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="bottomBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#581c87" stop-opacity="0.80"/>
+    </linearGradient>
+
+    <!-- Front crystal facets -->
+    <linearGradient id="frontLeft" x1="0%" y1="5%" x2="95%" y2="95%">
+      <stop offset="0%" stop-color="#cffafe" stop-opacity="0.82"/>
+      <stop offset="32%" stop-color="#38bdf8" stop-opacity="0.62"/>
+      <stop offset="72%" stop-color="#0ea5e9" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#1e40af" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <!-- Signature center triangle of the prismatoid: bright prismatic refraction -->
+    <linearGradient id="frontTriangle" x1="25%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.90"/>
+      <stop offset="22%" stop-color="#bae6fd" stop-opacity="0.76"/>
+      <stop offset="58%" stop-color="#a5b4fc" stop-opacity="0.62"/>
+      <stop offset="86%" stop-color="#c084fc" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <linearGradient id="frontRight" x1="10%" y1="0%" x2="95%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#8b5cf6" stop-opacity="0.66"/>
+      <stop offset="75%" stop-color="#6d28d9" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#3b0764" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <!-- Top hexagonal crown -->
+    <linearGradient id="topCrown" x1="0%" y1="15%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="38%" stop-color="#e0f2fe" stop-opacity="0.88"/>
+      <stop offset="72%" stop-color="#ddd6fe" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#f5d0fe" stop-opacity="0.86"/>
+    </linearGradient>
+
+    <!-- Diagonal specular sheen across the crystal -->
+    <linearGradient id="specularSheen" x1="0%" y1="0%" x2="100%" y2="35%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.60"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Prismatic outer rim stroke -->
+    <linearGradient id="rimStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="35%" stop-color="#7dd3fc"/>
+      <stop offset="70%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+
+  </defs>
+
+  <!-- Subtle radial halo -->
+  <circle cx="256" cy="256" r="220" fill="url(#crystalGlow)"/>
+
+  <!-- Prismatoid geometry derived from Prism,_frustum,_prismatoid_and_scutoid_fr.svg,
+       centered at (256, 256), balanced for icon proportions, and rotated right (clockwise) by 18 deg -->
+  <g transform="translate(256, 256) rotate(18) scale(0.80, 0.68) translate(-170, -421)">
+
+    <!-- BACK FACETS (interior translucent layer) -->
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <!-- Back-left -->
+      <polygon points="38,173 128,124 120,621 52,674" fill="url(#backLeft)"/>
+      <!-- Back-center -->
+      <polygon points="128,124 245,132 250,628 120,621" fill="url(#backCenter)"/>
+      <!-- Back-right -->
+      <polygon points="245,132 302,180 290,684 250,628" fill="url(#backRight)"/>
+      <!-- Bottom pentagonal base -->
+      <polygon points="52,674 120,621 250,628 290,684 157,719" fill="url(#bottomBase)"/>
+    </g>
+
+    <!-- INTERNAL BACK EDGES (refracted wireframe lines) -->
+    <g fill="none" stroke="#e0f2fe" stroke-opacity="0.48" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+      <line x1="128" y1="124" x2="120" y2="621"/>
+      <line x1="245" y1="132" x2="250" y2="628"/>
+      <polyline points="52,674 120,621 250,628 290,684"/>
+    </g>
+
+    <!-- FRONT FACETS -->
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <!-- Front-left quad -->
+      <polygon points="38,173 101,214 157,719 52,674" fill="url(#frontLeft)"/>
+      <!-- Front-right quad -->
+      <polygon points="220,221 302,180 290,684 157,719" fill="url(#frontRight)"/>
+      <!-- Front-center signature prismatoid triangle -->
+      <polygon points="101,214 220,221 157,719" fill="url(#frontTriangle)"/>
+      <!-- Subtle specular glint along left side of the center triangle -->
+      <polygon points="101,214 156,217 157,719" fill="url(#specularSheen)"/>
+      <!-- Top hexagonal crown -->
+      <polygon points="38,173 128,124 245,132 302,180 220,221 101,214" fill="url(#topCrown)"/>
+    </g>
+
+    <!-- CRISP CRYSTAL RIDGES & OUTER CONTOUR -->
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Outer silhouette contour -->
+      <polygon
+        points="128,124 245,132 302,180 290,684 157,719 52,674 38,173"
+        stroke="url(#rimStroke)"
+        stroke-width="6.5"/>
+
+      <!-- Dark subtle outer hairline for crisp separation on white GitHub backgrounds -->
+      <polygon
+        points="128,124 245,132 302,180 290,684 157,719 52,674 38,173"
+        stroke="#312e81"
+        stroke-opacity="0.32"
+        stroke-width="2.2"/>
+
+      <!-- Front inner bevel highlights -->
+      <polyline points="38,173 101,214 220,221 302,180" stroke="#ffffff" stroke-opacity="0.95" stroke-width="5.5"/>
+      <line x1="101" y1="214" x2="157" y2="719" stroke="#ffffff" stroke-opacity="0.88" stroke-width="5"/>
+      <line x1="220" y1="221" x2="157" y2="719" stroke="#e0e7ff" stroke-opacity="0.85" stroke-width="4.5"/>
+    </g>
+
+    <!-- Small four-point crystal sparkle at upper-left crown vertex (aspect-compensated for 0.80/0.68 scale) -->
+    <g transform="translate(101, 214)" fill="#ffffff">
+      <path d="M 0,-29 Q 3,-3.5 24.5,0 Q 3,3.5 0,29 Q -3,3.5 -24.5,0 Q -3,-3.5 0,-29 Z" opacity="0.96"/>
+      <ellipse cx="0" cy="0" rx="4.5" ry="5.3" opacity="1"/>
+    </g>
+  </g>
+</svg>

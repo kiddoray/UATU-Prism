@@ -1,9 +1,20 @@
-# UATU-sim
+<h1>
+  UATU-Prism
+  <img src="assets/teasers/uatu-prism-icon-v2.svg" alt="UATU-Prism icon" width="20" height="20" align="absmiddle">
+</h1>
+
+> *"Time. Space. Reality. It's more than a linear path. It's a **prism** of endless possibility, where a single choice can branch out into infinite realities, creating alternate worlds from the ones you know."*
+> — The Watcher (Uatu), Marvel Studios' *What If...?* (2021)
+
+<p align="center">
+  <img src="assets/teasers/UATU-Prism-Teaser.png" alt="UATU teaser" width="100%">
+  <br>
+  <em><strong>Create your own endless possibilities with Uatu's prism.</strong></em>
+</p>
 
 Simulation code in [UATU](https://arxiv.org/abs/2612.02444v1) for generating physical-interaction videos with [Kubric](https://github.com/google-research/kubric)
 (PyBullet physics, Blender Cycles rendering). 
-Every sample can be rendered as a *tetrad* of videos that share the
-same scene: 
+Every sample can be rendered as a *tetrad* of videos that share the same scene: 
 
 - the original rollout,
 - rollouts with an external force applied (perturbation),
@@ -16,8 +27,8 @@ The tested platform is Linux x86-64 with CPython 3.10. Clone the repository with
 Kubric fork. Replace `<repo-url>` with the URL of this repository.
 
 ```bash
-git clone --recursive <repo-url> UATU-sim
-cd UATU-sim
+git clone --recursive <repo-url> UATU-Prism
+cd UATU-Prism
 ```
 
 If you already cloned without `--recursive`, run `git submodule update --init --recursive` in the repository.
@@ -26,9 +37,9 @@ Create the environment with the graphics libraries Blender needs on headless Lin
 The `python_abi` constraint keeps Conda on CPython when resolving the Blender dependencies.
 
 ```bash
-conda create -n uatu-sim -c defaults -c conda-forge python=3.10 'python_abi=3.10=*_cp310' pip \
+conda create -n uatu-prism -c defaults -c conda-forge python=3.10 'python_abi=3.10=*_cp310' pip \
     xorg-libxxf86vm xorg-libxfixes xorg-libxi libxkbcommon libgl
-conda activate uatu-sim
+conda activate uatu-prism
 export LD_LIBRARY_PATH="$CONDA_PREFIX/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 python -m pip install -r requirements.txt
 python -m pip install --no-deps -e ./kubric
@@ -44,7 +55,7 @@ For an existing CPython 3.10 environment missing any of `libXxf86vm.so.1`, `libX
 `libXi.so.6`, `libxkbcommon.so.0` or `libGL.so.1`, install the libraries in that environment.
 
 ```bash
-conda install -n uatu-sim -c defaults -c conda-forge python=3.10 'python_abi=3.10=*_cp310' \
+conda install -n uatu-prism -c defaults -c conda-forge python=3.10 'python_abi=3.10=*_cp310' \
     xorg-libxxf86vm xorg-libxfixes xorg-libxi libxkbcommon libgl
 ```
 
@@ -227,6 +238,10 @@ An occluded or out-of-frame object can have no matching pixels.
 
 IDs are shared across views of one simulation. Read the IDs from each variant's metadata because
 removing an object can change the remaining labels.
+
+## Acknowledgements
+Thanks for the wonderful works  
+
 
 ## License
 

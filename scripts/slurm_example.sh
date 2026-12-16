@@ -1,6 +1,6 @@
 #!/bin/bash
 # One array task per dataset config. Adjust partition, resources and the conda env to your cluster.
-#SBATCH --job-name=uatu_sim
+#SBATCH --job-name=uatu_prism
 #SBATCH --partition=gpu
 #SBATCH --time=1-00:00:00
 #SBATCH --nodes=1
@@ -10,7 +10,7 @@
 #SBATCH --array=0-16
 #SBATCH --output=logs/%x_%A_%a.out
 
-source activate uatu-sim
+source activate uatu-prism
 export LD_LIBRARY_PATH="$CONDA_PREFIX/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
 cd "$SLURM_SUBMIT_DIR"
 

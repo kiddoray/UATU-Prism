@@ -1,4 +1,4 @@
-"""Generate one UATU-sim video.
+"""Generate one UATU-Prism video.
 
 Example:
     KUBRIC_USE_GPU=1 python sim/generate.py --scenario slide --seed 6000000 --video_id 0 \

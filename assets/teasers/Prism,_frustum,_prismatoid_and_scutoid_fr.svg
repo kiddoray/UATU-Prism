@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="1404"
+   height="785"
+   version="1.1"
+   id="svg3764"
+   sodipodi:docname="Prism,_frustum,_prismatoid_and_scutoid_fr.svg"
+   inkscape:version="0.91 r13725">
+  <metadata
+     id="metadata3770">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs3768" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1301"
+     inkscape:window-height="744"
+     id="namedview3766"
+     showgrid="false"
+     inkscape:zoom="0.4065864"
+     inkscape:cx="824.11928"
+     inkscape:cy="654.49717"
+     inkscape:window-x="65"
+     inkscape:window-y="24"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3764" />
+  <g
+     id="g4179"
+     transform="translate(-6,0)">
+    <g
+       transform="translate(-4,0)"
+       id="prism back"
+       style="fill:none;stroke:#808080;stroke-width:8;stroke-linejoin:round">
+      <polygon
+         points="38,664 38,173 128,124 128,615 "
+         id="polygon3680" />
+      <polygon
+         points="128,615 128,124 245,132 242,622 "
+         id="polygon3682" />
+      <polygon
+         points="242,622 245,132 302,180 304,670 "
+         id="polygon3684" />
+      <polygon
+         points="304,670 221,710 101,704 38,664 128,615 242,622 "
+         id="polygon3686" />
+    </g>
+    <g
+       transform="translate(-4,0)"
+       id="prism front"
+       style="fill:none;stroke:#000000;stroke-width:8;stroke-linejoin:round">
+      <polygon
+         points="38,664 38,173 101,214 101,704 "
+         id="polygon3689" />
+      <polygon
+         points="101,704 101,214 220,221 221,710 "
+         id="polygon3691" />
+      <polygon
+         points="221,710 220,221 302,180 304,670 "
+         id="polygon3693" />
+      <polygon
+         points="302,180 220,221 101,214 38,173 128,124 245,132 "
+         id="polygon3695" />
+    </g>
+  </g>
+  <g
+     id="g4264"
+     transform="matrix(1.0614329,0,0,0.99377568,-46.896477,4.3594399)">
+    <g
+       transform="matrix(0.94212267,0,0,1.0062633,350.22362,-0.39812199)"
+       style="fill:none;stroke:#808080;stroke-width:8;stroke-linejoin:round"
+       id="prism back-1">
+      <path
+         d="M 154,150 128,615 38,664 92,173 Z"
+         id="polygon3680-2"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="ccccc" />
+      <path
+         d="m 219,158 23,464 -114,-7 26,-465 z"
+         id="polygon3682-7"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="ccccc" />
+      <path
+         d="M 250,180 304,670 242,622 219,158 Z"
+         id="polygon3684-0"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="ccccc" />
+    </g>
+    <g
+       id="g4331">
+      <g
+         id="g4324">
+        <g
+           transform="matrix(0.94212267,0,0,1.0062633,350.22362,-0.39812199)"
+           style="fill:none;stroke:#000000;stroke-width:8;stroke-linejoin:round"
+           id="prism front-3">
+          <path
+             d="M 127,188 101,704 38,664 92,173 Z"
+             id="polygon3689-6"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="ccccc" />
+          <path
+             d="m 194,195 27,515 -120,-6 26,-516 z"
+             id="polygon3691-0"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="ccccc" />
+          <path
+             d="m 250,180 54,490 -83,40 -27,-515 z"
+             id="polygon3693-6"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="ccccc" />
+          <path
+             d="m 250,180 -56,15 -67,-7 -35,-15 62,-23 65,8 z"
+             id="polygon3695-2"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="ccccccc" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g
+     transform="matrix(1.0614329,0,0,0.99377568,-776.4617,9.076834)"
+     id="g4505-1">
+    <g
+       id="prism back-6-9"
+       style="fill:none;stroke:#808080;stroke-width:8;stroke-linejoin:round"
+       transform="matrix(0.94212267,0,0,1.0062633,1372.5752,-8.4117905)">
+      <path
+         sodipodi:nodetypes="ccccc"
+         inkscape:connector-curvature="0"
+         id="polygon3680-1-4"
+         d="M 128,124 120,621 52,674 38,173 Z" />
+      <path
+         sodipodi:nodetypes="ccccc"
+         inkscape:connector-curvature="0"
+         id="polygon3682-8-7"
+         d="m 245,132 5,496 -130,-7 8,-497 z" />
+      <path
+         sodipodi:nodetypes="ccccc"
+         inkscape:connector-curvature="0"
+         id="polygon3684-7-8"
+         d="M 302,180 290,684 250,628 245,132 Z" />
+    </g>
+    <g
+       id="prism front-2-4"
+       style="fill:none;stroke:#000000;stroke-width:8;stroke-linejoin:round"
+       transform="matrix(0.94212267,0,0,1.0062633,1372.5752,-8.4117905)">
+      <path
+         sodipodi:nodetypes="cccc"
+         inkscape:connector-curvature="0"
+         id="polygon3691-2-5"
+         d="M 220,221 157,719 101,214 Z" />
+      <path
+         sodipodi:nodetypes="ccccccc"
+         inkscape:connector-curvature="0"
+         id="polygon3693-3-0"
+         d="M 220,221 302,180 290,684 157,719 52,674 38,173 l 63,41" />
+      <polygon
+         points="245,132 302,180 220,221 101,214 38,173 128,124 "
+         id="polygon3695-7-3" />
+    </g>
+  </g>
+  <g
+     id="g4701"
+     transform="translate(112,112)">
+    <g
+       inkscape:transform-center-y="30.128905"
+       inkscape:transform-center-x="-6.763629"
+       id="g4505-1-6"
+       transform="matrix(1.0614329,0,0,0.99377568,-498.20007,-102.82441)">
+      <g
+         transform="matrix(0.94212267,0,0,1.0062633,1372.5752,-8.4117905)"
+         style="fill:none;stroke:#808080;stroke-width:8;stroke-linejoin:round"
+         id="prism back-6-9-1">
+        <path
+           d="M 128,124 120,621 52,674 38,173 Z"
+           id="polygon3680-1-4-0"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccccc" />
+        <path
+           d="m 245,132 5,496 -130,-7 8,-497 z"
+           id="polygon3682-8-7-6"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccccc" />
+        <path
+           d="M 302,180 290,684 250,628 245,132 Z"
+           id="polygon3684-7-8-3"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccccc" />
+      </g>
+      <g
+         transform="matrix(0.94212267,0,0,1.0062633,1372.5752,-8.4117905)"
+         style="fill:none;stroke:#000000;stroke-width:8;stroke-linejoin:round"
+         id="prism front-2-4-2">
+        <path
+           d="M 220,221 133.02316,438.91724 101,214 Z"
+           id="polygon3691-2-5-0"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="cccc" />
+        <path
+           d="M 220,221 302,180 290,684 157,719 52,674 38,173 l 63,41"
+           id="polygon3693-3-0-6"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccccccc" />
+        <polygon
+           id="polygon3695-7-3-1"
+           points="101,214 38,173 128,124 245,132 302,180 220,221 " />
+      </g>
+    </g>
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path4639"
+       d="M 1091.7817,328.01418 1115.72,607.82794"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+  <g
+     transform="translate(-6.825178,-0.577073)"
+     style="font-weight:bold;font-stretch:condensed;font-size:60px;font-family:'dejavu sans'"
+     font-stretch="condensed"
+     font-weight="bold"
+     font-size="60"
+     id="g3762-3">
+    <text
+       x="54"
+       y="78"
+       id="text3754-6">prisma</text>
+    <text
+       x="392"
+       y="78"
+       id="text3756-7">tronc</text>
+    <text
+       x="636"
+       y="78"
+       id="text3758-5">prismatoïde</text>
+    <text
+       x="1079"
+       y="78"
+       id="text3760-3">scutoïde</text>
+  </g>
+</svg>
