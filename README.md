@@ -1,14 +1,20 @@
-# UATU-Prism ![UATU-Prism icon](assets/teasers/uatu-prism-icon-v2.svg)
+<h1>
+  UATU-Prism
+  <img src="assets/teasers/uatu-prism-icon-v2.svg" alt="UATU-Prism icon" width="30" height="40" align="absmiddle">
+</h1>
 
-![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > *"Time. Space. Reality. It's more than a linear path. It's a **prism** of endless possibility, where a single choice can branch out into infinite realities, creating alternate worlds from the ones you know."*
 > — The Watcher (Uatu), Marvel Studios' *What If...?* (2021)
 
-![UATU teaser](assets/teasers/UATU-Prism-Teaser.png)  
-***Create your own endless possibilities with Uatu's prism.***
+<p align="center">
+  <img src="assets/teasers/UATU-Prism-Teaser.png" alt="UATU teaser" width="100%">
+  <br>
+  <em><strong>Create your own endless possibilities with Uatu's prism.</strong></em>
+</p>
 
-Simulation code in [UATU](https://arxiv.org/abs/2612.02444v1) for generating physical-interaction videos with [Kubric](https://github.com/google-research/kubric)
+Simulation code in [UATU](https://github.com/kiddoray/UATU) for generating physical-interaction videos with [Kubric](https://github.com/google-research/kubric)
 (PyBullet physics, Blender Cycles rendering). 
 Every sample can be rendered as a *tetrad* of videos that share the same scene: 
 
@@ -16,8 +22,6 @@ Every sample can be rendered as a *tetrad* of videos that share the same scene:
 - rollouts with an external force applied (perturbation),
 - a rollout with one object removed (counterfactual), 
 - and a multi-view rendering.
-
-
 
 ## Installation
 
@@ -63,18 +67,16 @@ Verify the renderer imports on the machine that will run the simulation. This ch
 python -c 'import bpy, OpenEXR, Imath, pybullet; from kubric.renderer import Blender; print(bpy.app.version)'
 ```
 
-
-
 ## Assets
 
 
-| Asset                                              | Source                                                                                                                                     |
-| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| KuBasic shapes, GSO objects, HDRI backgrounds      | `gs://kubric-public/assets` (read directly; pass local manifests with `--kubasic_assets`, `--gso_assets`, `--hdri_assets` to use a mirror) |
-| Ground and block textures (4K, Poly Haven)         | `python scripts/download_textures.py` (about 40 GB, stored in `assets/textures/`)                                                          |
-| Table, Jenga block, GSO friction/restitution table | included in `assets`                                                                                                                       |
-| Scanned mug in the paper                           | `assets/realshot`                                                                                                                          |
-
+| Asset                                                           | Source                                                                                                                                     |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| KuBasic shapes, GSO objects, HDRI backgrounds                   | `gs://kubric-public/assets` (read directly; pass local manifests with `--kubasic_assets`, `--gso_assets`, `--hdri_assets` to use a mirror) |
+| Ground and block textures (4K, Poly Haven)                      | `python scripts/download_textures.py` (about 40 GB, stored in `assets/textures/`)                                                          |
+| Table, Jenga block, GSO friction/restitution table | included in `assets`                                                                                                                      |
+|Scanned mug in the paper | `assets/realshot`|
+ 
 
 To mirror the Kubric assets locally: `gsutil -m cp -r gs://kubric-public/assets/{KuBasic,GSO,HDRI_haven}* <dir>`.
 
@@ -140,7 +142,6 @@ args:
 variants:
   perturbation_0: {perturbation: true, perturb_variant: 0, perturb_object_index: -1}
 ```
-
 Rerunning skips only samples with a matching `.complete` marker for the same generation options. 
 Use `--overwrite` to force a rerun. The batch finishes the queued jobs and exits with status 1 if any
 job failed, including rejected tower seeds. Check `<variant>/logs/<video_id>.log` for generator output.
@@ -173,16 +174,14 @@ motion toward `t + 1`. The final frame has no following RGB frame in the clip.
 
 Each view's `metadata.json` includes a top-level `frame_info` object.
 
-
-| Key                      | Default | Meaning                                                  |
-| ------------------------ | ------- | -------------------------------------------------------- |
-| `index_base`             | 0       | First video index                                        |
-| `num_frames`             | 81      | Number of rendered frames and entries in each trajectory |
-| `frame_rate`             | 16      | Video frames per second                                  |
-| `simulation_frame_start` | 1       | First rendered Kubric frame, inclusive                   |
-| `simulation_frame_end`   | 81      | Last rendered Kubric frame, inclusive                    |
-| `initial_state_frame`    | 0       | Simulation frame of the initial object state             |
-
+| Key | Default | Meaning |
+|---|---:|---|
+| `index_base` | 0 | First video index |
+| `num_frames` | 81 | Number of rendered frames and entries in each trajectory |
+| `frame_rate` | 16 | Video frames per second |
+| `simulation_frame_start` | 1 | First rendered Kubric frame, inclusive |
+| `simulation_frame_end` | 81 | Last rendered Kubric frame, inclusive |
+| `initial_state_frame` | 0 | Simulation frame of the initial object state |
 
 Convert with `simulation_frame = frame_info["simulation_frame_start"] + t`.
 The default video indices 0 through 80 correspond to simulation frames 1 through 81.
@@ -193,16 +192,14 @@ The object-level `position`, `quaternion`, `velocity` and `angular_velocity` in 
 
 These keys apply to a single `perturbation` record or each record in a multi-force list.
 
-
-| Key                      | Meaning                                                                                                                                       |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| `reference_frame`        | Video index of the pre-force state used for `object_position` and `object_image_position`. It is `null` if that state falls outside the clip. |
-| `start_frame`            | Inclusive video index of the first frame following a force application in the clip                                                            |
-| `end_frame`              | Exclusive stop index for the video slice. It can equal the video length.                                                                      |
-| `num_frames`             | Total number of force application intervals in the simulation                                                                                 |
-| `simulation_start_frame` | Kubric frame of the pre-force state, where the first force interval begins                                                                    |
-| `simulation_end_frame`   | Kubric frame reached at the end of the final force interval                                                                                   |
-
+| Key | Meaning |
+|---|---|
+| `reference_frame` | Video index of the pre-force state used for `object_position` and `object_image_position`. It is `null` if that state falls outside the clip. |
+| `start_frame` | Inclusive video index of the first frame following a force application in the clip |
+| `end_frame` | Exclusive stop index for the video slice. It can equal the video length. |
+| `num_frames` | Total number of force application intervals in the simulation |
+| `simulation_start_frame` | Kubric frame of the pre-force state, where the first force interval begins |
+| `simulation_end_frame` | Kubric frame reached at the end of the final force interval |
 
 For example, a three-interval push from simulation frame 9 to 12 uses `frames[8]` as its reference
 under the default rendering range. The three resulting states appear in `frames[9:12]`.
@@ -236,17 +233,17 @@ to select pixels in a saved mask. For example, to select the first instance in a
 An occluded or out-of-frame object can have no matching pixels.
 
 - Kubric uses the asset's explicit segmentation ID when set. Otherwise it uses the asset's zero-based
-index in the full scene plus one. Zero is reserved for background.
+  index in the full scene plus one. Zero is reserved for background.
 - Collision pairs in `events.collisions[].instances` index the zero-based `instances` list, which
-contains static objects followed by dynamic objects. This list omits other scene assets.
+  contains static objects followed by dynamic objects. This list omits other scene assets.
 - `perturbation.object_id` identifies a PyBullet body. Use `perturbation.segmentation_id` for its mask.
 
 IDs are shared across views of one simulation. Read the IDs from each variant's metadata because
 removing an object can change the remaining labels.
 
 ## Acknowledgements
-
 Thanks for these wonderful works: [Kubric](https://github.com/google-research/kubric), [Pisa-Experiments](https://github.com/vision-x-nyu/pisa-experiments), and [PhyCo](https://github.com/nnsriram97/phyco).
+
 
 ## License
 
